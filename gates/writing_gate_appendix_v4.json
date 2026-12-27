@@ -1,12 +1,12 @@
 [
   {
-    "file": "论文流水线\\阶段3-B-职业病登记测量审计\\Appendix_en_v1_JOMT.md",
-    "chars": 14298,
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Appendix_en_v2_JOMT.md",
+    "chars": 14512,
     "level": "PASS",
     "reason": "无阻断项、无警告项",
     "ai": {
       "available": true,
-      "ai_score": 53.5,
+      "ai_score": 56.5,
       "risk": "low",
       "paragraphs": [
         {
@@ -17,7 +17,7 @@
         {
           "index": 1,
           "score": 8.0,
-          "len": 374
+          "len": 366
         },
         {
           "index": 2,
@@ -232,7 +232,7 @@
         {
           "index": 44,
           "score": 23.0,
-          "len": 120
+          "len": 123
         },
         {
           "index": 45,
@@ -241,8 +241,8 @@
         },
         {
           "index": 46,
-          "score": 20.4,
-          "len": 213
+          "score": 20.5,
+          "len": 398
         },
         {
           "index": 47,
@@ -392,7 +392,7 @@
         {
           "index": 76,
           "score": 23.0,
-          "len": 57
+          "len": 49
         },
         {
           "index": 77,
@@ -446,8 +446,8 @@
         },
         {
           "index": 87,
-          "score": 8.0,
-          "len": 434
+          "score": 9.0,
+          "len": 530
         },
         {
           "index": 88,
@@ -457,112 +457,112 @@
         {
           "index": 89,
           "score": 23.0,
-          "len": 114
+          "len": 99
         },
         {
           "index": 90,
           "score": 23.0,
-          "len": 60
+          "len": 63
         },
         {
           "index": 91,
           "score": 23.0,
-          "len": 54
+          "len": 55
         },
         {
           "index": 92,
           "score": 23.0,
-          "len": 73
+          "len": 79
         },
         {
           "index": 93,
           "score": 23.0,
-          "len": 54
+          "len": 55
         },
         {
           "index": 94,
           "score": 23.0,
-          "len": 53
+          "len": 54
         },
         {
           "index": 95,
           "score": 23.0,
-          "len": 94
+          "len": 69
         },
         {
           "index": 96,
           "score": 23.0,
-          "len": 73
+          "len": 92
         },
         {
           "index": 97,
           "score": 23.0,
-          "len": 53
+          "len": 54
         },
         {
           "index": 98,
           "score": 23.0,
-          "len": 54
+          "len": 55
         },
         {
           "index": 99,
           "score": 23.0,
-          "len": 54
+          "len": 55
         },
         {
           "index": 100,
           "score": 23.0,
-          "len": 57
+          "len": 59
         },
         {
           "index": 101,
           "score": 23.0,
-          "len": 54
+          "len": 55
         },
         {
           "index": 102,
           "score": 23.0,
-          "len": 69
+          "len": 74
         },
         {
           "index": 103,
           "score": 23.0,
-          "len": 75
+          "len": 95
         },
         {
           "index": 104,
           "score": 23.0,
-          "len": 78
+          "len": 99
         },
         {
           "index": 105,
-          "score": 23.0,
-          "len": 126
+          "score": 25.5,
+          "len": 110
         },
         {
           "index": 106,
           "score": 23.0,
-          "len": 61
+          "len": 64
         },
         {
           "index": 107,
           "score": 23.0,
-          "len": 61
+          "len": 64
         },
         {
           "index": 108,
           "score": 23.0,
-          "len": 54
+          "len": 55
         },
         {
           "index": 109,
           "score": 23.0,
-          "len": 53
+          "len": 54
         },
         {
           "index": 110,
           "score": 23.0,
-          "len": 53
+          "len": 54
         },
         {
           "index": 111,
@@ -657,12 +657,7 @@
         {
           "index": 129,
           "score": 19.0,
-          "len": 207
-        },
-        {
-          "index": 130,
-          "score": 24.0,
-          "len": 141
+          "len": 268
         }
       ]
     },
@@ -672,10 +667,30 @@
         "label": "超长句",
         "severity": "advisory",
         "advice": "拆句。",
+        "match": "Companion to Manuscript_en_v4_JOMT.md (J…",
+        "line": 3,
+        "paragraph": 2,
+        "offset": 133
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
         "match": "a2024 values are aggregate-only provisio…",
         "line": 27,
         "paragraph": 5,
-        "offset": 2930
+        "offset": 2922
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆句。",
+        "match": "Shares including UNK use the total of al…",
+        "line": 56,
+        "paragraph": 8,
+        "offset": 6249
       },
       {
         "rule": "long_sentence",
@@ -685,7 +700,7 @@
         "match": "OC1-5 and OC7-9 are aggregate categories…",
         "line": 77,
         "paragraph": 11,
-        "offset": 8328
+        "offset": 8508
       },
       {
         "rule": "long_sentence",
@@ -695,7 +710,7 @@
         "match": "Countries are listed in descending order…",
         "line": 105,
         "paragraph": 14,
-        "offset": 10339
+        "offset": 10511
       },
       {
         "rule": "long_sentence",
@@ -705,7 +720,7 @@
         "match": "EE, IE, CY and SI had no public CSV file…",
         "line": 133,
         "paragraph": 17,
-        "offset": 12349
+        "offset": 12644
       },
       {
         "rule": "long_sentence",
@@ -715,7 +730,7 @@
         "match": "The C total includes voluntary reports o…",
         "line": 152,
         "paragraph": 20,
-        "offset": 13563
+        "offset": 13858
       }
     ],
     "suppressed": [

@@ -1,0 +1,29 @@
+## VERDICT  
+Accept
+
+## P0 CHECK  
+No P0 remains.
+
+## P1 CHECK  
+No P1 remains.
+
+## Q1  
+This study provides a measurement audit of Eurostat EODS 2013–2023, quantifying how a documented French coding correction, the median-based EU INDEX, and unknown-industry/occupation discontinuities shape aggregate occupational disease trends.
+
+## Q2  
+Compared with the dumbest reasonable benchmark of reading the published aggregate total as a direct occupational disease trend, the audit adds counterfactual and break-free series, country/disease decomposition, index reconstruction, and UNK-share analysis, thereby clearly outperforming that benchmark.
+
+## Q3  
+The conclusions are supported by the evidence: the claim that EODS changes reflect coding, reporting, and recognition practice—rather than burden alone—is directly backed by the 2023 French metadata, country/disease decomposition, counterfactual trends, and completeness analyses.
+
+## Q4  
+Yes—the manuscript fits JOMT well because it addresses comparability and measurement of occupational disease surveillance data, which is relevant to occupational medicine and public health reporting.
+
+## REMAINING P0  
+None identified.
+
+## REMAINING P1  
+None identified.
+
+## FINAL STATEMENT  
+The v4 revision correctly implements the remaining P2 wording clarifications, preserves all previously verified numbers, and remains within the journal’s stated manuscript limits. No substantive scientific or reporting problems remain. The manuscript can be accepted for publication.

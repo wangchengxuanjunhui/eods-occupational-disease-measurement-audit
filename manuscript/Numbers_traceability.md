@@ -1,9 +1,9 @@
-# Numbers traceability · Manuscript_en_v1_JOMT.md
+# Numbers traceability · Manuscript_en_v4_JOMT.md
 
 > Date: 2026-12-27 ｜ Stage: 阶段3-B-职业病登记测量审计 ｜ Target journal: Journal of Occupational Medicine and Toxicology (BMC / Springer Nature)
-> Manuscript: `Manuscript_en_v1_JOMT.md` (259 lines, 7,000 main-text words, structured abstract 347 words, 6 keywords, 2 main tables, 3 figure captions, 26 references including 5 JOMT articles) with `Appendix_en_v1_JOMT.md` (159 lines, Tables A1–A6).
+> Manuscript: `Manuscript_en_v4_JOMT.md` (259 lines, 6,999 main-text words, structured abstract 349 words, 6 keywords, 2 main tables, 3 figure captions, 26 references including 5 JOMT articles) with `Appendix_en_v2_JOMT.md` (Tables A1–A6).
 > Primary sources: `阶段2-B-职业病登记测量审计/results_stage2.json` (524 assertions, 0 failed), `verify_stage2_result.json` (1,315 assertions, 0 failed), the seven derived panels, `external_validation.json`, `build_meta.json`, `figures/figure_sources.json`, `figures/verify_figures.json` (179/179 checks), and `本刊自引核验.json`.
-> Machine verifier: `verify_numbers_en_v1.py` ran on 2026-12-27 and returned **372/372 checks passed, 0 failures, 0 uncovered numeric tokens** (`verify_numbers_en_v1_result.json`). The verifier has two layers: explicit claim-to-JSON checks and a token-coverage pass over every numeric token in the manuscript (excluding references and document identifiers) and appendix.
+> Machine verifier: `verify_numbers_en_v4.py` ran on 2026-12-27 and returned **372/372 checks passed, 0 failures, 0 uncovered numeric tokens** (`verify_numbers_en_v4_result.json`); v1 to v3 verifiers are retained as history. The verifier has two layers: explicit claim-to-JSON checks and a token-coverage pass over every numeric token in the manuscript (excluding references and document identifiers) and appendix.
 
 ## 1. Data integrity and sample reconciliation
 
@@ -12,7 +12,7 @@
 | Non-empty cells in `hsw_occ_n2` / `hsw_occ_isco` / `hsw_occ_ina` / `hsw_occ_cnr` | 8,512 / 5,420 / 252 / 312 | `data_integrity.datasets.*.nonnull_cells` | Results 1 |
 | Sum of 16 diseases minus TOTAL | −5 (2013–2015), −2 (2016), +2 (2019), 0 elsewhere | `data_integrity.sum16_diseases_vs_total` | Results 1 |
 | Sum of 22 industries minus TOTAL | 0 all 12 years | `data_integrity.sum22_sectors_vs_total` | Results 1 |
-| NACE × ICD missing cross cells | 29–42 per year (29 in 2022, 42 in 2014, 41 in 2023) | `data_integrity.missing_cross_cells` | Results 1 |
+| NACE × ICD missing cross cells | 29–42 out of 352 cells per year (8.2%–11.9%): 29 in 2022, 42 in 2014, 41 in 2023 | `data_integrity.missing_cross_cells` | Results 1 |
 | ISCO 2013 TOTAL excess over `hsw_occ_n2` | 11 (92,612 vs 92,601) | `data_integrity.isco_structure.2013.diff_vs_n2` | Results 1 |
 | Derived panel row counts | 12 / 192 / 264 / 168 / 231 / 3,696 / 202 | panel CSVs; `build_meta.json` | Methods 2, Results 1 |
 | 21-country CSV 2023 sum including Switzerland | 107,062 (Switzerland 2,022) | `external_validation.country_csv_2023_sum21_with_ch_total` | Results 1 |
@@ -152,8 +152,8 @@ Each row of Table 2 maps to `sensitivity.*`: `window_2013_2022`, `exclude_france
 
 ## 12. Verifier result
 
-`verify_numbers_en_v1.py` on 2026-12-27:
+`verify_numbers_en_v4.py` on 2026-12-27:
 
-- Explicit checks: 372 total, 372 passed, 0 failed (structure, annual series, three-series trends, quasi-Poisson, decomposition, EU INDEX, UNK, trough, cancer, sensitivity, external validation, references and 5 JOMT self-citations in text, appendix tables, abstract ≤350 words, body 7,000 words).
+- Explicit checks: 372 total, 372 passed, 0 failed (structure, annual series, three-series trends, quasi-Poisson, decomposition, EU INDEX, UNK, trough, cancer, sensitivity, external validation, references and 5 JOMT self-citations in text, appendix tables, abstract ≤350 words, body 6,999 words).
 - Token coverage: 0 uncovered numeric tokens across the manuscript (references excluded) and appendix.
 - One arithmetic error was caught and corrected during verification: the 2023–2024 increase was corrected from 12,779 to **12,820** cases (12.19%); the manuscript and this traceability file reflect the corrected value.

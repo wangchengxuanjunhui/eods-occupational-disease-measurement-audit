@@ -1,0 +1,8 @@
+## VERDICT (Accept)
+## P0 CHECK: FIXED. No P0 remains.
+## Q1 (one-sentence contribution): The manuscript accurately corrects the missing cell percentage and provides a nuanced discussion of the EODS data.
+## Q2 (benchmark comparison): The manuscript effectively compares the official counts with a counterfactual scenario, highlighting the importance of such comparisons.
+## Q3 (conclusion vs evidence): The conclusions are well-supported by the evidence presented, particularly the trend analyses and the EU INDEX.
+## Q4 (journal fit): The manuscript fits well within the scope of JOMT, providing critical analysis of occupational disease data.
+## P1: The manuscript could benefit from a more detailed discussion of the quasi-Poisson model's implications for trend analysis.
+## P2: Consider adding a more detailed explanation of the EU INDEX construction process and its limitations.

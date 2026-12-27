@@ -1,0 +1,33 @@
+## VERDICT  
+Minor revision
+
+## P0 CHECK  
+No P0 remains.
+
+## P1 CHECK  
+Fixed. The v3 Discussion now says the largest relative single-year increase was “dominated by a coding correction in one country” rather than attributing it wholly to that correction, and the Results/Analysis already present the counterfactual, country decomposition, and metadata basis for that interpretation.
+
+## Q1  
+This manuscript provides a reproducible measurement audit of Eurostat EODS 2013–2023 showing that the apparent 2023 EU increase was dominated by a French M75 coding correction, that the count index and EU INDEX diverge by construction, and that unknown-industry/occupation classification changes distort apparent trend and share interpretations.
+
+## Q2  
+It beats the dumbest reasonable benchmark of reading published EODS counts/EU INDEX as comparable disease-burden signals by constructing parallel official/counterfactual/break-free series, decomposing large changes by country and disease, reconstructing the median-based index, and quantifying unknown-category shares.
+
+## Q3  
+No; conclusions remain within a descriptive measurement-audit frame and explicitly disclaim incidence, causal, or true-burden interpretation, with the main inferences tied to Eurostat metadata and sensitivity checks.
+
+## Q4  
+Yes.
+
+## REMAINING P0  
+None.
+
+## REMAINING P1  
+None.
+
+## P2  
+- Results, data completeness section: “the 20 European Union countries with data summed to 105,040” conflicts slightly with Table A4 and the later index section, which say “19 European Union countries with CSV rows” in 2023. Clarify that 20 EU countries have public CSV files, but 19 had 2023 rows because Malta had no 2023 cases.  
+- Methods mentions “Switzerland and Iceland are excluded from that median,” while Background describes coverage as 24 EU member states plus Switzerland. Clarify whether Iceland participates or align the wording.
+
+## FINAL STATEMENT  
+Minor revision: no P0 or P1 remains; the v2 P1 is fixed, and only two minor P2 wording/consistency clarifications remain.

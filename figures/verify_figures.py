@@ -18,8 +18,8 @@ PIPE = STAGE3.parent
 S2 = PIPE / "阶段2-B-职业病登记测量审计"
 R = json.loads((S2 / "results_stage2.json").read_text(encoding="utf-8"))
 FS = json.loads((HERE / "figure_sources.json").read_text(encoding="utf-8"))
-MS = (STAGE3 / "Manuscript_en_v1_JOMT.md").read_text(encoding="utf-8")
-APP = (STAGE3 / "Appendix_en_v1_JOMT.md").read_text(encoding="utf-8")
+MS = (STAGE3 / "Manuscript_en_v4_JOMT.md").read_text(encoding="utf-8")
+APP = (STAGE3 / "Appendix_en_v2_JOMT.md").read_text(encoding="utf-8")
 
 checks = []
 fails = []

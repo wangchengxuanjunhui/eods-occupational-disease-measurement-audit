@@ -1,0 +1,25 @@
+## VERDICT (Accept / Minor revision / Major revision / Reject)
+Minor revision
+
+## Q1
+Provides a detailed audit of Eurostat EODS, highlighting coding and reporting discontinuities and their impact on the reported statistics.
+
+## Q2
+The text shows the comparison with a counterfactual scenario, indicating that the 2023 increase is 26.69% stronger than the dumbest reasonable benchmark. However, the comparison is not as strong as the M75 increase, which is 172.21% stronger.
+
+## Q3
+No conclusions exceed the evidence provided in the text. The conclusions are well-supported by the results and are consistent with the findings.
+
+## Q4
+JOMT would accept this with minor revisions to improve clarity and detail.
+
+## P0 (if none: "None. No P0 remains.")
+None. No P0 remains.
+
+## P1
+- The text could benefit from a clearer explanation of the counterfactual scenario and its implications.
+- More detailed discussion on the implications of the EU INDEX and its divergence from the count index.
+
+## P2
+- Additional discussion on the potential impact of the 2020 trough on the reported statistics.
+- More context on the specific coding changes in France and their implications.

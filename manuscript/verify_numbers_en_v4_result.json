@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-27 08:05:23",
-  "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Manuscript_en_v1_JOMT.md",
-  "appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Appendix_en_v1_JOMT.md",
+  "checked_at": "2026-12-27 08:44:52",
+  "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Manuscript_en_v4_JOMT.md",
+  "appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Appendix_en_v2_JOMT.md",
   "structure": {
-    "abstract_words": 347,
-    "body_words": 7000,
+    "abstract_words": 349,
+    "body_words": 6999,
     "references": 26,
     "jomt_self_citations": 5,
     "main_tables": 2,

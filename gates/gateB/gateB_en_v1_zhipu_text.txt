@@ -1,0 +1,29 @@
+## VERDICT
+Accept
+
+## Q1 Contribution
+The manuscript provides a comprehensive measurement audit of the Eurostat European Occupational Diseases Statistics (EODS), highlighting the impact of coding corrections and reporting practices on the recorded data.
+
+## Q2 Benchmark comparison
+The study is significantly stronger than simply reporting the published 2013-2023 +13.6% change, the 2023 +26.7% jump, or the EU INDEX of 87.1 for 2024. It goes beyond descriptive statistics to analyze the reasons behind the changes and their implications for the interpretation of EODS data.
+
+## Q3 Conclusion versus evidence
+The conclusions are well-supported by the evidence presented. The manuscript avoids causal language and does not make over-interpretative claims. The French counterfactual and the Italian 2023 signal are appropriately described as requiring further investigation.
+
+## Q4 Journal fit
+Yes. The manuscript fits the scope of the Journal of Occupational Medicine and Toxicology, as it addresses the diagnosis, prevention, management, and scientific analysis of occupational health, including occupational toxicology.
+
+## P0 - must fix before submission
+None. No P0 remains.
+
+## P1 - important but not blocking
+1. Table 1: The "Gap (points)" column should be labeled as "Gap (index points)" for clarity.
+2. Table 2: The "Dispersion" column should be labeled as "Pearson dispersion" to match the terminology used in the text.
+3. Figure 1B: The x-axis label should be "Year" instead of "Index" to be consistent with the text.
+4. Figure 2B: The x-axis label should be "M75 level in 2022" instead of "2022 M75 level" for clarity.
+
+## Other comments
+The manuscript is well-organized and clearly written. The analysis is thorough, and the results are presented in a logical manner. The references are relevant and well-documented.
+
+## FINAL STATEMENT
+No P0 remains. The manuscript is acceptable for publication in the Journal of Occupational Medicine and Toxicology.

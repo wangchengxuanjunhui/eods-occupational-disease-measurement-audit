@@ -1,7 +1,7 @@
 [
   {
-    "file": "论文流水线\\阶段3-B-职业病登记测量审计\\STROBE_checklist_en_v1.md",
-    "chars": 14387,
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\STROBE_checklist_en_v4.md",
+    "chars": 14595,
     "level": "PASS",
     "reason": "无阻断项、无警告项",
     "ai": {
@@ -107,7 +107,7 @@
         {
           "index": 19,
           "score": 18.0,
-          "len": 438
+          "len": 529
         },
         {
           "index": 20,
@@ -116,8 +116,8 @@
         },
         {
           "index": 21,
-          "score": 12.0,
-          "len": 524
+          "score": 10.5,
+          "len": 536
         },
         {
           "index": 22,
@@ -192,7 +192,7 @@
         {
           "index": 36,
           "score": 9.0,
-          "len": 376
+          "len": 481
         },
         {
           "index": 37,
@@ -264,8 +264,19 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "limitation",
-        "offset": 12321,
-        "end": 12331,
+        "offset": 6819,
+        "end": 6829,
+        "line": 23,
+        "paragraph": 3
+      },
+      {
+        "rule": "limitation_marker",
+        "label": "局限性表述",
+        "severity": "advisory",
+        "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+        "match": "limitation",
+        "offset": 12424,
+        "end": 12434,
         "line": 40,
         "paragraph": 3
       },
@@ -275,8 +286,8 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "Limitation",
-        "offset": 12358,
-        "end": 12368,
+        "offset": 12461,
+        "end": 12471,
         "line": 40,
         "paragraph": 3
       },
@@ -286,8 +297,8 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "limitation",
-        "offset": 12745,
-        "end": 12755,
+        "offset": 12953,
+        "end": 12963,
         "line": 41,
         "paragraph": 3
       },
@@ -297,13 +308,20 @@
         "severity": "advisory",
         "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
         "match": "limitation",
-        "offset": 13456,
-        "end": 13466,
+        "offset": 13664,
+        "end": 13674,
         "line": 42,
         "paragraph": 3
       }
     ],
     "suppressed": [
+      {
+        "rule": "hedge",
+        "label": "对冲词密度",
+        "count": 1,
+        "per_1000": 0.07,
+        "reason": "未达密度门控（单次/低频不处理）"
+      },
       {
         "rule": "llm_words",
         "label": "LLM 高频词",

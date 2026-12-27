@@ -1,0 +1,35 @@
+You are an independent peer reviewer for the Journal of Occupational Medicine and Toxicology (JOMT, BMC/Springer Nature; SCIE). This is a RE-REVIEW of version v2 of a measurement audit of Eurostat EODS 2013-2023. In v1, another reviewer found one P0: the statement that the NACE by disease cross-tabulation had 29-42 missing cells per year "less than 0.3% of cells" was wrong. In v2 this is corrected to "29 to 42 missing cells out of 352 cells per year (8.2% to 11.9%)". The manuscript also softened over-attribution of the 2023 increase to France, qualified the median statement, added an HC1 serial-correlation caveat, and added an abstract sentence on quasi-Poisson disagreement.
+
+TASKS: Confirm whether the P0 fix is correct and whether any P0 remains; answer the four questions; list remaining P1/P2. Respond in English, terse.
+
+OUTPUT:
+## VERDICT (Accept / Minor revision / Major revision / Reject)
+## P0 CHECK: state FIXED/NOT FIXED and then "No P0 remains." or list remaining P0.
+## Q1 (one-sentence contribution)
+## Q2 (benchmark comparison)
+## Q3 (conclusion vs evidence)
+## Q4 (journal fit)
+## P1
+## P2
+
+TITLE: Measurement audit of recognised occupational diseases in the European Union, 2013-2023: coding discontinuities, the EU INDEX, and reporting completeness in Eurostat EODS
+
+ABSTRACT v2:
+
+**Background:** The European Occupational Diseases Statistics (EODS) report recognised occupational diseases from 24 EU member states and Switzerland, but counts depend on recognition, coding and reporting practice. We audited the 2013–2023 series, the EU INDEX and discontinuities.
+
+**Methods:** We analysed four Eurostat EODS tables (updated 14 December 2026) and 21 national CSVs. Main window 2013–2023; 2024 provisional. We compared published counts with a counterfactual removing the 2023 French shoulder-lesion (M75) jump and with 2013–2022, estimated trends with log-linear and quasi-Poisson models, decomposed the 2023 increase, reconstructed the median-based EU INDEX, and examined the unknown-industry (NACE UNK) share.
+
+**Results:** Recorded cases rose from 92,601 (2013) to 105,159 (2023); 2023 increased by 22,153 (26.69%), including 16,790 M75 cases (172.21%). France recorded an M75 increase of 15,393 (107 to 15,500; 91.7% of the EU M75 increase) and a total increase of 16,570 (74.8% of the EU total), attributed by French metadata to a corrected mapping reclassifying cases to M759. Counterfactual 2023 values were 89,766 and 11,147 for M75 (+8.14% and +14.33%). The official total trend was −0.522%/year (95% CI −2.680 to 1.683; p=0.640) over 2013–2023, −1.815% (−3.02 to −0.596; p=0.004) over 2013–2022 and −1.235% (−2.38 to −0.077; p=0.037) counterfactually; quasi-Poisson IRRs agreed in direction, but the counterfactual total CI included 1 (p=0.073) and the estimators disagreed for M75. EU INDEX was 98.1 against a count index of 113.6 in 2023 (gap 15.5) and 87.1 against 127.4 in 2024 (gap 40.3). The NACE UNK share fell from 29.59% (2013) to 7.67% (2023), with a 2016 redistribution (UNK −14,062, known +12,962, total −1,100); the 2020 trough (−24.1%) concentrated in Spain, France and Italy (89.6%).
+
+**Conclusions:** EODS counts and their divergence from the median-based EU INDEX reflect coding, reporting and recognition practice. Trend analyses should report parallel series, unknown-category shares and index construction before interpreting changes as burden.
+
+**Keywords:** occupational diseases; health statistics; measurement; European Union; surveillance; musculoskeletal diseases
+
+
+KEY v2 CHANGES: missing cross cells 29 to 42 out of 352 cells per year (8.2% to 11.9%); "largest relative annual increase ... coincided with a documented French coding correction"; 2016 redistribution "is consistent with a completeness discontinuity"; median "much less sensitive to a large outlier; a change in a country located at or near the median can still move the EU INDEX"; Limitations add "HC1 standard errors do not account for positive serial correlation in administrative series, so the trend intervals may be too narrow"; abstract adds "quasi-Poisson IRRs agreed in direction, but the counterfactual total CI included 1 (p=0.073) and the estimators disagreed for M75"; quasi-Poisson IRR clarified as count ratio per year (no person-time denominator).
+
+CONCLUSIONS v2:
+
+The Eurostat EODS aggregate series, the EU INDEX and the industry and occupation tables are three distinct measurements with different sensitivity to national coding and reporting. In 2013–2023, the largest relative annual increase in recognised occupational diseases was largely driven by a French coding correction concentrated in shoulder lesions, which moved the count index but not the median-based EU INDEX. A second discontinuity in 2016 redistributed cases across known and unknown industry and occupation categories, and the 2020 trough coincided with the pandemic and the exclusion of COVID-19 from the shortlist. These findings argue for reading EODS as an administrative record of recognition, for reporting parallel series and unknown-category shares, and for documenting classification changes before interpreting aggregate trends as occupational disease burden.
+

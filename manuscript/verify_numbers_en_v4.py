@@ -26,11 +26,11 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = Path(__file__).resolve().parent
 PIPE = HERE.parent
 S2 = PIPE / "阶段2-B-职业病登记测量审计"
-MS = HERE / "Manuscript_en_v1_JOMT.md"
-APP = HERE / "Appendix_en_v1_JOMT.md"
+MS = HERE / "Manuscript_en_v4_JOMT.md"
+APP = HERE / "Appendix_en_v2_JOMT.md"
 FIG = HERE / "figures" / "figure_sources.json"
 VF = HERE / "figures" / "verify_figures.json"
-RESULT_PATH = HERE / "verify_numbers_en_v1_result.json"
+RESULT_PATH = HERE / "verify_numbers_en_v4_result.json"
 
 R = json.loads((S2 / "results_stage2.json").read_text(encoding="utf-8"))
 EXT = json.loads((S2 / "external_validation.json").read_text(encoding="utf-8"))
@@ -96,7 +96,7 @@ expect("8,512 non-empty cells", "cells_n2_text")
 expect("5,420 for `hsw_occ_isco`", "cells_isco_text")
 expect("252 for `hsw_occ_ina`", "cells_ina_text")
 expect("312 for `hsw_occ_cnr`", "cells_cnr_text")
-expect("29 to 42 missing cells per year (29 in 2022, 42 in 2014 and 41 in 2023)", "missing_cross")
+expect("29 to 42 missing cells out of 352 cells per year (8.2% to 11.9%): 29 in 2022, 42 in 2014 and 41 in 2023", "missing_cross")
 expect("92,612, which is 11 cases above", "isco_2013_diff")
 ck(di["sum16_diseases_vs_total"]["2013"]["diff"] == -5, "sum16_2013")
 ck(di["sum16_diseases_vs_total"]["2019"]["diff"] == 2, "sum16_2019")
@@ -131,7 +131,7 @@ expect("22,153 (26.69%)", "delta_total_2023")
 expect("16,790 M75 cases (172.21%)", "delta_m75_2023")
 expect("105,159 (2023)", "total_2023_abs")
 expect("117,979", "total_2024_text")
-expect("12,820 cases (12.19%)", "delta_2023_2024")
+expect("12,820 (12.19%)", "delta_2023_2024")
 expect("13.56%", "change_2013_2023")
 expect("197.97%", "m75_change_2013_2023")
 expect("26.69%", "pct_total_2023")

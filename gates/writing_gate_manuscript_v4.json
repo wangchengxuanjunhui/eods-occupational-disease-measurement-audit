@@ -1,12 +1,12 @@
 [
   {
-    "file": "论文流水线\\阶段3-B-职业病登记测量审计\\Manuscript_en_v1_JOMT.md",
-    "chars": 57523,
+    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Manuscript_en_v4_JOMT.md",
+    "chars": 57541,
     "level": "PASS_WITH_WARN",
     "reason": "存在 3 处警告项，需逐条判断后改写",
     "ai": {
       "available": true,
-      "ai_score": 31.6,
+      "ai_score": 32.9,
       "risk": "low",
       "paragraphs": [
         {
@@ -46,23 +46,23 @@
         },
         {
           "index": 7,
-          "score": 37.1,
-          "len": 333
+          "score": 35.7,
+          "len": 282
         },
         {
           "index": 8,
-          "score": 34.7,
-          "len": 482
+          "score": 35.7,
+          "len": 445
         },
         {
           "index": 9,
-          "score": 51.2,
-          "len": 979
+          "score": 52.5,
+          "len": 1095
         },
         {
           "index": 10,
-          "score": 58.6,
-          "len": 298
+          "score": 63.9,
+          "len": 264
         },
         {
           "index": 11,
@@ -112,12 +112,12 @@
         {
           "index": 20,
           "score": 8.0,
-          "len": 996
+          "len": 951
         },
         {
           "index": 21,
           "score": 14.7,
-          "len": 435
+          "len": 424
         },
         {
           "index": 22,
@@ -131,8 +131,8 @@
         },
         {
           "index": 24,
-          "score": 11.2,
-          "len": 398
+          "score": 10.1,
+          "len": 494
         },
         {
           "index": 25,
@@ -151,8 +151,8 @@
         },
         {
           "index": 28,
-          "score": 18.4,
-          "len": 1173
+          "score": 19.5,
+          "len": 1184
         },
         {
           "index": 29,
@@ -186,8 +186,8 @@
         },
         {
           "index": 35,
-          "score": 12.5,
-          "len": 831
+          "score": 10.3,
+          "len": 771
         },
         {
           "index": 36,
@@ -201,13 +201,13 @@
         },
         {
           "index": 38,
-          "score": 14.9,
-          "len": 742
+          "score": 16.8,
+          "len": 735
         },
         {
           "index": 39,
-          "score": 19.6,
-          "len": 733
+          "score": 20.1,
+          "len": 693
         },
         {
           "index": 40,
@@ -216,8 +216,8 @@
         },
         {
           "index": 41,
-          "score": 26.4,
-          "len": 508
+          "score": 19.6,
+          "len": 498
         },
         {
           "index": 42,
@@ -271,8 +271,8 @@
         },
         {
           "index": 52,
-          "score": 16.8,
-          "len": 1118
+          "score": 17.2,
+          "len": 1207
         },
         {
           "index": 53,
@@ -291,8 +291,8 @@
         },
         {
           "index": 56,
-          "score": 11.4,
-          "len": 711
+          "score": 11.3,
+          "len": 727
         },
         {
           "index": 57,
@@ -322,7 +322,7 @@
         {
           "index": 62,
           "score": 20.7,
-          "len": 798
+          "len": 796
         },
         {
           "index": 63,
@@ -336,8 +336,8 @@
         },
         {
           "index": 65,
-          "score": 25.3,
-          "len": 545
+          "score": 18.1,
+          "len": 519
         },
         {
           "index": 66,
@@ -346,8 +346,8 @@
         },
         {
           "index": 67,
-          "score": 12.6,
-          "len": 1681
+          "score": 11.4,
+          "len": 1660
         },
         {
           "index": 68,
@@ -357,7 +357,7 @@
         {
           "index": 69,
           "score": 10.5,
-          "len": 1041
+          "len": 869
         },
         {
           "index": 70,
@@ -366,13 +366,13 @@
         },
         {
           "index": 71,
-          "score": 8.0,
-          "len": 924
+          "score": 10.5,
+          "len": 814
         },
         {
           "index": 72,
           "score": 4.0,
-          "len": 1498
+          "len": 1633
         },
         {
           "index": 73,
@@ -381,8 +381,8 @@
         },
         {
           "index": 74,
-          "score": 19.1,
-          "len": 847
+          "score": 17.3,
+          "len": 876
         },
         {
           "index": 75,
@@ -586,8 +586,8 @@
         },
         {
           "index": 115,
-          "score": 26.0,
-          "len": 165
+          "score": 27.1,
+          "len": 171
         },
         {
           "index": 116,
@@ -652,7 +652,7 @@
         {
           "index": 128,
           "score": 8.0,
-          "len": 483
+          "len": 629
         },
         {
           "index": 129,
@@ -662,7 +662,7 @@
         {
           "index": 130,
           "score": 24.0,
-          "len": 129
+          "len": 137
         },
         {
           "index": 131,
@@ -792,17 +792,17 @@
         {
           "index": 156,
           "score": 37.2,
-          "len": 642
+          "len": 638
         },
         {
           "index": 157,
           "score": 36.1,
-          "len": 512
+          "len": 510
         },
         {
           "index": 158,
           "score": 35.7,
-          "len": 456
+          "len": 454
         }
       ]
     },
@@ -813,8 +813,8 @@
         "severity": "warn",
         "advice": "密度门控；单次出现不必改，≥阈值时用具体证据替换（'robust performance' → 'RMSE 2.1→1.3'）。",
         "match": "robust",
-        "offset": 6914,
-        "end": 6920,
+        "offset": 6908,
+        "end": 6914,
         "line": 33,
         "paragraph": 17
       },
@@ -824,8 +824,8 @@
         "severity": "warn",
         "advice": "密度门控；单次出现不必改，≥阈值时用具体证据替换（'robust performance' → 'RMSE 2.1→1.3'）。",
         "match": "robust",
-        "offset": 11903,
-        "end": 11909,
+        "offset": 11937,
+        "end": 11943,
         "line": 57,
         "paragraph": 29
       },
@@ -835,8 +835,8 @@
         "severity": "warn",
         "advice": "密度门控；单次出现不必改，≥阈值时用具体证据替换（'robust performance' → 'RMSE 2.1→1.3'）。",
         "match": "robust",
-        "offset": 55414,
-        "end": 55420,
+        "offset": 55440,
+        "end": 55446,
         "line": 251,
         "paragraph": 95
       },
@@ -848,7 +848,7 @@
         "match": "Eurostat publishes the European Occupati…",
         "line": 27,
         "paragraph": 14,
-        "offset": 3031
+        "offset": 3025
       },
       {
         "rule": "long_sentence",
@@ -858,7 +858,7 @@
         "match": "The value of such a collection lies in i…",
         "line": 29,
         "paragraph": 15,
-        "offset": 3706
+        "offset": 3700
       },
       {
         "rule": "long_sentence",
@@ -868,7 +868,7 @@
         "match": "These measurement properties are widely …",
         "line": 31,
         "paragraph": 16,
-        "offset": 5102
+        "offset": 5096
       },
       {
         "rule": "long_sentence",
@@ -878,7 +878,7 @@
         "match": "What the literature has not treated as a…",
         "line": 33,
         "paragraph": 17,
-        "offset": 6229
+        "offset": 6223
       },
       {
         "rule": "long_sentence",
@@ -888,7 +888,7 @@
         "match": "We therefore conducted a measurement aud…",
         "line": 35,
         "paragraph": 18,
-        "offset": 7141
+        "offset": 7135
       },
       {
         "rule": "long_sentence",
@@ -898,17 +898,27 @@
         "match": "A further descriptive module covers the …",
         "line": 35,
         "paragraph": 18,
-        "offset": 7903
+        "offset": 7897
       },
       {
         "rule": "long_sentence",
         "label": "超长句",
         "severity": "advisory",
         "advice": "拆成 2-3 个短句，主谓宾显性化。",
-        "match": "The main analysis window was 2013–2023 (…",
+        "match": "We used four Eurostat EODS datasets retr…",
+        "line": 41,
+        "paragraph": 21,
+        "offset": 8229
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The main analysis window was 2013–2023. …",
         "line": 43,
         "paragraph": 22,
-        "offset": 9233
+        "offset": 9182
       },
       {
         "rule": "long_sentence",
@@ -918,7 +928,7 @@
         "match": "The shortlist covers 16 disease codes: C…",
         "line": 47,
         "paragraph": 24,
-        "offset": 9708
+        "offset": 9646
       },
       {
         "rule": "long_sentence",
@@ -928,7 +938,7 @@
         "match": "The count index for a given year is the …",
         "line": 49,
         "paragraph": 25,
-        "offset": 10121
+        "offset": 10059
       },
       {
         "rule": "long_sentence",
@@ -938,7 +948,7 @@
         "match": "We constructed three parallel series for…",
         "line": 51,
         "paragraph": 26,
-        "offset": 10521
+        "offset": 10555
       },
       {
         "rule": "long_sentence",
@@ -948,7 +958,7 @@
         "match": "The unknown-industry share is the NACE U…",
         "line": 53,
         "paragraph": 27,
-        "offset": 11192
+        "offset": 11226
       },
       {
         "rule": "long_sentence",
@@ -958,7 +968,7 @@
         "match": "Counts and percentages describe the seri…",
         "line": 57,
         "paragraph": 29,
-        "offset": 11670
+        "offset": 11704
       },
       {
         "rule": "long_sentence",
@@ -968,7 +978,7 @@
         "match": "The 2023 increase was decomposed by coun…",
         "line": 59,
         "paragraph": 30,
-        "offset": 12845
+        "offset": 12890
       },
       {
         "rule": "long_sentence",
@@ -978,7 +988,7 @@
         "match": "EU INDEX divergence was examined by comp…",
         "line": 61,
         "paragraph": 31,
-        "offset": 13427
+        "offset": 13472
       },
       {
         "rule": "long_sentence",
@@ -988,7 +998,7 @@
         "match": "Changes in NACE UNK and ISCO UNK were su…",
         "line": 63,
         "paragraph": 32,
-        "offset": 14233
+        "offset": 14278
       },
       {
         "rule": "long_sentence",
@@ -998,7 +1008,7 @@
         "match": "Ten sensitivity analyses were prespecifi…",
         "line": 65,
         "paragraph": 33,
-        "offset": 14602
+        "offset": 14647
       },
       {
         "rule": "long_sentence",
@@ -1008,7 +1018,7 @@
         "match": "External comparisons included the worked…",
         "line": 67,
         "paragraph": 34,
-        "offset": 15028
+        "offset": 15073
       },
       {
         "rule": "long_sentence",
@@ -1018,7 +1028,17 @@
         "match": "The analysis was deterministic and used …",
         "line": 71,
         "paragraph": 36,
-        "offset": 15432
+        "offset": 15477
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The four API datasets contained 8,512 no…",
+        "line": 77,
+        "paragraph": 39,
+        "offset": 16300
       },
       {
         "rule": "long_sentence",
@@ -1028,7 +1048,7 @@
         "match": "The seven derived panels contained 12 an…",
         "line": 79,
         "paragraph": 40,
-        "offset": 17059
+        "offset": 17037
       },
       {
         "rule": "long_sentence",
@@ -1038,7 +1058,7 @@
         "match": "Recorded cases across the shortlist numb…",
         "line": 83,
         "paragraph": 42,
-        "offset": 17843
+        "offset": 17781
       },
       {
         "rule": "long_sentence",
@@ -1048,7 +1068,7 @@
         "match": "The official total trend over 2013–2023 …",
         "line": 85,
         "paragraph": 43,
-        "offset": 18353
+        "offset": 18281
       },
       {
         "rule": "long_sentence",
@@ -1058,7 +1078,7 @@
         "match": "The M75 series behaved differently. The …",
         "line": 87,
         "paragraph": 44,
-        "offset": 19392
+        "offset": 19320
       },
       {
         "rule": "long_sentence",
@@ -1068,7 +1088,7 @@
         "match": "The slope-difference test between the of…",
         "line": 89,
         "paragraph": 45,
-        "offset": 20333
+        "offset": 20261
       },
       {
         "rule": "long_sentence",
@@ -1078,7 +1098,7 @@
         "match": "The 2023 total increase of 22,153 cases …",
         "line": 93,
         "paragraph": 47,
-        "offset": 20715
+        "offset": 20643
       },
       {
         "rule": "long_sentence",
@@ -1088,7 +1108,7 @@
         "match": "The French increase was concentrated in …",
         "line": 95,
         "paragraph": 48,
-        "offset": 21508
+        "offset": 21436
       },
       {
         "rule": "long_sentence",
@@ -1098,7 +1118,7 @@
         "match": "Italy's increase was different in struct…",
         "line": 97,
         "paragraph": 49,
-        "offset": 22178
+        "offset": 22106
       },
       {
         "rule": "long_sentence",
@@ -1108,7 +1128,7 @@
         "match": "The industry and occupation distribution…",
         "line": 99,
         "paragraph": 50,
-        "offset": 22619
+        "offset": 22547
       },
       {
         "rule": "long_sentence",
@@ -1118,7 +1138,7 @@
         "match": "The count index and the EU INDEX tracked…",
         "line": 103,
         "paragraph": 52,
-        "offset": 24178
+        "offset": 24106
       },
       {
         "rule": "long_sentence",
@@ -1128,7 +1148,7 @@
         "match": "The published methodological note explai…",
         "line": 105,
         "paragraph": 53,
-        "offset": 24891
+        "offset": 24819
       },
       {
         "rule": "long_sentence",
@@ -1138,7 +1158,7 @@
         "match": "The median reconstruction from public co…",
         "line": 107,
         "paragraph": 54,
-        "offset": 26011
+        "offset": 26028
       },
       {
         "rule": "long_sentence",
@@ -1148,7 +1168,7 @@
         "match": "The NACE UNK share fell from 29.59% (27,…",
         "line": 111,
         "paragraph": 56,
-        "offset": 27557
+        "offset": 27574
       },
       {
         "rule": "long_sentence",
@@ -1158,7 +1178,7 @@
         "match": "The steepest change occurred between 201…",
         "line": 113,
         "paragraph": 57,
-        "offset": 28271
+        "offset": 28288
       },
       {
         "rule": "long_sentence",
@@ -1168,7 +1188,7 @@
         "match": "The same issue affects comparisons of in…",
         "line": 115,
         "paragraph": 58,
-        "offset": 28984
+        "offset": 29017
       },
       {
         "rule": "long_sentence",
@@ -1178,7 +1198,7 @@
         "match": "Between 2019 and 2020 the total fell by …",
         "line": 119,
         "paragraph": 60,
-        "offset": 30403
+        "offset": 30436
       },
       {
         "rule": "long_sentence",
@@ -1188,7 +1208,17 @@
         "match": "From 2020 to 2023 the total rose by 34,0…",
         "line": 121,
         "paragraph": 61,
-        "offset": 30912
+        "offset": 30945
+      },
+      {
+        "rule": "long_sentence",
+        "label": "超长句",
+        "severity": "advisory",
+        "advice": "拆成 2-3 个短句，主谓宾显性化。",
+        "match": "The occupational cancer table's C total …",
+        "line": 125,
+        "paragraph": 63,
+        "offset": 32170
       },
       {
         "rule": "long_sentence",
@@ -1198,7 +1228,7 @@
         "match": "The main sensitivity results are summari…",
         "line": 129,
         "paragraph": 65,
-        "offset": 32963
+        "offset": 32994
       },
       {
         "rule": "long_sentence",
@@ -1208,7 +1238,7 @@
         "match": "The worked examples in the EU INDEX meth…",
         "line": 131,
         "paragraph": 66,
-        "offset": 34379
+        "offset": 34410
       },
       {
         "rule": "long_sentence",
@@ -1218,7 +1248,7 @@
         "match": "This measurement audit of Eurostat EODS,…",
         "line": 135,
         "paragraph": 68,
-        "offset": 34941
+        "offset": 34946
       },
       {
         "rule": "long_sentence",
@@ -1228,7 +1258,7 @@
         "match": "These findings do not make EODS uninform…",
         "line": 137,
         "paragraph": 69,
-        "offset": 36624
+        "offset": 36608
       },
       {
         "rule": "long_sentence",
@@ -1238,7 +1268,7 @@
         "match": "Stocks et al. pooled trends from ten nat…",
         "line": 139,
         "paragraph": 70,
-        "offset": 37881
+        "offset": 37865
       },
       {
         "rule": "long_sentence",
@@ -1248,17 +1278,17 @@
         "match": "First, aggregate EODS trends should be r…",
         "line": 141,
         "paragraph": 71,
-        "offset": 38976
+        "offset": 38788
       },
       {
         "rule": "long_sentence",
         "label": "超长句",
         "severity": "advisory",
         "advice": "拆成 2-3 个短句，主谓宾显性化。",
-        "match": "For occupational physicians, epidemiolog…",
+        "match": "Several implications follow. Recognition…",
         "line": 143,
         "paragraph": 72,
-        "offset": 40479
+        "offset": 40291
       },
       {
         "rule": "long_sentence",
@@ -1268,7 +1298,7 @@
         "match": "This audit is limited by its aggregate a…",
         "line": 145,
         "paragraph": 73,
-        "offset": 41405
+        "offset": 41107
       },
       {
         "rule": "long_sentence",
@@ -1278,7 +1308,7 @@
         "match": "The Eurostat EODS aggregate series, the …",
         "line": 149,
         "paragraph": 75,
-        "offset": 42921
+        "offset": 42758
       },
       {
         "rule": "long_sentence",
@@ -1288,7 +1318,7 @@
         "match": "CI: confidence interval; CNAM: Caisse na…",
         "line": 171,
         "paragraph": 86,
-        "offset": 45012
+        "offset": 44878
       },
       {
         "rule": "long_sentence",
@@ -1298,7 +1328,7 @@
         "match": "Count index, EU aggregate count relative…",
         "line": 221,
         "paragraph": 92,
-        "offset": 52318
+        "offset": 52190
       },
       {
         "rule": "long_sentence",
@@ -1308,15 +1338,15 @@
         "match": "Annual change from log-linear OLS with H…",
         "line": 251,
         "paragraph": 95,
-        "offset": 55371
+        "offset": 55397
       }
     ],
     "suppressed": [
       {
         "rule": "hedge",
         "label": "对冲词密度",
-        "count": 3,
-        "per_1000": 0.05,
+        "count": 4,
+        "per_1000": 0.07,
         "reason": "未达密度门控（单次/低频不处理）"
       },
       {

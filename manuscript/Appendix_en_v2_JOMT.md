@@ -1,6 +1,6 @@
 # Additional file 1. Appendix tables for the measurement audit of recognised occupational diseases in the European Union, 2013–2023
 
-> Companion to `Manuscript_en_v1_JOMT.md` (Journal of Occupational Medicine and Toxicology, research article). All values are recognised occupational disease cases from Eurostat EODS as published (updated 14 December 2026) unless stated otherwise. Derived panels: `阶段2-B-职业病登记测量审计/`; scripts: `_src/round019_eods/stage2/`. 2024 values are aggregate-only provisional figures.
+Companion to Manuscript_en_v4_JOMT.md (Journal of Occupational Medicine and Toxicology, research article). All values are recognised occupational disease cases from Eurostat EODS as published (updated 14 December 2026) unless stated otherwise. Derived panels: 阶段2-B-职业病登记测量审计/; scripts: _src/round019_eods/stage2/. 2024 values are aggregate-only provisional figures.
 
 ## Table A1. Recognised cases by shortlisted disease, 2013–2024, with 2023 index comparison and country contributions
 
@@ -50,10 +50,10 @@ a2024 values are aggregate-only provisional figures (Eurostat metadata: 2013–2
 | R | Arts, entertainment and recreation | 220 | 385 | 75.00 | 0.24 | 0.37 | 0.34 | 0.40 | 28 | 79 | 51 |
 | S | Other service activities | 1,691 | 3,021 | 78.65 | 1.83 | 2.87 | 2.59 | 3.11 | 418 | 881 | 463 |
 | T | Activities of households as employers | 33 | 69 | 109.09 | 0.04 | 0.07 | 0.05 | 0.07 | 5 | 9 | 4 |
-| U | Activities of extraterritorial organisations and bodies | 124 | 5 | -95.97 | 0.13 | 0.00 | 0.19 | 0.01 | 1 |  |  |
+| U | Activities of extraterritorial organisations and bodies | 124 | 5 | -95.97 | 0.13 | 0.00 | 0.19 | 0.01 | 1 | 0 | -1 |
 | UNK | Not known / not reported | 27,397 | 8,062 | -70.57 | 29.59 | 7.67 |  |  | 1,072 | 2,000 | 928 |
 
-Shares including UNK use the total of all 22 categories as denominator; shares excluding UNK use the 21 known industries as denominator (blank for UNK). Categories T and U are voluntary in the Eurostat submission.
+Shares including UNK use the total of all 22 categories as denominator; shares excluding UNK use the 21 known industries as denominator (blank for UNK). Categories T and U are voluntary in the Eurostat submission. In Table A2, the M75 value for category U in 2023 is shown as 0 in line with the 2023 M75 decomposition (the industry panel leaves the cell blank because total U cases in 2023 were 5).
 
 ## Table A3. Cases by ISCO-08 occupation category, 2013, 2022 and 2023, total and M75
 
@@ -90,7 +90,7 @@ OC1-5 and OC7-9 are aggregate categories and are not additive with their constit
 | RO | 838 | 659 | -179 | -0.81 | 1 | 7 | 6 | 0.04 | 0.63 |
 | LU | 184 | 153 | -31 | -0.14 | 35 | 40 | 5 | 0.03 | 0.15 |
 | AT | 1,250 | 1,024 | -226 | -1.02 |  |  | 0 | 0.00 | 0.97 |
-| CH | 2,013 | 2,022 | 9 | 0.04 | 16 | 16 | 0 | 0.00 |  |
+| CH | 2,013 | 2,022 | 9 |  | 16 | 16 | 0 |  |  |
 | FI | 748 | 694 | -54 | -0.24 | 0 | 0 | 0 | 0.00 | 0.66 |
 | MT |  |  | 0 | 0.00 |  |  | 0 | 0.00 |  |
 | BG | 3 | 9 | 6 | 0.03 | 1 | 0 | -1 | -0.01 | 0.01 |
@@ -102,33 +102,33 @@ OC1-5 and OC7-9 are aggregate categories and are not additive with their constit
 | LV | 4,274 | 3,895 | -379 | -1.71 | 657 | 631 | -26 | -0.15 | 3.71 |
 | BE | 1,800 | 2,298 | 498 | 2.25 | 202 | 144 | -58 | -0.35 | 2.19 |
 
-Countries are listed in descending order of their contribution to the 2022–2023 EU total change. Share of EU change is the country change divided by the EU aggregate change (total 22,153; M75 16,790) × 100; negative percentages indicate a decline. The EU2023 share is computed among European Union countries with public CSV rows in 2023 (19 countries, sum 105,040); Switzerland is excluded from that denominator. Country codes: ISO-2.
+Countries are listed in descending order of their contribution to the 2022–2023 EU total change. Share of EU change is the country change divided by the EU aggregate change (total 22,153; M75 16,790) × 100; negative percentages indicate a decline. The EU2023 share is computed among European Union countries with public CSV rows in 2023 (19 countries, sum 105,040); Switzerland is excluded from that denominator; because Switzerland is not part of the EU aggregate, its shares of the EU change are not shown. Country codes: ISO-2.
 
 ## Table A5. National CSV coverage, 2013–2023
 
-| Country | Years present | Missing years | Disease codes reported | Missing codes from shortlist | M75 reported |
-|---|---|---|---:|---|---|
-| AT | 2013–2023 (11 years) | none | 13 | M51,M65,M75 | no |
-| BE | 2013–2023 (11 years) | none | 16 | none | yes |
-| BG | 2013–2023 (11 years) | none | 10 | C45,I73,J92,L24,M65,M70 | yes |
-| CH | 2013–2023 (11 years) | none | 16 | none | yes |
-| CZ | 2013–2023 (11 years) | none | 15 | M51 | yes |
-| DK | 2013,2014,2015,2016,2017,2018,2019,2020,2022,2023 (10 years) | 2021 | 16 | none | yes |
-| ES | 2018–2023 (6 years) | 2013,2014,2015,2016,2017 | 16 | none | yes |
-| FI | 2013–2023 (11 years) | none | 15 | M51 | yes |
-| FR | 2013–2023 (11 years) | none | 16 | none | yes |
-| HR | 2013–2023 (11 years) | none | 16 | none | yes |
-| HU | 2013–2023 (11 years) | none | 14 | H83,J92 | yes |
-| IT | 2013–2023 (11 years) | none | 16 | none | yes |
-| LT | 2013–2023 (11 years) | none | 11 | C34,C45,J61,J92,L24 | yes |
-| LU | 2017–2023 (7 years) | 2013,2014,2015,2016 | 13 | H83,I73,L24 | yes |
-| LV | 2016–2023 (8 years) | 2013,2014,2015 | 11 | C45,J61,J62,J92,L24 | yes |
-| MT | 2014,2015,2016,2017,2018,2020 (6 years) | 2013,2019,2021,2022,2023 | 6 | C34,H83,I73,J62,L23,L24,M51,M65,M75,M77 | no |
-| NL | 2013–2023 (11 years) | none | 13 | J61,J62,J92 | yes |
-| PL | 2013–2023 (11 years) | none | 13 | I73,M51,M65 | yes |
-| RO | 2013–2023 (11 years) | none | 16 | none | yes |
-| SE | 2013–2023 (11 years) | none | 15 | J61 | yes |
-| SK | 2013–2023 (11 years) | none | 15 | J92 | yes |
+| Country | Years present (missing years) | Disease codes reported (missing codes) | M75 reported |
+|---|---|---|---|
+| AT | 2013–2023 (11 years) | 13 (missing M51, M65, M75) | no |
+| BE | 2013–2023 (11 years) | 16 (none missing) | yes |
+| BG | 2013–2023 (11 years) | 10 (missing C45, I73, J92, L24, M65, M70) | yes |
+| CH | 2013–2023 (11 years) | 16 (none missing) | yes |
+| CZ | 2013–2023 (11 years) | 15 (missing M51) | yes |
+| DK | 2013–2023 (10 years; missing 2021) | 16 (none missing) | yes |
+| ES | 2018–2023 (6 years; missing 2013, 2014, 2015, 2016, 2017) | 16 (none missing) | yes |
+| FI | 2013–2023 (11 years) | 15 (missing M51) | yes |
+| FR | 2013–2023 (11 years) | 16 (none missing) | yes |
+| HR | 2013–2023 (11 years) | 16 (none missing) | yes |
+| HU | 2013–2023 (11 years) | 14 (missing H83, J92) | yes |
+| IT | 2013–2023 (11 years) | 16 (none missing) | yes |
+| LT | 2013–2023 (11 years) | 11 (missing C34, C45, J61, J92, L24) | yes |
+| LU | 2017–2023 (7 years; missing 2013, 2014, 2015, 2016) | 13 (missing H83, I73, L24) | yes |
+| LV | 2016–2023 (8 years; missing 2013, 2014, 2015) | 11 (missing C45, J61, J62, J92, L24) | yes |
+| MT | 2014–2020 (6 years; missing 2019) | 6 (missing C34, H83, I73, J62, L23, L24, M51, M65, M75, M77) | no |
+| NL | 2013–2023 (11 years) | 13 (missing J61, J62, J92) | yes |
+| PL | 2013–2023 (11 years) | 13 (missing I73, M51, M65) | yes |
+| RO | 2013–2023 (11 years) | 16 (none missing) | yes |
+| SE | 2013–2023 (11 years) | 15 (missing J61) | yes |
+| SK | 2013–2023 (11 years) | 15 (missing J92) | yes |
 
 EE, IE, CY and SI had no public CSV file; DE, EL and PT did not participate in EODS. A country with no reported cases in a year may have a file with no rows for that year; missing cells are never treated as zero. Austria does not report M51, M65 or M75. Malta's metadata state that no recognised occupational disease cases were reported in 2023.
 
@@ -154,5 +154,4 @@ The C total includes voluntary reports of cancers outside the shortlist and is n
 ## Appendix notes
 
 - Source datasets: Eurostat EODS hsw_occ_n2, hsw_occ_isco, hsw_occ_ina and hsw_occ_cnr (updated 14 December 2026), and 21 national CSV files.
-- The stage 2 report (`阶段2-B-职业病登记测量审计/结果.md`) and result file (`results_stage2.json`) contain the full set of 524 main-analysis assertions and 1,315 independent verification assertions, all of which passed.
-- Derived panels and hashes are recorded in `阶段2-B-职业病登记测量审计/build_meta.json`; external validation is recorded in `external_validation.json`.
+- The stage 2 report (阶段2-B-职业病登记测量审计/结果.md, results_stage2.json) contains 524 main-analysis assertions and 1,315 independent verification assertions, all passed; derived panel hashes are recorded in build_meta.json and external validation in external_validation.json.
