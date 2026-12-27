@@ -1,0 +1,162 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业病登记测量审计\Manuscript_en_v5_OM.md
+- 字数: 36150（段 70）
+- AI 率: 29.1（low）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS** —— 无阻断项、无警告项
+
+## 提示项
+- L9  超长句：Eurostat's European Occupational Disease…
+- L33  超长句：Eurostat publishes the European Occupati…
+- L35  超长句：Comparability depends on measurement. Na…
+- L37  超长句：The EODS aggregate series has not itself…
+- L41  超长句：We retrieved four Eurostat EODS datasets…
+- L43  超长句：The main window was 2013–2023. The API r…
+- L45  超长句：We fitted log-linear ordinary least-squa…
+- L49  超长句：The API datasets were internally consist…
+- …另 24 处提示项（见 --json 完整列表）
+
+## 被密度门控压掉的项（不报，供知情）
+- 对冲词密度：2 次，0.06/千字 — 未达密度门控（单次/低频不处理）
+
+## 段落 AI 率
+- P1 [GREEN] 49.7（76 字）
+- P2 [GREEN] 50.7（154 字）
+- P3 [GREEN] 52.7（95 字）
+- P4 [GREEN] 17.1（14 字）
+- P5 [GREEN] 8.0（488 字）
+- P6 [GREEN] 13.4（11 字）
+- P7 [GREEN] 45.7（211 字）
+- P8 [GREEN] 49.7（90 字）
+- P9 [GREEN] 45.7（350 字）
+- P10 [GREEN] 47.0（699 字）
+- P11 [GREEN] 51.4（226 字）
+- P12 [GREEN] 49.7（123 字）
+- P13 [GREEN] 26.9（22 字）
+- P14 [GREEN] 45.7（205 字）
+- P15 [GREEN] 45.7（232 字）
+- P16 [GREEN] 45.7（305 字）
+- P17 [GREEN] 18.3（15 字）
+- P18 [GREEN] 10.9（482 字）
+- P19 [GREEN] 10.5（795 字）
+- P20 [GREEN] 14.7（580 字）
+- P21 [GREEN] 12.2（10 字）
+- P22 [GREEN] 9.0（941 字）
+- P23 [GREEN] 15.7（878 字）
+- P24 [GREEN] 9.0（1712 字）
+- P25 [GREEN] 12.2（10 字）
+- P26 [GREEN] 25.7（311 字）
+- P27 [GREEN] 26.0（369 字）
+- P28 [GREEN] 39.3（590 字）
+- P29 [GREEN] 12.3（801 字）
+- P30 [GREEN] 9.0（680 字）
+- P31 [GREEN] 16.2（869 字）
+- P32 [GREEN] 19.0（331 字）
+- P33 [GREEN] 34.2（377 字）
+- P34 [GREEN] 9.1（357 字）
+- P35 [GREEN] 24.6（607 字）
+- P36 [GREEN] 12.4（666 字）
+- P37 [GREEN] 13.9（503 字）
+- P38 [GREEN] 49.7（512 字）
+- P39 [GREEN] 15.9（13 字）
+- P40 [GREEN] 10.3（1176 字）
+- P41 [GREEN] 17.0（769 字）
+- P42 [GREEN] 14.7（1098 字）
+- P43 [GREEN] 29.5（1011 字）
+- P44 [GREEN] 21.7（484 字）
+- P45 [GREEN] 22.0（308 字）
+- P46 [GREEN] 18.3（15 字）
+- P47 [GREEN] 37.1（220 字）
+- P48 [GREEN] 45.7（44 字）
+- P49 [GREEN] 31.7（396 字）
+- P50 [GREEN] 49.7（68 字）
+- P51 [GREEN] 50.7（130 字）
+- P52 [GREEN] 50.7（152 字）
+- P53 [GREEN] 44.7（37 字）
+- P54 [GREEN] 45.7（238 字）
+- P55 [GREEN] 19.6（16 字）
+- P56 [GREEN] 19.0（459 字）
+- P57 [GREEN] 15.9（13 字）
+- P58 [GREEN] 17.0（181 字）
+- P59 [GREEN] 14.0（172 字）
+- P60 [GREEN] 13.3（77 字）
+- P61 [GREEN] 14.0（181 字）
+- P62 [GREEN] 8.0（343 字）
+- P63 [GREEN] 8.0（221 字）
+- P64 [GREEN] 8.0（225 字）
+- P65 [GREEN] 13.0（178 字）
+- P66 [GREEN] 8.0（219 字）
+- P67 [GREEN] 13.0（158 字）
+- P68 [GREEN] 13.0（200 字）
+- P69 [GREEN] 8.0（231 字）
+- P70 [GREEN] 8.0（237 字）
+- P71 [GREEN] 8.0（207 字）
+- P72 [GREEN] 8.0（205 字）
+- P73 [GREEN] 8.0（236 字）
+- P74 [GREEN] 14.0（151 字）
+- P75 [GREEN] 13.2（189 字）
+- P76 [GREEN] 8.0（231 字）
+- P77 [GREEN] 14.0（162 字）
+- P78 [GREEN] 8.0（242 字）
+- P79 [GREEN] 13.0（197 字）
+- P80 [GREEN] 9.0（231 字）
+- P81 [GREEN] 15.5（158 字）
+- P82 [GREEN] 8.0（278 字）
+- P83 [GREEN] 8.0（265 字）
+- P84 [GREEN] 8.0（202 字）
+- P85 [GREEN] 8.0（203 字）
+- P86 [GREEN] 8.0（238 字）
+- P87 [GREEN] 11.0（9 字）
+- P88 [GREEN] 39.7（87 字）
+- P89 [GREEN] 27.1（171 字）
+- P90 [GREEN] 53.0（81 字）
+- P91 [GREEN] 53.0（78 字）
+- P92 [GREEN] 53.0（78 字）
+- P93 [GREEN] 53.0（79 字）
+- P94 [GREEN] 53.0（78 字）
+- P95 [GREEN] 53.0（77 字）
+- P96 [GREEN] 53.0（79 字）
+- P97 [GREEN] 53.0（76 字）
+- P98 [GREEN] 53.0（78 字）
+- P99 [GREEN] 53.0（79 字）
+- P100 [GREEN] 53.0（82 字）
+- P101 [GREEN] 23.0（83 字）
+- P102 [GREEN] 8.0（682 字）
+- P103 [GREEN] 39.7（100 字）
+- P104 [GREEN] 24.0（138 字）
+- P105 [GREEN] 23.0（103 字）
+- P106 [GREEN] 23.0（109 字）
+- P107 [GREEN] 23.0（112 字）
+- P108 [GREEN] 23.0（98 字）
+- P109 [GREEN] 23.0（104 字）
+- P110 [GREEN] 23.0（106 字）
+- P111 [GREEN] 23.0（100 字）
+- P112 [GREEN] 23.0（110 字）
+- P113 [GREEN] 23.0（105 字）
+- P114 [GREEN] 23.0（85 字）
+- P115 [GREEN] 23.0（85 字）
+- P116 [GREEN] 23.0（87 字）
+- P117 [GREEN] 23.0（87 字）
+- P118 [GREEN] 23.0（84 字）
+- P119 [GREEN] 23.0（88 字）
+- P120 [GREEN] 23.0（82 字）
+- P121 [GREEN] 23.0（82 字）
+- P122 [GREEN] 23.0（95 字）
+- P123 [GREEN] 23.0（97 字）
+- P124 [GREEN] 23.0（87 字）
+- P125 [GREEN] 23.0（90 字）
+- P126 [GREEN] 23.0（85 字）
+- P127 [GREEN] 23.0（88 字）
+- P128 [GREEN] 8.0（620 字）
+- P129 [GREEN] 22.0（18 字）
+- P130 [GREEN] 37.2（638 字）
+- P131 [GREEN] 10.5（367 字）
+- P132 [GREEN] 36.1（510 字）
+- P133 [GREEN] 9.0（299 字）
+- P134 [GREEN] 35.7（454 字）
+- P135 [GREEN] 8.0（279 字）
+
+
+============================================================
+

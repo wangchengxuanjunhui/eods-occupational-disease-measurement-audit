@@ -1,0 +1,23 @@
+{
+  "manuscript": "Manuscript_en_v4_OM.md",
+  "manuscript_sha256": "78f07b79b513ca6461c26ebbc9070ed9e86738eeb364c01e8d9eae372e98c96f",
+  "appendix": "Appendix_OM_v2.md",
+  "appendix_sha256": "d9f5ee9f30e15a8c0f6158c6e2e52c9ed3259d0d812d5d57fbcff75e86c95c8c",
+  "prompts": {
+    "gateB_om_v4_prompt_deepseek.txt": {
+      "chars": 55989,
+      "sha256": "e19836e1be85415a55421f1813e4b22ded33cc95698ac9c9a73b2544e5038f5d",
+      "bytes": 56425
+    },
+    "gateB_om_v4_prompt_zhipu.txt": {
+      "chars": 56236,
+      "sha256": "98f7420debeb10d12c6afb7e4bfcd10b2df8d71a4ed43ffd889db0098cc84206",
+      "bytes": 56672
+    },
+    "gateB_om_v4_prompt_kimi.txt": {
+      "chars": 55879,
+      "sha256": "ddfbb01df75bd083d2241bba439ab09eef0f4d4aa5a5cdcece434a1d6f5f2de0",
+      "bytes": 56315
+    }
+  }
+}

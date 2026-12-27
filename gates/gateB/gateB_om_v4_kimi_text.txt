@@ -1,0 +1,29 @@
+## VERDICT
+Minor revision
+
+## P0 CHECK
+No P0 remains.
+
+## P1 CHECK
+One P1 remains.
+
+## Q1
+This manuscript audits the 2013–2023 Eurostat EODS series and shows that the largest single-year rise coincided with a documented French coding correction, the count index and median-based EU INDEX diverge sharply, and classification discontinuities redistribute cases between known and unknown categories.
+
+## Q2
+Compared with simply reporting the aggregate trend, the manuscript demonstrates that reading parallel series, unknown-category shares and index construction prevents misattributing administrative coding changes to disease burden.
+
+## Q3
+The conclusions are fully supported by the evidence: the French coding correction is documented in metadata, the EU INDEX divergence is explained by median-versus-sum construction, and the 2016 redistribution is shown by UNK and known-sector changes; the author appropriately refrains from inferring incidence or burden.
+
+## Q4
+Yes.
+
+## REMAINING P0
+None.
+
+## REMAINING P1
+Format violation of the confirmed hard requirement for British English with “-ise” endings. The manuscript uses “-ize” in multiple locations, including the title (“Measurement audit of **recognized** occupational diseases”), the abstract (“**recognized** occupational diseases”), the Key learning points (“priori**tize** prevention”) and the Introduction (“cases **recognized** under national law”). These must be changed to “recognised” and “prioritise” (and any other “-ize” forms) to comply with the journal’s stated instruction.
+
+## FINAL STATEMENT
+The v4 manuscript is scientifically sound, numerically accurate and appropriately cautious after compression. The 57% word reduction did not introduce factual errors, overclaims, loss of essential methods detail or loss of essential limitations. Correcting the remaining “-ize” spellings to “-ise” will bring the submission into full compliance with Occupational Medicine’s hard requirements.

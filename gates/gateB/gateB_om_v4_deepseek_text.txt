@@ -1,0 +1,35 @@
+## VERDICT
+Minor revision
+
+## P0 CHECK
+No P0 remains.
+
+## P1 CHECK
+One P1 remains: the confirmed OM hard rule “British English with -ise endings” is not fully applied. Examples:
+
+- Title: “Measurement audit of **recognized** occupational diseases…” → should be “recognised”
+- Teaser: “…statistics count **recognized** occupational diseases” → “recognised”
+- Introduction: “It is the only **harmonized** source…” → “harmonised”
+
+This is a submission-format P1, not a scientific flaw.
+
+## Q1
+The study is a measurement audit of Eurostat EODS 2013–2023 showing that recognized-count trends and count-index/EU-INDEX divergence primarily reflect recognition, coding and classification practice, notably the 2023 French M75 coding correction.
+
+## Q2
+Against the dumbest reasonable benchmark—reporting the official 2013–2023 EODS count trend as a disease trend—the manuscript clearly exceeds it by adding a counterfactual 2023, country/disease/industry/occupation decomposition, median-index reconstruction, unknown-category shares and prespecified sensitivity analyses.
+
+## Q3
+Conclusions match the evidence: the French coding-correction interpretation is supported by French metadata plus 92% of the M75 and 75% of the total 2023 increase; the count-index/EU-INDEX divergence is arithmetically and methodologically explained; caveats are explicit.
+
+## Q4
+Yes—the article fits Occupational Medicine’s scope on work-related disease surveillance and gives actionable guidance on interpreting EODS statistics.
+
+## REMAINING P0
+None.
+
+## REMAINING P1
+Spelling compliance only: replace -ize forms with -ise forms throughout, including title, teaser, abstract, main text and table notes; ensure “harmonized” and “recognized” become “harmonised” and “recognised”.
+
+## FINAL STATEMENT
+Minor revision: no substantive numerical, logical or reporting P0/P1 was found after compression; only the -ise spelling P1 remains.

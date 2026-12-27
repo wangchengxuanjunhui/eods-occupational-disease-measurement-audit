@@ -1,0 +1,67 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业病登记测量审计\STROBE_checklist_en_v5_OM.md
+- 字数: 15356（段 6）
+- AI 率: 58.6（low）
+- 防御性命中: 5    AI 腔命中: 0
+- 判定: **PASS** —— 无阻断项、无警告项
+
+## 提示项
+- L20  局限性表述：Limitation
+- L23  局限性表述：limitation
+- L40  局限性表述：limitation
+- L40  局限性表述：Limitation
+- L41  局限性表述：limitation
+
+## 段落 AI 率
+- P1 [GREEN] 49.7（43 字）
+- P2 [GREEN] 19.0（355 字）
+- P3 [GREEN] 11.0（331 字）
+- P4 [GREEN] 29.0（272 字）
+- P5 [GREEN] 10.0（399 字）
+- P6 [GREEN] 23.0（64 字）
+- P7 [GREEN] 9.0（309 字）
+- P8 [GREEN] 9.0（361 字）
+- P9 [GREEN] 9.0（489 字）
+- P10 [GREEN] 19.0（387 字）
+- P11 [GREEN] 9.5（279 字）
+- P12 [GREEN] 9.0（446 字）
+- P13 [GREEN] 9.0（365 字）
+- P14 [GREEN] 9.0（204 字）
+- P15 [GREEN] 9.0（434 字）
+- P16 [GREEN] 9.0（454 字）
+- P17 [GREEN] 10.5（487 字）
+- P18 [GREEN] 9.0（242 字）
+- P19 [GREEN] 9.0（523 字）
+- P20 [GREEN] 8.0（555 字）
+- P21 [GREEN] 9.0（376 字）
+- P22 [GREEN] 9.0（494 字）
+- P23 [GREEN] 9.0（332 字）
+- P24 [GREEN] 9.0（337 字）
+- P25 [GREEN] 9.0（292 字）
+- P26 [GREEN] 9.0（453 字）
+- P27 [GREEN] 9.0（305 字）
+- P28 [GREEN] 9.5（422 字）
+- P29 [GREEN] 9.0（441 字）
+- P30 [GREEN] 14.0（187 字）
+- P31 [GREEN] 9.5（376 字）
+- P32 [GREEN] 9.0（401 字）
+- P33 [GREEN] 9.0（264 字）
+- P34 [GREEN] 9.0（383 字）
+- P35 [GREEN] 9.5（372 字）
+- P36 [GREEN] 9.0（462 字）
+- P37 [GREEN] 9.0（449 字）
+- P38 [GREEN] 29.0（587 字）
+- P39 [GREEN] 9.0（300 字）
+- P40 [GREEN] 9.0（350 字）
+- P41 [GREEN] 12.2（10 字）
+- P42 [GREEN] 8.7（26 字）
+- P43 [GREEN] 48.3（125 字）
+- P44 [GREEN] 7.3（22 字）
+- P45 [GREEN] 7.3（22 字）
+- P46 [GREEN] 18.0（36 字）
+- P47 [GREEN] 13.1（444 字）
+
+
+============================================================
+

@@ -1,0 +1,1115 @@
+{
+  "checked_at": "2026-12-27 12:46:24",
+  "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Manuscript_en_v5_OM.md",
+  "appendix": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Appendix_OM_v3.md",
+  "title_page": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业病登记测量审计\\Title_Page_OM_v5.md",
+  "structure": {
+    "title_words": 10,
+    "abstract_words": 239,
+    "teaser_words": 73,
+    "key_point_words": [
+      19,
+      29,
+      31
+    ],
+    "body_words": 2947,
+    "references": 29,
+    "om_self_citations": 4,
+    "main_tables": 2,
+    "figures": 3,
+    "table2_rows": 23,
+    "alt_texts": 3,
+    "p_forms": [
+      "P <0.001",
+      "P <0.01",
+      "P <0.05"
+    ]
+  },
+  "checks_total": 216,
+  "checks_passed": 216,
+  "checks_failed": 0,
+  "fails": [],
+  "checks": [
+    {
+      "id": "title_le_10_words",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "teaser_before_abstract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "teaser_le_75_words",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abstract_lt_250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abstract_heading_Background",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abstract_heading_Aims",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abstract_heading_Methods",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abstract_heading_Results",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abstract_heading_Conclusions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abstract_only_five_headings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "keywords_present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "key_learning_points_three",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_label_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_1_le_50_words",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_1_le_3_sentences",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_label_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_2_le_50_words",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_2_le_3_sentences",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_label_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_3_le_50_words",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "klp_3_le_3_sentences",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "body_le_3000_words",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "body_le_2950_target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "word_count_header_matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "body_headings_only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_body_subheadings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "two_main_tables",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_table3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "figure_1_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "figure_2_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "figure_3_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "three_figure_blocks",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "figure_1_alt_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "figure_2_alt_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "figure_3_alt_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "alt_text_count_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "tables_figures_le_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ref_count_29_sequential",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_le_40",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "all_29_refs_cited",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_ref_10.1093/occmed/kqv081",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_selfcite_cited_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_ref_10.1093/occmed/kqag002",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_selfcite_cited_8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_ref_10.1093/occmed/kqad007",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_selfcite_cited_9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_ref_10.1093/occmed/kqac113",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_selfcite_cited_20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "om_selfcite_count_4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Ethics approval and consent to participate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Consent for publication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Availability of data and materials",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Competing interests",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Funding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Authors' contributions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Acknowledgements",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "declaration_Generative AI disclosure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "main_anonymized_no_Chengxuan",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "main_anonymized_no_cumt.edu.cn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "main_anonymized_no_ORCID",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "main_anonymized_no_China University",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "main_anonymized_no_wangchengxuanjunhui",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "main_anonymized_no_Xuzhou",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "title_page_has_Chengxuan Wang",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "title_page_has_16263597@cumt.edu.cn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "title_page_has_0009-0002-9609-2968",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "title_page_has_https://github.com/wangchengxu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ms_no_decimal_percentages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_no_decimal_percentages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "p_value_style_only_thresholds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_exact_p_values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_recognised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_recognised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_summarised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_summarised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_anonymised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_anonymised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_organised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_organised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_harmonised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_harmonised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_standardised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_standardised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_prioritised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_prioritised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_characterised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_characterised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_utilised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_utilised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_generalised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_generalised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_minimised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_minimised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_emphasised_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "spelling_no_emphasised_in_app",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_mixed_behavior",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_behavior_word",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "uses_recognized",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "no_quotation_marks_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_European Occupational Diseases Statistic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_shoulder-lesion (M75)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_application programming interface (API)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_comma-separated value (CSV)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_Statistical Classification of Economic A",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_International Standard Classification of",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_unknown or not reported",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_International Classification of Diseases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_Caisse nationale de l'assurance maladie ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_Herfindahl–Hirschman index (HHI)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_incidence rate ratio (IRR)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_95% confidence interval (CI)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_ordinary least-squares (OLS)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_generalized linear model (GLM)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_artificial intelligence (AI)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abbrev_defined_Strengthening the Reporting of Observati",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "discussion_prescribed_order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": null,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_27pct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_172pct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_92pct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_75pct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "csv_gaps_119_18",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "eu_index_examples",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "france_metadata_quote",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "pilot_completeness",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "esms_cover",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rank_corr_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "pilot_gap_2013_10.41",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "pilot_gap_2022_2.78",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_header_plus_12rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table1_row_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_header_plus_23rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_1_Official total_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_2_Official total_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_3_Counterfactual total_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_4_Alternative counterfactual total_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_5_Official total, provisional 2024 included_2013–2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_6_Official M75_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_7_Official M75_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_8_Counterfactual M75_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_9_Official M75, provisional 2024 included_2013–2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_10_Total excluding France_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_11_Total excluding France_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_12_M75 excluding France_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_13_M75 excluding France_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_14_Total excluding Italy_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_15_Total excluding Italy_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_16_M75 excluding Italy_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_17_M75 excluding Italy_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_18_Total excluding France and Italy_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_19_M75 excluding France and Italy_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_20_Total excluding 2020–2021_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_21_Total excluding 2020–2021_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_22_M75 excluding 2020–2021_2013–2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "table2_row_23_M75 excluding 2020–2021_2013–2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_table_S1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_table_S2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_table_S3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_table_S4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_table_S5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_table_S6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_no_old_A_labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "app_header_S_range",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "token_coverage_zero_uncovered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "title_page_word_count_matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "title_page_abstract_words_matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "title_page_teaser_words_matches",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "uncovered_tokens": {}
+}

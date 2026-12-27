@@ -1,0 +1,19 @@
+## VERDICT (Accept)
+## P0 CHECK
+No P0 remains.
+## P1 CHECK
+No P1 remains.
+## Q1
+The manuscript contributes to understanding the discrepancies between recorded occupational disease counts and the EU INDEX by analyzing the 2013–2023 European Occupational Diseases Statistics (EODS) series and identifying a significant discrepancy in 2023.
+## Q2
+The dumbest reasonable benchmark for comparison is the raw data from the EODS without any analysis or interpretation. The manuscript provides a more nuanced understanding of the data by analyzing trends, comparing with the EU INDEX, and discussing the implications.
+## Q3
+The conclusions are supported by the evidence presented in the manuscript, including the analysis of trends, the comparison with the EU INDEX, and the discussion of the implications for occupational health professionals and policy makers.
+## Q4
+The journal fit is yes. The manuscript is well-suited for the journal Occupational Medicine, as it addresses work-related injury and illness and occupational disease, which are within the journal's scope.
+## REMAINING P0
+No P0 remains.
+## REMAINING P1
+No P1 remains.
+## FINAL STATEMENT
+The manuscript has been reviewed for factual, numerical, logical, and reporting errors, overclaim or misattribution, violation of format requirements, and scientific weaknesses. No issues were found that would prevent acceptance of the manuscript. The manuscript is well-written, well-structured, and provides valuable insights into the discrepancies between recorded occupational disease counts and the EU INDEX.
