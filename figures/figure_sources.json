@@ -1,0 +1,173 @@
+{
+  "generated": "2026-12-27 08:03:59",
+  "manuscript": "Manuscript_en_v1_JOMT.md",
+  "stage2_results": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-职业病登记测量审计\\results_stage2.json",
+  "dpi": 600,
+  "figures": [
+    {
+      "figure": "Figure1",
+      "title": "Annual recognised occupational diseases and index comparison, EU 2013–2024",
+      "files": [
+        "Figure1.png",
+        "Figure1.tif",
+        "Figure1_source.csv"
+      ],
+      "png_px": [
+        4260,
+        4920
+      ],
+      "panels": {
+        "A": {
+          "series": [
+            "official total 2013-2023",
+            "provisional 2024",
+            "counterfactual 2023"
+          ],
+          "y": "cases",
+          "json_paths": [
+            "annual_series.*.total_nr",
+            "m75_jump.counterfactual.cf_total_2023"
+          ]
+        },
+        "B": {
+          "series": [
+            "official M75 2013-2023",
+            "provisional 2024",
+            "counterfactual 2023"
+          ],
+          "y": "cases",
+          "json_paths": [
+            "annual_series.*.m75_nr",
+            "m75_jump.counterfactual.cf_m75_2023"
+          ]
+        },
+        "C": {
+          "series": [
+            "count_index_2013",
+            "eu_index_total",
+            "m75_count_index_2013",
+            "m75_eu_index"
+          ],
+          "y": "index 2013=100",
+          "json_paths": [
+            "annual_series.*.count_index_2013",
+            "annual_series.*.eu_index_total",
+            "annual_series.*.m75_count_index_2013",
+            "annual_series.*.m75_eu_index"
+          ]
+        }
+      }
+    },
+    {
+      "figure": "Figure2",
+      "title": "Decomposition of the 2023 increase by country and industry",
+      "files": [
+        "Figure2.png",
+        "Figure2.tif",
+        "Figure2_source.csv"
+      ],
+      "png_px": [
+        4320,
+        1980
+      ],
+      "panels": {
+        "A": {
+          "series": [
+            "delta_total",
+            "delta_m75"
+          ],
+          "json_paths": [
+            "m75_jump.country_contributions",
+            "m75_jump.rest_eu_aggregate_total_delta",
+            "m75_jump.rest_eu_aggregate_m75_delta"
+          ]
+        },
+        "B": {
+          "series": [
+            "m75_by_sector 2022 level",
+            "2022-2023 delta"
+          ],
+          "json_paths": [
+            "m75_jump.m75_by_sector"
+          ],
+          "proportional_ratio": 1.7220512820512819
+        }
+      }
+    },
+    {
+      "figure": "Figure3",
+      "title": "Reporting completeness and classification discontinuities",
+      "files": [
+        "Figure3.png",
+        "Figure3.tif",
+        "Figure3_source.csv"
+      ],
+      "png_px": [
+        4320,
+        1980
+      ],
+      "panels": {
+        "A": {
+          "series": [
+            "unk_sector_share_pct",
+            "isco_unk_share_pct"
+          ],
+          "json_paths": [
+            "annual_series.*.unk_sector_share_pct",
+            "annual_series.*.isco_unk_share_pct"
+          ]
+        },
+        "B": {
+          "sectors": [
+            "C",
+            "F",
+            "G",
+            "Q",
+            "N",
+            "H",
+            "I",
+            "A"
+          ],
+          "years": [
+            2013,
+            2023
+          ],
+          "json_paths": [
+            "industry_year_panel.csv"
+          ]
+        }
+      }
+    }
+  ],
+  "captions": {
+    "Figure1": "Figure 1. Annual recognised occupational diseases in the European Union, 2013–2024. (A) EU aggregate counts from `hsw_occ_n2` for all 16 shortlisted diseases (official series, solid line) and shoulder lesions M75 (dashed line); the 2023 counterfactual points remove the French M75 increment of 15,393, and 2024 values are aggregate-only provisional figures shown as open markers. (B) Count index (2013 = 100) and published EU INDEX for the total and for M75. The count index is the ratio of the EU aggregate count to its 2013 value; the EU INDEX is the published median of country-level indices. Source data: `figures/Figure1_source.csv`.",
+    "Figure2": "Figure 2. Decomposition of the 2023 increase. (A) Change in total cases and M75 cases between 2022 and 2023 by country: France, Italy, Spain and the rest of the EU aggregate. (B) M75 change between 2022 and 2023 for the ten largest contributing NACE industries and the remaining industries, with the 2022 M75 level on the horizontal axis and the 2022–2023 change on the vertical axis (log scale for the 2022 level); the diagonal guide shows a proportional increase. Source data: `figures/Figure2_source.csv`.",
+    "Figure3": "Figure 3. Reporting completeness and classification discontinuities. (A) Share of cases with unknown industry (NACE UNK) and unknown occupation (ISCO UNK), 2013–2024. (B) NACE industry shares in 2013 and 2023 for selected sectors with unknown industry included and excluded from the denominator; sectors shown are those whose share change reverses direction or changes materially between the two denominators. Source data: `figures/Figure3_source.csv`."
+  },
+  "files_sha256": {
+    "Figure1.png": {
+      "bytes": 579097,
+      "sha256": "1832c108e014d5227720281fa6fbd96dc07ea66987619e1b748858b7fd8b3871"
+    },
+    "Figure1.tif": {
+      "bytes": 1509780,
+      "sha256": "35edb8e113f01f6ab362c736132da5c2ddf12d0d150a4d6259604211f292a0a9"
+    },
+    "Figure2.png": {
+      "bytes": 307325,
+      "sha256": "ab504eb234ea8847637edb7d2333d05116d074832fab4930381793e5ab74025c"
+    },
+    "Figure2.tif": {
+      "bytes": 733176,
+      "sha256": "0239d9a672e5880d47e5973a6b79aeeeb91f098c6f57d32d80079976c34fb1dd"
+    },
+    "Figure3.png": {
+      "bytes": 289497,
+      "sha256": "a2139c85b52e0a18f4440b23d3553d5431e55372c663c474b9d3ad238a27e2e1"
+    },
+    "Figure3.tif": {
+      "bytes": 793406,
+      "sha256": "7c6000644c8d4ff58e966bd31c93d9f3c643ea574b8f7fabfe605b161dbdf130"
+    }
+  }
+}

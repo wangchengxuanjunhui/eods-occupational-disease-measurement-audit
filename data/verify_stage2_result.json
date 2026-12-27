@@ -1,0 +1,9778 @@
+{
+ "meta": {
+  "generated": "2026-12-27T07:43:34",
+  "stage": "阶段2-B-职业病登记测量审计",
+  "script": "_src/round019_eods/stage2/verify_stage2_eods.py",
+  "method": "independent parser for JSON-stat and country CSV; independent OLS HC1, Poisson IRLS and median reconstruction; compares against results_stage2.json without using derived panels"
+ },
+ "summary": {
+  "total": 1315,
+  "passed": 1315,
+  "failed": 0
+ },
+ "assertions": [
+  {
+   "assertion": "hsw_occ_n2_updated",
+   "expected": "2026-12-14T11:00:00+0100",
+   "actual": "2026-12-14T11:00:00+0100",
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "hsw_occ_n2_nonnull_cells",
+   "expected": 8512,
+   "actual": 8512,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "hsw_occ_isco_updated",
+   "expected": "2026-12-14T11:00:00+0100",
+   "actual": "2026-12-14T11:00:00+0100",
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "hsw_occ_isco_nonnull_cells",
+   "expected": 5420,
+   "actual": 5420,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "hsw_occ_ina_updated",
+   "expected": "2026-12-14T11:00:00+0100",
+   "actual": "2026-12-14T11:00:00+0100",
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "hsw_occ_ina_nonnull_cells",
+   "expected": 252,
+   "actual": 252,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "hsw_occ_cnr_updated",
+   "expected": "2026-12-14T11:00:00+0100",
+   "actual": "2026-12-14T11:00:00+0100",
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "hsw_occ_cnr_nonnull_cells",
+   "expected": 312,
+   "actual": 312,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "n2_sizes",
+   "expected": [
+    1,
+    23,
+    17,
+    2,
+    1,
+    12
+   ],
+   "actual": [
+    1,
+    23,
+    17,
+    2,
+    1,
+    12
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "isco_sizes",
+   "expected": [
+    1,
+    14,
+    17,
+    2,
+    1,
+    12
+   ],
+   "actual": [
+    1,
+    14,
+    17,
+    2,
+    1,
+    12
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "ina_sizes",
+   "expected": [
+    1,
+    21,
+    1,
+    1,
+    12
+   ],
+   "actual": [
+    1,
+    21,
+    1,
+    1,
+    12
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "cnr_sizes",
+   "expected": [
+    1,
+    13,
+    2,
+    1,
+    12
+   ],
+   "actual": [
+    1,
+    13,
+    2,
+    1,
+    12
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2013",
+   "expected": 92601.0,
+   "actual": 92601,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2013",
+   "expected": 8907.0,
+   "actual": 8907,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2013",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2013",
+   "expected": 92596.0,
+   "actual": 92596,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2013",
+   "expected": 92601.0,
+   "actual": 92601,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2013",
+   "expected": 33,
+   "actual": 33,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2013",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2013",
+   "expected": 9.62,
+   "actual": 9.62,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2014",
+   "expected": 91616.0,
+   "actual": 91616,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2014",
+   "expected": 7759.0,
+   "actual": 7759,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2014",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2014",
+   "expected": 91611.0,
+   "actual": 91611,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2014",
+   "expected": 91616.0,
+   "actual": 91616,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2014",
+   "expected": 42,
+   "actual": 42,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2014",
+   "expected": 98.9,
+   "actual": 98.9,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2014",
+   "expected": 8.47,
+   "actual": 8.47,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2015",
+   "expected": 92426.0,
+   "actual": 92426,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2015",
+   "expected": 7623.0,
+   "actual": 7623,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2015",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2015",
+   "expected": 92421.0,
+   "actual": 92421,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2015",
+   "expected": 92426.0,
+   "actual": 92426,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2015",
+   "expected": 37,
+   "actual": 37,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2015",
+   "expected": 99.8,
+   "actual": 99.8,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2015",
+   "expected": 8.25,
+   "actual": 8.25,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2016",
+   "expected": 91326.0,
+   "actual": 91326,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2016",
+   "expected": 7510.0,
+   "actual": 7510,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2016",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2016",
+   "expected": 91324.0,
+   "actual": 91324,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2016",
+   "expected": 91326.0,
+   "actual": 91326,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2016",
+   "expected": 36,
+   "actual": 36,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2016",
+   "expected": 98.6,
+   "actual": 98.6,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2016",
+   "expected": 8.22,
+   "actual": 8.22,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2017",
+   "expected": 87644.0,
+   "actual": 87644,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2017",
+   "expected": 7772.0,
+   "actual": 7772,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2017",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2017",
+   "expected": 87644.0,
+   "actual": 87644,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2017",
+   "expected": 87644.0,
+   "actual": 87644,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2017",
+   "expected": 36,
+   "actual": 36,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2017",
+   "expected": 94.6,
+   "actual": 94.6,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2017",
+   "expected": 8.87,
+   "actual": 8.87,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2018",
+   "expected": 90192.0,
+   "actual": 90192,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2018",
+   "expected": 8876.0,
+   "actual": 8876,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2018",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2018",
+   "expected": 90192.0,
+   "actual": 90192,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2018",
+   "expected": 90192.0,
+   "actual": 90192,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2018",
+   "expected": 37,
+   "actual": 37,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2018",
+   "expected": 97.4,
+   "actual": 97.4,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2018",
+   "expected": 9.84,
+   "actual": 9.84,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2019",
+   "expected": 93686.0,
+   "actual": 93686,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2019",
+   "expected": 9422.0,
+   "actual": 9422,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2019",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2019",
+   "expected": 93688.0,
+   "actual": 93688,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2019",
+   "expected": 93686.0,
+   "actual": 93686,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2019",
+   "expected": 35,
+   "actual": 35,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2019",
+   "expected": 101.2,
+   "actual": 101.2,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2019",
+   "expected": 10.06,
+   "actual": 10.06,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2020",
+   "expected": 71124.0,
+   "actual": 71124,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2020",
+   "expected": 7191.0,
+   "actual": 7191,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2020",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2020",
+   "expected": 71124.0,
+   "actual": 71124,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2020",
+   "expected": 71124.0,
+   "actual": 71124,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2020",
+   "expected": 37,
+   "actual": 37,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2020",
+   "expected": 76.8,
+   "actual": 76.8,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2020",
+   "expected": 10.11,
+   "actual": 10.11,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2021",
+   "expected": 81330.0,
+   "actual": 81330,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2021",
+   "expected": 8685.0,
+   "actual": 8685,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2021",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2021",
+   "expected": 81330.0,
+   "actual": 81330,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2021",
+   "expected": 81330.0,
+   "actual": 81330,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2021",
+   "expected": 36,
+   "actual": 36,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2021",
+   "expected": 87.8,
+   "actual": 87.8,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2021",
+   "expected": 10.68,
+   "actual": 10.68,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2022",
+   "expected": 83006.0,
+   "actual": 83006,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2022",
+   "expected": 9750.0,
+   "actual": 9750,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2022",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2022",
+   "expected": 83006.0,
+   "actual": 83006,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2022",
+   "expected": 83006.0,
+   "actual": 83006,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2022",
+   "expected": 29,
+   "actual": 29,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2022",
+   "expected": 89.6,
+   "actual": 89.6,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2022",
+   "expected": 11.75,
+   "actual": 11.75,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2023",
+   "expected": 105159.0,
+   "actual": 105159,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2023",
+   "expected": 26540.0,
+   "actual": 26540,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2023",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2023",
+   "expected": 105159.0,
+   "actual": 105159,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2023",
+   "expected": 105159.0,
+   "actual": 105159,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2023",
+   "expected": 41,
+   "actual": 41,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2023",
+   "expected": 113.6,
+   "actual": 113.6,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2023",
+   "expected": 25.24,
+   "actual": 25.24,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_2024",
+   "expected": 117979.0,
+   "actual": 117979,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_2024",
+   "expected": 29798.0,
+   "actual": 29798,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_pc_2024",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum16_2024",
+   "expected": 117979.0,
+   "actual": 117979,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum22_2024",
+   "expected": 117979.0,
+   "actual": 117979,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cross_missing_2024",
+   "expected": 37,
+   "actual": 37,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_count_index_2024",
+   "expected": 127.4,
+   "actual": 127.4,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_share_2024",
+   "expected": 25.26,
+   "actual": 25.26,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C34_2013",
+   "expected": 1724,
+   "actual": 1724,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C34_2019",
+   "expected": 1572,
+   "actual": 1572,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C34_2022",
+   "expected": 1328,
+   "actual": 1328,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C34_2023",
+   "expected": 1226,
+   "actual": 1226,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C34_2024",
+   "expected": 1324,
+   "actual": 1324,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C45_2013",
+   "expected": 1623,
+   "actual": 1623,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C45_2019",
+   "expected": 1510,
+   "actual": 1510,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C45_2022",
+   "expected": 1383,
+   "actual": 1383,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C45_2023",
+   "expected": 1553,
+   "actual": 1553,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_C45_2024",
+   "expected": 1463,
+   "actual": 1463,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_G56_2013",
+   "expected": 26138,
+   "actual": 26138,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_G56_2019",
+   "expected": 26899,
+   "actual": 26899,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_G56_2022",
+   "expected": 22711,
+   "actual": 22711,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_G56_2023",
+   "expected": 24665,
+   "actual": 24665,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_G56_2024",
+   "expected": 27391,
+   "actual": 27391,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_H83_2013",
+   "expected": 8551,
+   "actual": 8551,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_H83_2019",
+   "expected": 4390,
+   "actual": 4390,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_H83_2022",
+   "expected": 3579,
+   "actual": 3579,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_H83_2023",
+   "expected": 3487,
+   "actual": 3487,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_H83_2024",
+   "expected": 4067,
+   "actual": 4067,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_I73_2013",
+   "expected": 443,
+   "actual": 443,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_I73_2019",
+   "expected": 194,
+   "actual": 194,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_I73_2022",
+   "expected": 245,
+   "actual": 245,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_I73_2023",
+   "expected": 189,
+   "actual": 189,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_I73_2024",
+   "expected": 274,
+   "actual": 274,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J45_2013",
+   "expected": 1016,
+   "actual": 1016,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J45_2019",
+   "expected": 882,
+   "actual": 882,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J45_2022",
+   "expected": 527,
+   "actual": 527,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J45_2023",
+   "expected": 539,
+   "actual": 539,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J45_2024",
+   "expected": 582,
+   "actual": 582,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J61_2013",
+   "expected": 960,
+   "actual": 960,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J61_2019",
+   "expected": 762,
+   "actual": 762,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J61_2022",
+   "expected": 629,
+   "actual": 629,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J61_2023",
+   "expected": 693,
+   "actual": 693,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J61_2024",
+   "expected": 590,
+   "actual": 590,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J62_2013",
+   "expected": 1178,
+   "actual": 1178,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J62_2019",
+   "expected": 1098,
+   "actual": 1098,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J62_2022",
+   "expected": 669,
+   "actual": 669,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J62_2023",
+   "expected": 732,
+   "actual": 732,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J62_2024",
+   "expected": 860,
+   "actual": 860,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J92_2013",
+   "expected": 3512,
+   "actual": 3512,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J92_2019",
+   "expected": 2290,
+   "actual": 2290,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J92_2022",
+   "expected": 1340,
+   "actual": 1340,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J92_2023",
+   "expected": 1277,
+   "actual": 1277,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_J92_2024",
+   "expected": 1438,
+   "actual": 1438,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L23_2013",
+   "expected": 2465,
+   "actual": 2465,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L23_2019",
+   "expected": 2180,
+   "actual": 2180,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L23_2022",
+   "expected": 1361,
+   "actual": 1361,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L23_2023",
+   "expected": 1292,
+   "actual": 1292,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L23_2024",
+   "expected": 1376,
+   "actual": 1376,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L24_2013",
+   "expected": 1981,
+   "actual": 1981,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L24_2019",
+   "expected": 1679,
+   "actual": 1679,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L24_2022",
+   "expected": 1091,
+   "actual": 1091,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L24_2023",
+   "expected": 1013,
+   "actual": 1013,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_L24_2024",
+   "expected": 1125,
+   "actual": 1125,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M51_2013",
+   "expected": 9331,
+   "actual": 9331,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M51_2019",
+   "expected": 10082,
+   "actual": 10082,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M51_2022",
+   "expected": 10437,
+   "actual": 10437,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M51_2023",
+   "expected": 12074,
+   "actual": 12074,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M51_2024",
+   "expected": 13977,
+   "actual": 13977,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M65_2013",
+   "expected": 4678,
+   "actual": 4678,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M65_2019",
+   "expected": 6788,
+   "actual": 6788,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M65_2022",
+   "expected": 6276,
+   "actual": 6276,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M65_2023",
+   "expected": 6594,
+   "actual": 6594,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M65_2024",
+   "expected": 7624,
+   "actual": 7624,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M70_2013",
+   "expected": 2047,
+   "actual": 2047,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M70_2019",
+   "expected": 1308,
+   "actual": 1308,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M70_2022",
+   "expected": 923,
+   "actual": 923,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M70_2023",
+   "expected": 875,
+   "actual": 875,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M70_2024",
+   "expected": 883,
+   "actual": 883,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M75_2013",
+   "expected": 8907,
+   "actual": 8907,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M75_2019",
+   "expected": 9422,
+   "actual": 9422,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M75_2022",
+   "expected": 9750,
+   "actual": 9750,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M75_2023",
+   "expected": 26540,
+   "actual": 26540,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M75_2024",
+   "expected": 29798,
+   "actual": 29798,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M77_2013",
+   "expected": 18042,
+   "actual": 18042,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M77_2019",
+   "expected": 22632,
+   "actual": 22632,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M77_2022",
+   "expected": 20757,
+   "actual": 20757,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M77_2023",
+   "expected": 22410,
+   "actual": 22410,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_disease_M77_2024",
+   "expected": 25207,
+   "actual": 25207,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2013",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2013",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2013",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2013",
+   "expected": 27397.0,
+   "actual": 27397,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2013",
+   "expected": 29.59,
+   "actual": 29.59,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2013",
+   "expected": 70.41,
+   "actual": 70.41,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2013",
+   "expected": 26376.0,
+   "actual": 26376,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2013",
+   "expected": 28.48,
+   "actual": 28.48,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2013",
+   "expected": 47302.0,
+   "actual": 47302,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2013",
+   "expected": 51.08,
+   "actual": 51.08,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2013",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2013",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2013",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2013",
+   "expected": 3978.0,
+   "actual": 3978,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2013",
+   "expected": 1724.0,
+   "actual": 1724,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2013",
+   "expected": 1623.0,
+   "actual": 1623,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2013",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2013",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2013",
+   "expected": 4.3,
+   "actual": 4.3,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2014",
+   "expected": 87.1,
+   "actual": 87.1,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2014",
+   "expected": 94.3,
+   "actual": 94.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2014",
+   "expected": 102.2,
+   "actual": 102.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2014",
+   "expected": 26090.0,
+   "actual": 26090,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2014",
+   "expected": 28.48,
+   "actual": 28.48,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2014",
+   "expected": 71.52,
+   "actual": 71.52,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2014",
+   "expected": 22368.0,
+   "actual": 22368,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2014",
+   "expected": 24.41,
+   "actual": 24.41,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2014",
+   "expected": 49136.0,
+   "actual": 49136,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2014",
+   "expected": 53.63,
+   "actual": 53.63,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2014",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2014",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2014",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2014",
+   "expected": 3890.0,
+   "actual": 3890,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2014",
+   "expected": 1668.0,
+   "actual": 1668,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2014",
+   "expected": 1530.0,
+   "actual": 1530,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2014",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2014",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2014",
+   "expected": 4.25,
+   "actual": 4.25,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2015",
+   "expected": 85.6,
+   "actual": 85.6,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2015",
+   "expected": 97.4,
+   "actual": 97.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2015",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2015",
+   "expected": 25255.0,
+   "actual": 25255,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2015",
+   "expected": 27.32,
+   "actual": 27.32,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2015",
+   "expected": 72.68,
+   "actual": 72.68,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2015",
+   "expected": 21276.0,
+   "actual": 21276,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2015",
+   "expected": 23.02,
+   "actual": 23.02,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2015",
+   "expected": 52743.0,
+   "actual": 52743,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2015",
+   "expected": 57.07,
+   "actual": 57.07,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2015",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2015",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2015",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2015",
+   "expected": 3888.0,
+   "actual": 3888,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2015",
+   "expected": 1700.0,
+   "actual": 1700,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2015",
+   "expected": 1524.0,
+   "actual": 1524,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2015",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2015",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2015",
+   "expected": 4.21,
+   "actual": 4.21,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2016",
+   "expected": 84.3,
+   "actual": 84.3,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2016",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2016",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2016",
+   "expected": 11193.0,
+   "actual": 11193,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2016",
+   "expected": 12.26,
+   "actual": 12.26,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2016",
+   "expected": 87.74,
+   "actual": 87.74,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2016",
+   "expected": 8457.0,
+   "actual": 8457,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2016",
+   "expected": 9.26,
+   "actual": 9.26,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2016",
+   "expected": 57992.0,
+   "actual": 57992,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2016",
+   "expected": 63.5,
+   "actual": 63.5,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2016",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2016",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2016",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2016",
+   "expected": 3894.0,
+   "actual": 3894,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2016",
+   "expected": 1573.0,
+   "actual": 1573,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2016",
+   "expected": 1543.0,
+   "actual": 1543,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2016",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2016",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2016",
+   "expected": 4.26,
+   "actual": 4.26,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2017",
+   "expected": 87.3,
+   "actual": 87.3,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2017",
+   "expected": 113.4,
+   "actual": 113.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2017",
+   "expected": 98.5,
+   "actual": 98.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2017",
+   "expected": 8375.0,
+   "actual": 8375,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2017",
+   "expected": 9.56,
+   "actual": 9.56,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2017",
+   "expected": 90.44,
+   "actual": 90.44,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2017",
+   "expected": 4710.0,
+   "actual": 4710,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2017",
+   "expected": 5.37,
+   "actual": 5.37,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2017",
+   "expected": 58168.0,
+   "actual": 58168,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2017",
+   "expected": 66.37,
+   "actual": 66.37,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2017",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2017",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2017",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2017",
+   "expected": 3971.0,
+   "actual": 3971,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2017",
+   "expected": 1575.0,
+   "actual": 1575,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2017",
+   "expected": 1588.0,
+   "actual": 1588,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2017",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2017",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2017",
+   "expected": 4.53,
+   "actual": 4.53,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2018",
+   "expected": 99.7,
+   "actual": 99.7,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2018",
+   "expected": 87.5,
+   "actual": 87.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2018",
+   "expected": 86.2,
+   "actual": 86.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2018",
+   "expected": 7930.0,
+   "actual": 7930,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2018",
+   "expected": 8.79,
+   "actual": 8.79,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2018",
+   "expected": 91.21,
+   "actual": 91.21,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2018",
+   "expected": 4298.0,
+   "actual": 4298,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2018",
+   "expected": 4.77,
+   "actual": 4.77,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2018",
+   "expected": 60260.0,
+   "actual": 60260,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2018",
+   "expected": 66.81,
+   "actual": 66.81,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2018",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2018",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2018",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2018",
+   "expected": 3908.0,
+   "actual": 3908,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2018",
+   "expected": 1570.0,
+   "actual": 1570,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2018",
+   "expected": 1531.0,
+   "actual": 1531,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2018",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2018",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2018",
+   "expected": 4.33,
+   "actual": 4.33,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2019",
+   "expected": 105.8,
+   "actual": 105.8,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2019",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2019",
+   "expected": 93.3,
+   "actual": 93.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2019",
+   "expected": 7435.0,
+   "actual": 7435,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2019",
+   "expected": 7.94,
+   "actual": 7.94,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2019",
+   "expected": 92.06,
+   "actual": 92.06,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2019",
+   "expected": 3762.0,
+   "actual": 3762,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2019",
+   "expected": 4.02,
+   "actual": 4.02,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2019",
+   "expected": 62487.0,
+   "actual": 62487,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2019",
+   "expected": 66.7,
+   "actual": 66.7,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2019",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2019",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2019",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2019",
+   "expected": 3848.0,
+   "actual": 3848,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2019",
+   "expected": 1572.0,
+   "actual": 1572,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2019",
+   "expected": 1510.0,
+   "actual": 1510,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2019",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2019",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2019",
+   "expected": 4.11,
+   "actual": 4.11,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2020",
+   "expected": 80.7,
+   "actual": 80.7,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2020",
+   "expected": 88.9,
+   "actual": 88.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2020",
+   "expected": 75.4,
+   "actual": 75.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2020",
+   "expected": 5792.0,
+   "actual": 5792,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2020",
+   "expected": 8.14,
+   "actual": 8.14,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2020",
+   "expected": 91.86,
+   "actual": 91.86,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2020",
+   "expected": 3046.0,
+   "actual": 3046,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2020",
+   "expected": 4.28,
+   "actual": 4.28,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2020",
+   "expected": 47701.0,
+   "actual": 47701,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2020",
+   "expected": 67.07,
+   "actual": 67.07,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2020",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2020",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2020",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2020",
+   "expected": 3094.0,
+   "actual": 3094,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2020",
+   "expected": 1286.0,
+   "actual": 1286,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2020",
+   "expected": 1275.0,
+   "actual": 1275,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2020",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2020",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2020",
+   "expected": 4.35,
+   "actual": 4.35,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2021",
+   "expected": 97.5,
+   "actual": 97.5,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2021",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2021",
+   "expected": 73.7,
+   "actual": 73.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2021",
+   "expected": 6260.0,
+   "actual": 6260,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2021",
+   "expected": 7.7,
+   "actual": 7.7,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2021",
+   "expected": 92.3,
+   "actual": 92.3,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2021",
+   "expected": 2639.0,
+   "actual": 2639,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2021",
+   "expected": 3.24,
+   "actual": 3.24,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2021",
+   "expected": 54609.0,
+   "actual": 54609,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2021",
+   "expected": 67.14,
+   "actual": 67.14,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2021",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2021",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2021",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2021",
+   "expected": 3258.0,
+   "actual": 3258,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2021",
+   "expected": 1277.0,
+   "actual": 1277,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2021",
+   "expected": 1409.0,
+   "actual": 1409,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2021",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2021",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2021",
+   "expected": 4.01,
+   "actual": 4.01,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2022",
+   "expected": 109.5,
+   "actual": 109.5,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2022",
+   "expected": 100.0,
+   "actual": 100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2022",
+   "expected": 75.0,
+   "actual": 75.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2022",
+   "expected": 6459.0,
+   "actual": 6459,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2022",
+   "expected": 7.78,
+   "actual": 7.78,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2022",
+   "expected": 92.22,
+   "actual": 92.22,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2022",
+   "expected": 2335.0,
+   "actual": 2335,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2022",
+   "expected": 2.81,
+   "actual": 2.81,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2022",
+   "expected": 55906.0,
+   "actual": 55906,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2022",
+   "expected": 67.35,
+   "actual": 67.35,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2022",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2022",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2022",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2022",
+   "expected": 3309.0,
+   "actual": 3309,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2022",
+   "expected": 1328.0,
+   "actual": 1328,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2022",
+   "expected": 1383.0,
+   "actual": 1383,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2022",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2022",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2022",
+   "expected": 3.99,
+   "actual": 3.99,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2023",
+   "expected": 298.0,
+   "actual": 298.0,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2023",
+   "expected": 138.2,
+   "actual": 138.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2023",
+   "expected": 98.1,
+   "actual": 98.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2023",
+   "expected": 8062.0,
+   "actual": 8062,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2023",
+   "expected": 7.67,
+   "actual": 7.67,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2023",
+   "expected": 92.33,
+   "actual": 92.33,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2023",
+   "expected": 2760.0,
+   "actual": 2760,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2023",
+   "expected": 2.62,
+   "actual": 2.62,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2023",
+   "expected": 71291.0,
+   "actual": 71291,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2023",
+   "expected": 67.79,
+   "actual": 67.79,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2023",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2023",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2023",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2023",
+   "expected": 3500.0,
+   "actual": 3500,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2023",
+   "expected": 1226.0,
+   "actual": 1226,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2023",
+   "expected": 1553.0,
+   "actual": 1553,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2023",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2023",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2023",
+   "expected": 3.33,
+   "actual": 3.33,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_count_index_2024",
+   "expected": 334.5,
+   "actual": 334.5,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_eu_index_2024",
+   "expected": 133.3,
+   "actual": 133.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_eu_index_total_2024",
+   "expected": 87.1,
+   "actual": 87.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_sector_2024",
+   "expected": 9056.0,
+   "actual": 9056,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_share_2024",
+   "expected": 7.68,
+   "actual": 7.68,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_share_2024",
+   "expected": 92.32,
+   "actual": 92.32,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_2024",
+   "expected": 2752.0,
+   "actual": 2752,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_unk_share_2024",
+   "expected": 2.33,
+   "actual": 2.33,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_2024",
+   "expected": 79217.0,
+   "actual": 79217,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_manual_share_2024",
+   "expected": 67.15,
+   "actual": 67.15,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_parts_2024",
+   "expected": 0.0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_15eq_2024",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_isco_79eq_2024",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C_2024",
+   "expected": 3572.0,
+   "actual": 3572,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_2024",
+   "expected": 1324.0,
+   "actual": 1324,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_2024",
+   "expected": 1463.0,
+   "actual": 1463,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C34_eq_2024",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cnr_C45_eq_2024",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_share_2024",
+   "expected": 3.03,
+   "actual": 3.03,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_A_2013",
+   "expected": 5184.0,
+   "actual": 5184,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_B_2013",
+   "expected": 488.0,
+   "actual": 488,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_C_2013",
+   "expected": 21172.0,
+   "actual": 21172,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_D_2013",
+   "expected": 232.0,
+   "actual": 232,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_E_2013",
+   "expected": 483.0,
+   "actual": 483,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_F_2013",
+   "expected": 10848.0,
+   "actual": 10848,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_G_2013",
+   "expected": 7900.0,
+   "actual": 7900,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_H_2013",
+   "expected": 2411.0,
+   "actual": 2411,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_I_2013",
+   "expected": 2628.0,
+   "actual": 2628,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_J_2013",
+   "expected": 195.0,
+   "actual": 195,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_K_2013",
+   "expected": 271.0,
+   "actual": 271,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_L_2013",
+   "expected": 296.0,
+   "actual": 296,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_M_2013",
+   "expected": 633.0,
+   "actual": 633,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_N_2013",
+   "expected": 3516.0,
+   "actual": 3516,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_O_2013",
+   "expected": 1812.0,
+   "actual": 1812,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_P_2013",
+   "expected": 416.0,
+   "actual": 416,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_Q_2013",
+   "expected": 4651.0,
+   "actual": 4651,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_R_2013",
+   "expected": 220.0,
+   "actual": 220,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_S_2013",
+   "expected": 1691.0,
+   "actual": 1691,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_T_2013",
+   "expected": 33.0,
+   "actual": 33,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_U_2013",
+   "expected": 124.0,
+   "actual": 124,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_UNK_2013",
+   "expected": 27397.0,
+   "actual": 27397,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_A_2015",
+   "expected": 6335.0,
+   "actual": 6335,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_B_2015",
+   "expected": 627.0,
+   "actual": 627,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_C_2015",
+   "expected": 20649.0,
+   "actual": 20649,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_D_2015",
+   "expected": 197.0,
+   "actual": 197,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_E_2015",
+   "expected": 567.0,
+   "actual": 567,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_F_2015",
+   "expected": 10938.0,
+   "actual": 10938,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_G_2015",
+   "expected": 7990.0,
+   "actual": 7990,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_H_2015",
+   "expected": 2592.0,
+   "actual": 2592,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_I_2015",
+   "expected": 2997.0,
+   "actual": 2997,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_J_2015",
+   "expected": 158.0,
+   "actual": 158,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_K_2015",
+   "expected": 205.0,
+   "actual": 205,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_L_2015",
+   "expected": 294.0,
+   "actual": 294,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_M_2015",
+   "expected": 616.0,
+   "actual": 616,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_N_2015",
+   "expected": 3592.0,
+   "actual": 3592,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_O_2015",
+   "expected": 1939.0,
+   "actual": 1939,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_P_2015",
+   "expected": 420.0,
+   "actual": 420,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_Q_2015",
+   "expected": 4799.0,
+   "actual": 4799,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_R_2015",
+   "expected": 256.0,
+   "actual": 256,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_S_2015",
+   "expected": 1778.0,
+   "actual": 1778,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_T_2015",
+   "expected": 42.0,
+   "actual": 42,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_U_2015",
+   "expected": 180.0,
+   "actual": 180,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_UNK_2015",
+   "expected": 25255.0,
+   "actual": 25255,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_A_2016",
+   "expected": 6489.0,
+   "actual": 6489,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_B_2016",
+   "expected": 568.0,
+   "actual": 568,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_C_2016",
+   "expected": 24345.0,
+   "actual": 24345,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_D_2016",
+   "expected": 236.0,
+   "actual": 236,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_E_2016",
+   "expected": 748.0,
+   "actual": 748,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_F_2016",
+   "expected": 11630.0,
+   "actual": 11630,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_G_2016",
+   "expected": 10461.0,
+   "actual": 10461,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_H_2016",
+   "expected": 3462.0,
+   "actual": 3462,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_I_2016",
+   "expected": 3714.0,
+   "actual": 3714,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_J_2016",
+   "expected": 227.0,
+   "actual": 227,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_K_2016",
+   "expected": 258.0,
+   "actual": 258,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_L_2016",
+   "expected": 334.0,
+   "actual": 334,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_M_2016",
+   "expected": 834.0,
+   "actual": 834,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_N_2016",
+   "expected": 4758.0,
+   "actual": 4758,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_O_2016",
+   "expected": 2356.0,
+   "actual": 2356,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_P_2016",
+   "expected": 560.0,
+   "actual": 560,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_Q_2016",
+   "expected": 6406.0,
+   "actual": 6406,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_R_2016",
+   "expected": 376.0,
+   "actual": 376,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_S_2016",
+   "expected": 2305.0,
+   "actual": 2305,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_T_2016",
+   "expected": 58.0,
+   "actual": 58,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_U_2016",
+   "expected": 8.0,
+   "actual": 8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_UNK_2016",
+   "expected": 11193.0,
+   "actual": 11193,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_A_2019",
+   "expected": 6666.0,
+   "actual": 6666,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_B_2019",
+   "expected": 625.0,
+   "actual": 625,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_C_2019",
+   "expected": 25908.0,
+   "actual": 25908,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_D_2019",
+   "expected": 307.0,
+   "actual": 307,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_E_2019",
+   "expected": 809.0,
+   "actual": 809,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_F_2019",
+   "expected": 11515.0,
+   "actual": 11515,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_G_2019",
+   "expected": 11657.0,
+   "actual": 11657,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_H_2019",
+   "expected": 3478.0,
+   "actual": 3478,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_I_2019",
+   "expected": 4823.0,
+   "actual": 4823,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_J_2019",
+   "expected": 218.0,
+   "actual": 218,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_K_2019",
+   "expected": 207.0,
+   "actual": 207,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_L_2019",
+   "expected": 400.0,
+   "actual": 400,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_M_2019",
+   "expected": 898.0,
+   "actual": 898,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_N_2019",
+   "expected": 6077.0,
+   "actual": 6077,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_O_2019",
+   "expected": 2270.0,
+   "actual": 2270,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_P_2019",
+   "expected": 523.0,
+   "actual": 523,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_Q_2019",
+   "expected": 6672.0,
+   "actual": 6672,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_R_2019",
+   "expected": 412.0,
+   "actual": 412,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_S_2019",
+   "expected": 2697.0,
+   "actual": 2697,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_T_2019",
+   "expected": 80.0,
+   "actual": 80,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_U_2019",
+   "expected": 9.0,
+   "actual": 9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_UNK_2019",
+   "expected": 7435.0,
+   "actual": 7435,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_A_2022",
+   "expected": 5947.0,
+   "actual": 5947,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_B_2022",
+   "expected": 605.0,
+   "actual": 605,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_C_2022",
+   "expected": 22126.0,
+   "actual": 22126,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_D_2022",
+   "expected": 166.0,
+   "actual": 166,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_E_2022",
+   "expected": 850.0,
+   "actual": 850,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_F_2022",
+   "expected": 11515.0,
+   "actual": 11515,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_G_2022",
+   "expected": 10091.0,
+   "actual": 10091,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_H_2022",
+   "expected": 3880.0,
+   "actual": 3880,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_I_2022",
+   "expected": 3560.0,
+   "actual": 3560,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_J_2022",
+   "expected": 193.0,
+   "actual": 193,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_K_2022",
+   "expected": 183.0,
+   "actual": 183,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_L_2022",
+   "expected": 339.0,
+   "actual": 339,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_M_2022",
+   "expected": 679.0,
+   "actual": 679,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_N_2022",
+   "expected": 4757.0,
+   "actual": 4757,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_O_2022",
+   "expected": 2057.0,
+   "actual": 2057,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_P_2022",
+   "expected": 570.0,
+   "actual": 570,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_Q_2022",
+   "expected": 6115.0,
+   "actual": 6115,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_R_2022",
+   "expected": 310.0,
+   "actual": 310,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_S_2022",
+   "expected": 2537.0,
+   "actual": 2537,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_T_2022",
+   "expected": 58.0,
+   "actual": 58,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_U_2022",
+   "expected": 9.0,
+   "actual": 9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_UNK_2022",
+   "expected": 6459.0,
+   "actual": 6459,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_A_2023",
+   "expected": 6930.0,
+   "actual": 6930,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_B_2023",
+   "expected": 666.0,
+   "actual": 666,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_C_2023",
+   "expected": 26702.0,
+   "actual": 26702,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_D_2023",
+   "expected": 166.0,
+   "actual": 166,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_E_2023",
+   "expected": 1133.0,
+   "actual": 1133,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_F_2023",
+   "expected": 15162.0,
+   "actual": 15162,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_G_2023",
+   "expected": 13515.0,
+   "actual": 13515,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_H_2023",
+   "expected": 4618.0,
+   "actual": 4618,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_I_2023",
+   "expected": 4827.0,
+   "actual": 4827,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_J_2023",
+   "expected": 226.0,
+   "actual": 226,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_K_2023",
+   "expected": 191.0,
+   "actual": 191,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_L_2023",
+   "expected": 501.0,
+   "actual": 501,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_M_2023",
+   "expected": 919.0,
+   "actual": 919,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_N_2023",
+   "expected": 6469.0,
+   "actual": 6469,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_O_2023",
+   "expected": 2189.0,
+   "actual": 2189,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_P_2023",
+   "expected": 700.0,
+   "actual": 700,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_Q_2023",
+   "expected": 8703.0,
+   "actual": 8703,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_R_2023",
+   "expected": 385.0,
+   "actual": 385,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_S_2023",
+   "expected": 3021.0,
+   "actual": 3021,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_T_2023",
+   "expected": 69.0,
+   "actual": 69,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_U_2023",
+   "expected": 5.0,
+   "actual": 5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_UNK_2023",
+   "expected": 8062.0,
+   "actual": 8062,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_A_2024",
+   "expected": 7726.0,
+   "actual": 7726,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_B_2024",
+   "expected": 589.0,
+   "actual": 589,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_C_2024",
+   "expected": 29287.0,
+   "actual": 29287,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_D_2024",
+   "expected": 291.0,
+   "actual": 291,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_E_2024",
+   "expected": 1218.0,
+   "actual": 1218,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_F_2024",
+   "expected": 17444.0,
+   "actual": 17444,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_G_2024",
+   "expected": 15112.0,
+   "actual": 15112,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_H_2024",
+   "expected": 5268.0,
+   "actual": 5268,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_I_2024",
+   "expected": 5599.0,
+   "actual": 5599,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_J_2024",
+   "expected": 282.0,
+   "actual": 282,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_K_2024",
+   "expected": 274.0,
+   "actual": 274,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_L_2024",
+   "expected": 606.0,
+   "actual": 606,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_M_2024",
+   "expected": 1049.0,
+   "actual": 1049,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_N_2024",
+   "expected": 7044.0,
+   "actual": 7044,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_O_2024",
+   "expected": 2594.0,
+   "actual": 2594,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_P_2024",
+   "expected": 1029.0,
+   "actual": 1029,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_Q_2024",
+   "expected": 9450.0,
+   "actual": 9450,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_R_2024",
+   "expected": 498.0,
+   "actual": 498,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_S_2024",
+   "expected": 3486.0,
+   "actual": 3486,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_T_2024",
+   "expected": 64.0,
+   "actual": 64,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_U_2024",
+   "expected": 13.0,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_UNK_2024",
+   "expected": 9056.0,
+   "actual": 9056,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_2015",
+   "expected": 25255.0,
+   "actual": 25255,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_2016",
+   "expected": 11193.0,
+   "actual": 11193,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_unk_change_1516",
+   "expected": -14062.0,
+   "actual": -14062,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_known_change_1516",
+   "expected": 12962.0,
+   "actual": 12962,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_total_change_1516",
+   "expected": -1100.0,
+   "actual": -1100,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_2016_pos_sectors",
+   "expected": 19,
+   "actual": 19,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_A",
+   "expected": 6.59,
+   "actual": 6.59,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_A",
+   "expected": 7.14,
+   "actual": 7.14,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_B",
+   "expected": 0.63,
+   "actual": 0.63,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_B",
+   "expected": 0.69,
+   "actual": 0.69,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_C",
+   "expected": 25.39,
+   "actual": 25.39,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_C",
+   "expected": 27.5,
+   "actual": 27.5,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_D",
+   "expected": 0.16,
+   "actual": 0.16,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_D",
+   "expected": 0.17,
+   "actual": 0.17,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_E",
+   "expected": 1.08,
+   "actual": 1.08,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_E",
+   "expected": 1.17,
+   "actual": 1.17,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_F",
+   "expected": 14.42,
+   "actual": 14.42,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_F",
+   "expected": 15.62,
+   "actual": 15.62,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_G",
+   "expected": 12.85,
+   "actual": 12.85,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_G",
+   "expected": 13.92,
+   "actual": 13.92,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_H",
+   "expected": 4.39,
+   "actual": 4.39,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_H",
+   "expected": 4.76,
+   "actual": 4.76,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_I",
+   "expected": 4.59,
+   "actual": 4.59,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_I",
+   "expected": 4.97,
+   "actual": 4.97,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_J",
+   "expected": 0.21,
+   "actual": 0.21,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_J",
+   "expected": 0.23,
+   "actual": 0.23,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_K",
+   "expected": 0.18,
+   "actual": 0.18,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_K",
+   "expected": 0.2,
+   "actual": 0.2,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_L",
+   "expected": 0.48,
+   "actual": 0.48,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_L",
+   "expected": 0.52,
+   "actual": 0.52,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_M",
+   "expected": 0.87,
+   "actual": 0.87,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_M",
+   "expected": 0.95,
+   "actual": 0.95,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_N",
+   "expected": 6.15,
+   "actual": 6.15,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_N",
+   "expected": 6.66,
+   "actual": 6.66,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_O",
+   "expected": 2.08,
+   "actual": 2.08,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_O",
+   "expected": 2.25,
+   "actual": 2.25,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_P",
+   "expected": 0.67,
+   "actual": 0.67,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_P",
+   "expected": 0.72,
+   "actual": 0.72,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_Q",
+   "expected": 8.28,
+   "actual": 8.28,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_Q",
+   "expected": 8.96,
+   "actual": 8.96,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_R",
+   "expected": 0.37,
+   "actual": 0.37,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_R",
+   "expected": 0.4,
+   "actual": 0.4,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_S",
+   "expected": 2.87,
+   "actual": 2.87,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_S",
+   "expected": 3.11,
+   "actual": 3.11,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_T",
+   "expected": 0.07,
+   "actual": 0.07,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_T",
+   "expected": 0.07,
+   "actual": 0.07,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_U",
+   "expected": 0.0,
+   "actual": 0.0,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_excl_share_2023_U",
+   "expected": 0.01,
+   "actual": 0.01,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sector_share_2023_UNK",
+   "expected": 7.67,
+   "actual": 7.67,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_n_countries",
+   "expected": 21,
+   "actual": 21,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_AT",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_AT",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_BE",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_BE",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_BG",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_BG",
+   "expected": 10,
+   "actual": 10,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_CH",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_CH",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_CZ",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_CZ",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_DK",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_DK",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_ES",
+   "expected": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_ES",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_FI",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_FI",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_FR",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_FR",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_HR",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_HR",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_HU",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_HU",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_IT",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_IT",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_LT",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_LT",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_LU",
+   "expected": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_LU",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_LV",
+   "expected": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_LV",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_MT",
+   "expected": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2020
+   ],
+   "actual": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2020
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_MT",
+   "expected": 6,
+   "actual": 6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_NL",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_NL",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_PL",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_PL",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_RO",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_RO",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_SE",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_SE",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_years_SK",
+   "expected": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "actual": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_nicd_SK",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2013",
+   "expected": 74866.0,
+   "actual": 74866.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2013",
+   "expected": 76953.0,
+   "actual": 76953.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2013",
+   "expected": 7440.0,
+   "actual": 7440.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2013",
+   "expected": 7444.0,
+   "actual": 7444.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2014",
+   "expected": 73289.0,
+   "actual": 73289.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2014",
+   "expected": 75136.0,
+   "actual": 75136.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2014",
+   "expected": 6163.0,
+   "actual": 6163.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2014",
+   "expected": 6165.0,
+   "actual": 6165.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2015",
+   "expected": 72728.0,
+   "actual": 72728.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2015",
+   "expected": 74455.0,
+   "actual": 74455.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2015",
+   "expected": 6018.0,
+   "actual": 6018.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2015",
+   "expected": 6020.0,
+   "actual": 6020.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2016",
+   "expected": 70001.0,
+   "actual": 70001.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2016",
+   "expected": 72029.0,
+   "actual": 72029.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2016",
+   "expected": 6272.0,
+   "actual": 6272.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2016",
+   "expected": 6277.0,
+   "actual": 6277.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2017",
+   "expected": 68906.0,
+   "actual": 68906.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2017",
+   "expected": 71073.0,
+   "actual": 71073.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2017",
+   "expected": 6497.0,
+   "actual": 6497.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2017",
+   "expected": 6508.0,
+   "actual": 6508.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2018",
+   "expected": 89829.0,
+   "actual": 89829.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2018",
+   "expected": 91862.0,
+   "actual": 91862.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2018",
+   "expected": 8856.0,
+   "actual": 8856.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2018",
+   "expected": 8871.0,
+   "actual": 8871.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2019",
+   "expected": 93330.0,
+   "actual": 93330.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2019",
+   "expected": 95450.0,
+   "actual": 95450.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2019",
+   "expected": 9358.0,
+   "actual": 9358.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2019",
+   "expected": 9369.0,
+   "actual": 9369.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2020",
+   "expected": 71365.0,
+   "actual": 71365.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2020",
+   "expected": 73480.0,
+   "actual": 73480.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2020",
+   "expected": 7141.0,
+   "actual": 7141.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2020",
+   "expected": 7148.0,
+   "actual": 7148.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2021",
+   "expected": 78872.0,
+   "actual": 78872.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2021",
+   "expected": 81013.0,
+   "actual": 81013.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2021",
+   "expected": 8532.0,
+   "actual": 8532.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2021",
+   "expected": 8551.0,
+   "actual": 8551.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2022",
+   "expected": 82834.0,
+   "actual": 82834.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2022",
+   "expected": 84847.0,
+   "actual": 84847.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2022",
+   "expected": 9710.0,
+   "actual": 9710.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2022",
+   "expected": 9726.0,
+   "actual": 9726.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum20_2023",
+   "expected": 105040.0,
+   "actual": 105040.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_sum21_2023",
+   "expected": 107062.0,
+   "actual": 107062.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m20_2023",
+   "expected": 26506.0,
+   "actual": 26506.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_country_equiv_m21_2023",
+   "expected": 26522.0,
+   "actual": 26522.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_total",
+   "expected": 119,
+   "actual": 119.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_m75",
+   "expected": 18,
+   "actual": 18.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_sum21_2023",
+   "expected": 107062,
+   "actual": 107062.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_es_start",
+   "expected": 2018,
+   "actual": 2018,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_dk_missing",
+   "expected": [
+    2021
+   ],
+   "actual": [
+    2021
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_lv_start",
+   "expected": 2016,
+   "actual": 2016,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_lu_start",
+   "expected": 2017,
+   "actual": 2017,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_at_no_m75",
+   "expected": false,
+   "actual": false,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_m75_22",
+   "expected": 107.0,
+   "actual": 107.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_m75_23",
+   "expected": 15500.0,
+   "actual": 15500.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_m75_delta",
+   "expected": 15393.0,
+   "actual": 15393.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_share_m75",
+   "expected": 91.7,
+   "actual": 91.7,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_tot_delta",
+   "expected": 16570.0,
+   "actual": 16570.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_share_tot",
+   "expected": 74.8,
+   "actual": 74.8,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_m75_delta",
+   "expected": 1346.0,
+   "actual": 1346.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_tot_delta",
+   "expected": 4952.0,
+   "actual": 4952.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_es_tot_delta",
+   "expected": 938.0,
+   "actual": 938.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cf_total",
+   "expected": 89766.0,
+   "actual": 89766.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cf_m75",
+   "expected": 11147.0,
+   "actual": 11147.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cf_total_pct",
+   "expected": 8.14,
+   "actual": 8.14,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_cf_m75_pct",
+   "expected": 14.33,
+   "actual": 14.33,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_excl_fr_total",
+   "expected": 9.95,
+   "actual": 9.95,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_excl_fr_m75",
+   "expected": 14.49,
+   "actual": 14.49,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_excl_it_total",
+   "expected": 28.69,
+   "actual": 28.69,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_C34",
+   "expected": -171.0,
+   "actual": -171.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_C34",
+   "expected": 811.0,
+   "actual": 811.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_C34",
+   "expected": 39.0,
+   "actual": 39.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_C34",
+   "expected": 137.0,
+   "actual": 137.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_C45",
+   "expected": -45.0,
+   "actual": -45.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_C45",
+   "expected": 323.0,
+   "actual": 323.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_C45",
+   "expected": 81.0,
+   "actual": 81.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_C45",
+   "expected": 433.0,
+   "actual": 433.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_G56",
+   "expected": 275.0,
+   "actual": 275.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_G56",
+   "expected": 10765.0,
+   "actual": 10765.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_G56",
+   "expected": 716.0,
+   "actual": 716.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_G56",
+   "expected": 3520.0,
+   "actual": 3520.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_H83",
+   "expected": -68.0,
+   "actual": -68.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_H83",
+   "expected": 235.0,
+   "actual": 235.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_H83",
+   "expected": 200.0,
+   "actual": 200.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_H83",
+   "expected": 1609.0,
+   "actual": 1609.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_I73",
+   "expected": 1.0,
+   "actual": 1.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_I73",
+   "expected": 27.0,
+   "actual": 27.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_I73",
+   "expected": -1.0,
+   "actual": -1.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_I73",
+   "expected": 25.0,
+   "actual": 25.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_J45",
+   "expected": 8.0,
+   "actual": 8.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_J45",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_J45",
+   "expected": 3.0,
+   "actual": 3.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_J45",
+   "expected": 22.0,
+   "actual": 22.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_J61",
+   "expected": -41.0,
+   "actual": -41.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_J61",
+   "expected": 195.0,
+   "actual": 195.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_J61",
+   "expected": -51.0,
+   "actual": -51.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_J61",
+   "expected": 151.0,
+   "actual": 151.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_J62",
+   "expected": -2.0,
+   "actual": -2.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_J62",
+   "expected": 125.0,
+   "actual": 125.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_J62",
+   "expected": 35.0,
+   "actual": 35.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_J62",
+   "expected": 31.0,
+   "actual": 31.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_J92",
+   "expected": -83.0,
+   "actual": -83.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_J92",
+   "expected": 538.0,
+   "actual": 538.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_J92",
+   "expected": 39.0,
+   "actual": 39.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_J92",
+   "expected": 333.0,
+   "actual": 333.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_L23",
+   "expected": -14.0,
+   "actual": -14.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_L23",
+   "expected": 213.0,
+   "actual": 213.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_L23",
+   "expected": -21.0,
+   "actual": -21.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_L23",
+   "expected": 95.0,
+   "actual": 95.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_L24",
+   "expected": -3.0,
+   "actual": -3.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_L24",
+   "expected": 5.0,
+   "actual": 5.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_L24",
+   "expected": 4.0,
+   "actual": 4.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_L24",
+   "expected": 10.0,
+   "actual": 10.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_M51",
+   "expected": 266.0,
+   "actual": 266.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_M51",
+   "expected": 2808.0,
+   "actual": 2808.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_M51",
+   "expected": 1613.0,
+   "actual": 1613.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_M51",
+   "expected": 6938.0,
+   "actual": 6938.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_M65",
+   "expected": 173.0,
+   "actual": 173.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_M65",
+   "expected": 1613.0,
+   "actual": 1613.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_M65",
+   "expected": 266.0,
+   "actual": 266.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_M65",
+   "expected": 716.0,
+   "actual": 716.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_M70",
+   "expected": 38.0,
+   "actual": 38.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_M70",
+   "expected": 154.0,
+   "actual": 154.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_M70",
+   "expected": 23.0,
+   "actual": 23.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_M70",
+   "expected": 38.0,
+   "actual": 38.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_M75",
+   "expected": 15393.0,
+   "actual": 15393.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_M75",
+   "expected": 15500.0,
+   "actual": 15500.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_M75",
+   "expected": 1346.0,
+   "actual": 1346.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_M75",
+   "expected": 6616.0,
+   "actual": 6616.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_delta_M77",
+   "expected": 843.0,
+   "actual": 843.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_fr_23_M77",
+   "expected": 10068.0,
+   "actual": 10068.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_delta_M77",
+   "expected": 660.0,
+   "actual": 660.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_it_22_M77",
+   "expected": 2382.0,
+   "actual": 2382.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_A_22",
+   "expected": 1829.0,
+   "actual": 1829,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_A_23",
+   "expected": 2251.0,
+   "actual": 2251,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_A_delta",
+   "expected": 422.0,
+   "actual": 422,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_B_22",
+   "expected": 31.0,
+   "actual": 31,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_B_23",
+   "expected": 38.0,
+   "actual": 38,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_B_delta",
+   "expected": 7.0,
+   "actual": 7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_C_22",
+   "expected": 2018.0,
+   "actual": 2018,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_C_23",
+   "expected": 5789.0,
+   "actual": 5789,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_C_delta",
+   "expected": 3771.0,
+   "actual": 3771,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_D_22",
+   "expected": 14.0,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_D_23",
+   "expected": 23.0,
+   "actual": 23,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_D_delta",
+   "expected": 9.0,
+   "actual": 9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_E_22",
+   "expected": 136.0,
+   "actual": 136,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_E_23",
+   "expected": 284.0,
+   "actual": 284,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_E_delta",
+   "expected": 148.0,
+   "actual": 148,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_F_22",
+   "expected": 1751.0,
+   "actual": 1751,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_F_23",
+   "expected": 4297.0,
+   "actual": 4297,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_F_delta",
+   "expected": 2546.0,
+   "actual": 2546,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_G_22",
+   "expected": 897.0,
+   "actual": 897,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_G_23",
+   "expected": 3588.0,
+   "actual": 3588,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_G_delta",
+   "expected": 2691.0,
+   "actual": 2691,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_H_22",
+   "expected": 312.0,
+   "actual": 312,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_H_23",
+   "expected": 1196.0,
+   "actual": 1196,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_H_delta",
+   "expected": 884.0,
+   "actual": 884,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_I_22",
+   "expected": 222.0,
+   "actual": 222,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_I_23",
+   "expected": 933.0,
+   "actual": 933,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_I_delta",
+   "expected": 711.0,
+   "actual": 711,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_J_22",
+   "expected": 19.0,
+   "actual": 19,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_J_23",
+   "expected": 44.0,
+   "actual": 44,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_J_delta",
+   "expected": 25.0,
+   "actual": 25,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_K_22",
+   "expected": 9.0,
+   "actual": 9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_K_23",
+   "expected": 31.0,
+   "actual": 31,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_K_delta",
+   "expected": 22.0,
+   "actual": 22,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_L_22",
+   "expected": 23.0,
+   "actual": 23,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_L_23",
+   "expected": 167.0,
+   "actual": 167,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_L_delta",
+   "expected": 144.0,
+   "actual": 144,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_M_22",
+   "expected": 31.0,
+   "actual": 31,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_M_23",
+   "expected": 218.0,
+   "actual": 218,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_M_delta",
+   "expected": 187.0,
+   "actual": 187,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_N_22",
+   "expected": 326.0,
+   "actual": 326,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_N_23",
+   "expected": 1639.0,
+   "actual": 1639,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_N_delta",
+   "expected": 1313.0,
+   "actual": 1313,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_O_22",
+   "expected": 136.0,
+   "actual": 136,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_O_23",
+   "expected": 388.0,
+   "actual": 388,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_O_delta",
+   "expected": 252.0,
+   "actual": 252,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_P_22",
+   "expected": 63.0,
+   "actual": 63,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_P_23",
+   "expected": 136.0,
+   "actual": 136,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_P_delta",
+   "expected": 73.0,
+   "actual": 73,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_Q_22",
+   "expected": 409.0,
+   "actual": 409,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_Q_23",
+   "expected": 2549.0,
+   "actual": 2549,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_Q_delta",
+   "expected": 2140.0,
+   "actual": 2140,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_R_22",
+   "expected": 28.0,
+   "actual": 28,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_R_23",
+   "expected": 79.0,
+   "actual": 79,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_R_delta",
+   "expected": 51.0,
+   "actual": 51,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_S_22",
+   "expected": 418.0,
+   "actual": 418,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_S_23",
+   "expected": 881.0,
+   "actual": 881,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_S_delta",
+   "expected": 463.0,
+   "actual": 463,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_T_22",
+   "expected": 5.0,
+   "actual": 5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_T_23",
+   "expected": 9.0,
+   "actual": 9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_T_delta",
+   "expected": 4.0,
+   "actual": 4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_U_22",
+   "expected": 1.0,
+   "actual": 1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_U_23",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_U_delta",
+   "expected": -1.0,
+   "actual": -1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_UNK_22",
+   "expected": 1072.0,
+   "actual": 1072,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_UNK_23",
+   "expected": 2000.0,
+   "actual": 2000,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_UNK_delta",
+   "expected": 928.0,
+   "actual": 928,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_sec_sum",
+   "expected": 16790.0,
+   "actual": 16790,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC1-5_22",
+   "expected": 1809.0,
+   "actual": 1809,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC1-5_23",
+   "expected": 6459.0,
+   "actual": 6459,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC1-5_delta",
+   "expected": 4650.0,
+   "actual": 4650,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC5_22",
+   "expected": 1196.0,
+   "actual": 1196,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC5_23",
+   "expected": 4540.0,
+   "actual": 4540,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC5_delta",
+   "expected": 3344.0,
+   "actual": 3344,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC6_22",
+   "expected": 1628.0,
+   "actual": 1628,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC6_23",
+   "expected": 1920.0,
+   "actual": 1920,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC6_delta",
+   "expected": 292.0,
+   "actual": 292,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC7-9_22",
+   "expected": 6070.0,
+   "actual": 6070,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC7-9_23",
+   "expected": 17976.0,
+   "actual": 17976,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC7-9_delta",
+   "expected": 11906.0,
+   "actual": 11906,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC7_22",
+   "expected": 3676.0,
+   "actual": 3676,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC7_23",
+   "expected": 8381.0,
+   "actual": 8381,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC7_delta",
+   "expected": 4705.0,
+   "actual": 4705,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC8_22",
+   "expected": 983.0,
+   "actual": 983,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC8_23",
+   "expected": 3350.0,
+   "actual": 3350,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC8_delta",
+   "expected": 2367.0,
+   "actual": 2367,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC9_22",
+   "expected": 1411.0,
+   "actual": 1411,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC9_23",
+   "expected": 6245.0,
+   "actual": 6245,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_OC9_delta",
+   "expected": 4834.0,
+   "actual": 4834,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_UNK_22",
+   "expected": 241.0,
+   "actual": 241,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_UNK_23",
+   "expected": 185.0,
+   "actual": 185,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_m75_occ_UNK_delta",
+   "expected": -56.0,
+   "actual": -56,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_total_recompute",
+   "expected": 15.5,
+   "actual": 15.5,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2024_total_recompute",
+   "expected": 40.3,
+   "actual": 40.3,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_m75_recompute",
+   "expected": 159.8,
+   "actual": 159.8,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2024_m75_recompute",
+   "expected": 201.2,
+   "actual": 201.2,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_G56",
+   "expected": -8.9,
+   "actual": -8.9,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2024_G56",
+   "expected": -46.9,
+   "actual": -46.9,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_C34",
+   "expected": 17.3,
+   "actual": 17.3,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2024_C34",
+   "expected": 10.0,
+   "actual": 10.0,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_H83",
+   "expected": 2.8,
+   "actual": 2.8,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2024_H83",
+   "expected": 4.7,
+   "actual": 4.7,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_J45",
+   "expected": 1.1,
+   "actual": 1.1,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2024_J45",
+   "expected": -1.7,
+   "actual": -1.7,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2023_M51",
+   "expected": 52.6,
+   "actual": 52.6,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_gap_2024_M51",
+   "expected": 65.6,
+   "actual": 65.6,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_msk_gap_2023",
+   "expected": 17.1,
+   "actual": 17.1,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_c34c45_gap_2023",
+   "expected": 6.8,
+   "actual": 6.8,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_conc_n23",
+   "expected": 19,
+   "actual": 19,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_conc_sum23",
+   "expected": 105040.0,
+   "actual": 105040.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_conc_top1",
+   "expected": 41.39,
+   "actual": 41.39,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_conc_top3",
+   "expected": 88.03,
+   "actual": 88.03,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_conc_top3_order",
+   "expected": [
+    "FR",
+    "IT",
+    "ES"
+   ],
+   "actual": [
+    "FR",
+    "IT",
+    "ES"
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_hhi_2023",
+   "expected": 2846.5,
+   "actual": 2846.5,
+   "tolerance": 0.2,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_excl_CH_drop_median",
+   "expected": 102.5,
+   "actual": 102.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_incl_CH_drop_median",
+   "expected": 102.2,
+   "actual": 102.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_excl_CH_zero_median",
+   "expected": 102.5,
+   "actual": 102.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_incl_CH_zero_median",
+   "expected": 102.2,
+   "actual": 102.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2014_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_excl_CH_drop_median",
+   "expected": 101.5,
+   "actual": 101.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_incl_CH_drop_median",
+   "expected": 98.2,
+   "actual": 98.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_excl_CH_zero_median",
+   "expected": 101.5,
+   "actual": 101.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_incl_CH_zero_median",
+   "expected": 98.2,
+   "actual": 98.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2015_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_excl_CH_drop_median",
+   "expected": 96.8,
+   "actual": 96.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_incl_CH_drop_median",
+   "expected": 97.2,
+   "actual": 97.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_excl_CH_zero_median",
+   "expected": 96.8,
+   "actual": 96.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_incl_CH_zero_median",
+   "expected": 97.2,
+   "actual": 97.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2016_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_excl_CH_drop_median",
+   "expected": 90.9,
+   "actual": 90.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_incl_CH_drop_median",
+   "expected": 90.9,
+   "actual": 90.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_excl_CH_zero_median",
+   "expected": 90.9,
+   "actual": 90.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_incl_CH_zero_median",
+   "expected": 90.9,
+   "actual": 90.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2017_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_excl_CH_drop_median",
+   "expected": 83.8,
+   "actual": 83.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_incl_CH_drop_median",
+   "expected": 84.7,
+   "actual": 84.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_excl_CH_zero_median",
+   "expected": 83.8,
+   "actual": 83.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_incl_CH_zero_median",
+   "expected": 84.7,
+   "actual": 84.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2018_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_excl_CH_drop_median",
+   "expected": 84.8,
+   "actual": 84.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_incl_CH_drop_median",
+   "expected": 86.9,
+   "actual": 86.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_excl_CH_zero_median",
+   "expected": 84.8,
+   "actual": 84.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_incl_CH_zero_median",
+   "expected": 86.9,
+   "actual": 86.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2019_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_excl_CH_drop_median",
+   "expected": 72.5,
+   "actual": 72.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_incl_CH_drop_median",
+   "expected": 73.0,
+   "actual": 73.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_excl_CH_zero_median",
+   "expected": 72.5,
+   "actual": 72.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_incl_CH_zero_median",
+   "expected": 73.0,
+   "actual": 73.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2020_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_excl_CH_drop_median",
+   "expected": 62.3,
+   "actual": 62.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_incl_CH_drop_median",
+   "expected": 63.9,
+   "actual": 63.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_excl_CH_zero_median",
+   "expected": 61.6,
+   "actual": 61.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_incl_CH_zero_median",
+   "expected": 62.3,
+   "actual": 62.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2021_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_excl_CH_drop_median",
+   "expected": 68.1,
+   "actual": 68.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_incl_CH_drop_median",
+   "expected": 69.2,
+   "actual": 69.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_excl_CH_zero_median",
+   "expected": 68.1,
+   "actual": 68.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_incl_CH_zero_median",
+   "expected": 69.2,
+   "actual": 69.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2022_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_excl_CH_drop_median",
+   "expected": 68.8,
+   "actual": 68.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_incl_CH_drop_median",
+   "expected": 74.8,
+   "actual": 74.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_excl_CH_zero_median",
+   "expected": 68.8,
+   "actual": 68.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_incl_CH_zero_median",
+   "expected": 74.8,
+   "actual": 74.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_TOTAL_2023_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_excl_CH_drop_median",
+   "expected": 86.0,
+   "actual": 86.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_incl_CH_drop_median",
+   "expected": 83.3,
+   "actual": 83.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_excl_CH_zero_median",
+   "expected": 83.3,
+   "actual": 83.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_incl_CH_zero_median",
+   "expected": 81.9,
+   "actual": 81.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2014_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_excl_CH_drop_median",
+   "expected": 93.0,
+   "actual": 93.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_incl_CH_drop_median",
+   "expected": 91.1,
+   "actual": 91.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_excl_CH_zero_median",
+   "expected": 91.1,
+   "actual": 91.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_incl_CH_zero_median",
+   "expected": 87.6,
+   "actual": 87.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2015_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_excl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_excl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_incl_CH_drop_median",
+   "expected": 101.2,
+   "actual": 101.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_incl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_excl_CH_zero_median",
+   "expected": 86.2,
+   "actual": 86.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_incl_CH_zero_median",
+   "expected": 93.1,
+   "actual": 93.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2016_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_excl_CH_drop_median",
+   "expected": 113.4,
+   "actual": 113.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_excl_CH_drop_n",
+   "expected": 10,
+   "actual": 10,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_incl_CH_drop_median",
+   "expected": 113.6,
+   "actual": 113.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_incl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_excl_CH_zero_median",
+   "expected": 72.4,
+   "actual": 72.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_incl_CH_zero_median",
+   "expected": 92.8,
+   "actual": 92.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2017_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_excl_CH_drop_median",
+   "expected": 84.1,
+   "actual": 84.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_incl_CH_drop_median",
+   "expected": 90.9,
+   "actual": 90.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_excl_CH_zero_median",
+   "expected": 77.3,
+   "actual": 77.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_incl_CH_zero_median",
+   "expected": 84.1,
+   "actual": 84.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2018_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_excl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_incl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_excl_CH_zero_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_incl_CH_zero_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2019_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_excl_CH_drop_median",
+   "expected": 70.2,
+   "actual": 70.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_incl_CH_drop_median",
+   "expected": 73.8,
+   "actual": 73.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_excl_CH_zero_median",
+   "expected": 66.7,
+   "actual": 66.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_incl_CH_zero_median",
+   "expected": 70.2,
+   "actual": 70.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2020_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_excl_CH_drop_median",
+   "expected": 94.8,
+   "actual": 94.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_excl_CH_drop_n",
+   "expected": 10,
+   "actual": 10,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_incl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_incl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_excl_CH_zero_median",
+   "expected": 75.0,
+   "actual": 75.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_incl_CH_zero_median",
+   "expected": 82.3,
+   "actual": 82.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2021_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_excl_CH_drop_median",
+   "expected": 91.7,
+   "actual": 91.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_incl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_excl_CH_zero_median",
+   "expected": 83.3,
+   "actual": 83.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_incl_CH_zero_median",
+   "expected": 91.7,
+   "actual": 91.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2022_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_excl_CH_drop_median",
+   "expected": 77.3,
+   "actual": 77.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_excl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_incl_CH_drop_median",
+   "expected": 120.6,
+   "actual": 120.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_incl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_excl_CH_zero_median",
+   "expected": 72.2,
+   "actual": 72.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_incl_CH_zero_median",
+   "expected": 74.7,
+   "actual": 74.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_M75_2023_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_excl_CH_drop_median",
+   "expected": 101.5,
+   "actual": 101.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_excl_CH_drop_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_incl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_incl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_excl_CH_zero_median",
+   "expected": 99.5,
+   "actual": 99.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_incl_CH_zero_median",
+   "expected": 99.1,
+   "actual": 99.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2014_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_excl_CH_drop_median",
+   "expected": 118.2,
+   "actual": 118.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_incl_CH_drop_median",
+   "expected": 116.2,
+   "actual": 116.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_excl_CH_zero_median",
+   "expected": 116.2,
+   "actual": 116.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_incl_CH_zero_median",
+   "expected": 114.3,
+   "actual": 114.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2015_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_excl_CH_drop_median",
+   "expected": 105.1,
+   "actual": 105.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_incl_CH_drop_median",
+   "expected": 110.9,
+   "actual": 110.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_excl_CH_zero_median",
+   "expected": 103.1,
+   "actual": 103.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_incl_CH_zero_median",
+   "expected": 105.1,
+   "actual": 105.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2016_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_excl_CH_drop_median",
+   "expected": 119.0,
+   "actual": 119.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_incl_CH_drop_median",
+   "expected": 125.9,
+   "actual": 125.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_excl_CH_zero_median",
+   "expected": 115.1,
+   "actual": 115.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_incl_CH_zero_median",
+   "expected": 119.0,
+   "actual": 119.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2017_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_excl_CH_drop_median",
+   "expected": 117.9,
+   "actual": 117.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_incl_CH_drop_median",
+   "expected": 119.3,
+   "actual": 119.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_excl_CH_zero_median",
+   "expected": 114.5,
+   "actual": 114.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_incl_CH_zero_median",
+   "expected": 117.9,
+   "actual": 117.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2018_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_excl_CH_drop_median",
+   "expected": 102.8,
+   "actual": 102.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_incl_CH_drop_median",
+   "expected": 107.7,
+   "actual": 107.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_excl_CH_zero_median",
+   "expected": 101.4,
+   "actual": 101.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_incl_CH_zero_median",
+   "expected": 102.8,
+   "actual": 102.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2019_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_excl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_incl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_excl_CH_zero_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_incl_CH_zero_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2020_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_excl_CH_drop_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_incl_CH_drop_median",
+   "expected": 103.2,
+   "actual": 103.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_excl_CH_zero_median",
+   "expected": 98.4,
+   "actual": 98.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_incl_CH_zero_median",
+   "expected": 100.0,
+   "actual": 100.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2021_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_excl_CH_drop_median",
+   "expected": 103.8,
+   "actual": 103.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_excl_CH_drop_n",
+   "expected": 15,
+   "actual": 15,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_incl_CH_drop_median",
+   "expected": 104.3,
+   "actual": 104.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_incl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_excl_CH_zero_median",
+   "expected": 101.6,
+   "actual": 101.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_incl_CH_zero_median",
+   "expected": 103.8,
+   "actual": 103.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2022_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_excl_CH_drop_median",
+   "expected": 107.6,
+   "actual": 107.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_excl_CH_drop_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_incl_CH_drop_median",
+   "expected": 115.2,
+   "actual": 115.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_incl_CH_drop_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_excl_CH_zero_median",
+   "expected": 107.6,
+   "actual": 107.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_excl_CH_zero_n",
+   "expected": 16,
+   "actual": 16,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_incl_CH_zero_median",
+   "expected": 115.2,
+   "actual": 115.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_G56_2023_incl_CH_zero_n",
+   "expected": 17,
+   "actual": 17,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_excl_CH_drop_median",
+   "expected": 100.3,
+   "actual": 100.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_incl_CH_drop_median",
+   "expected": 97.4,
+   "actual": 97.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_excl_CH_zero_median",
+   "expected": 97.4,
+   "actual": 97.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_incl_CH_zero_median",
+   "expected": 96.7,
+   "actual": 96.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2014_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_excl_CH_drop_median",
+   "expected": 89.7,
+   "actual": 89.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_incl_CH_drop_median",
+   "expected": 84.6,
+   "actual": 84.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_excl_CH_zero_median",
+   "expected": 84.6,
+   "actual": 84.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_incl_CH_zero_median",
+   "expected": 82.5,
+   "actual": 82.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2015_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_excl_CH_drop_median",
+   "expected": 87.8,
+   "actual": 87.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_excl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_incl_CH_drop_median",
+   "expected": 87.4,
+   "actual": 87.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_incl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_excl_CH_zero_median",
+   "expected": 87.0,
+   "actual": 87.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_incl_CH_zero_median",
+   "expected": 84.7,
+   "actual": 84.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2016_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_excl_CH_drop_median",
+   "expected": 80.4,
+   "actual": 80.4,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_excl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_incl_CH_drop_median",
+   "expected": 83.2,
+   "actual": 83.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_incl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_excl_CH_zero_median",
+   "expected": 60.5,
+   "actual": 60.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_incl_CH_zero_median",
+   "expected": 70.5,
+   "actual": 70.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2017_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_excl_CH_drop_median",
+   "expected": 85.1,
+   "actual": 85.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_excl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_incl_CH_drop_median",
+   "expected": 83.7,
+   "actual": 83.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_incl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_excl_CH_zero_median",
+   "expected": 83.7,
+   "actual": 83.7,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_incl_CH_zero_median",
+   "expected": 83.0,
+   "actual": 83.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2018_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_excl_CH_drop_median",
+   "expected": 93.8,
+   "actual": 93.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_excl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_incl_CH_drop_median",
+   "expected": 94.0,
+   "actual": 94.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_incl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_excl_CH_zero_median",
+   "expected": 52.6,
+   "actual": 52.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_incl_CH_zero_median",
+   "expected": 73.2,
+   "actual": 73.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2019_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_excl_CH_drop_median",
+   "expected": 90.3,
+   "actual": 90.3,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_excl_CH_drop_n",
+   "expected": 10,
+   "actual": 10,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_incl_CH_drop_median",
+   "expected": 87.2,
+   "actual": 87.2,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_incl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_excl_CH_zero_median",
+   "expected": 55.1,
+   "actual": 55.1,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_incl_CH_zero_median",
+   "expected": 59.9,
+   "actual": 59.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2020_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_excl_CH_drop_median",
+   "expected": 60.0,
+   "actual": 60.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_excl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_incl_CH_drop_median",
+   "expected": 57.5,
+   "actual": 57.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_incl_CH_drop_n",
+   "expected": 12,
+   "actual": 12,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_excl_CH_zero_median",
+   "expected": 54.9,
+   "actual": 54.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_incl_CH_zero_median",
+   "expected": 46.5,
+   "actual": 46.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2021_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_excl_CH_drop_median",
+   "expected": 60.6,
+   "actual": 60.6,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_excl_CH_drop_n",
+   "expected": 10,
+   "actual": 10,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_incl_CH_drop_median",
+   "expected": 57.9,
+   "actual": 57.9,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_incl_CH_drop_n",
+   "expected": 11,
+   "actual": 11,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_excl_CH_zero_median",
+   "expected": 44.8,
+   "actual": 44.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_incl_CH_zero_median",
+   "expected": 43.0,
+   "actual": 43.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2022_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_excl_CH_drop_median",
+   "expected": 57.5,
+   "actual": 57.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_excl_CH_drop_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_incl_CH_drop_median",
+   "expected": 53.8,
+   "actual": 53.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_incl_CH_drop_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_excl_CH_zero_median",
+   "expected": 57.5,
+   "actual": 57.5,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_excl_CH_zero_n",
+   "expected": 13,
+   "actual": 13,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_incl_CH_zero_median",
+   "expected": 53.8,
+   "actual": 53.8,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_med_C34_2023_incl_CH_zero_n",
+   "expected": 14,
+   "actual": 14,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_apc",
+   "expected": -0.522,
+   "actual": -0.522,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_ci_low",
+   "expected": -2.68,
+   "actual": -2.68,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_ci_high",
+   "expected": 1.683,
+   "actual": 1.683,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_p",
+   "expected": 0.63977,
+   "actual": 0.63977,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_r2",
+   "expected": 0.0306,
+   "actual": 0.0306,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_beta",
+   "expected": -0.005236,
+   "actual": -0.005236,
+   "tolerance": 1e-05,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2022_apc",
+   "expected": -1.815,
+   "actual": -1.815,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2022_ci_low",
+   "expected": -3.02,
+   "actual": -3.02,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2022_ci_high",
+   "expected": -0.596,
+   "actual": -0.596,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2022_p",
+   "expected": 0.00363,
+   "actual": 0.00363,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2022_r2",
+   "expected": 0.4151,
+   "actual": 0.4151,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2022_beta",
+   "expected": -0.01832,
+   "actual": -0.01832,
+   "tolerance": 1e-05,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2024_provisional_apc",
+   "expected": 0.696,
+   "actual": 0.696,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2024_provisional_ci_low",
+   "expected": -1.591,
+   "actual": -1.591,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2024_provisional_ci_high",
+   "expected": 3.037,
+   "actual": 3.037,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2024_provisional_p",
+   "expected": 0.55394,
+   "actual": 0.55394,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2024_provisional_r2",
+   "expected": 0.0398,
+   "actual": 0.0398,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_total_2013_2024_provisional_beta",
+   "expected": 0.006939,
+   "actual": 0.006939,
+   "tolerance": 1e-05,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_apc",
+   "expected": 6.444,
+   "actual": 6.444,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_ci_low",
+   "expected": -1.997,
+   "actual": -1.997,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_ci_high",
+   "expected": 15.613,
+   "actual": 15.613,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_p",
+   "expected": 0.1385,
+   "actual": 0.1385,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_r2",
+   "expected": 0.3234,
+   "actual": 0.3234,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_beta",
+   "expected": 0.062452,
+   "actual": 0.062452,
+   "tolerance": 1e-05,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2022_apc",
+   "expected": 1.296,
+   "actual": 1.296,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2022_ci_low",
+   "expected": -1.086,
+   "actual": -1.086,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2022_ci_high",
+   "expected": 3.736,
+   "actual": 3.736,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2022_p",
+   "expected": 0.28896,
+   "actual": 0.28896,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2022_r2",
+   "expected": 0.1365,
+   "actual": 0.1365,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2022_beta",
+   "expected": 0.012877,
+   "actual": 0.012877,
+   "tolerance": 1e-05,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2024_provisional_apc",
+   "expected": 9.758,
+   "actual": 9.758,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2024_provisional_ci_low",
+   "expected": 2.058,
+   "actual": 2.058,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2024_provisional_ci_high",
+   "expected": 18.039,
+   "actual": 18.039,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2024_provisional_p",
+   "expected": 0.01211,
+   "actual": 0.01211,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2024_provisional_r2",
+   "expected": 0.4795,
+   "actual": 0.4795,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_official_m75_2013_2024_provisional_beta",
+   "expected": 0.093105,
+   "actual": 0.093105,
+   "tolerance": 1e-05,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_cf_total_apc",
+   "expected": -1.235,
+   "actual": -1.235,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_cf_total_p",
+   "expected": 0.03665,
+   "actual": 0.03665,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_cf_m75_apc",
+   "expected": 2.329,
+   "actual": 2.329,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_ols_cf_m75_p",
+   "expected": 0.06124,
+   "actual": 0.06124,
+   "tolerance": 0.0001,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2023_irr",
+   "expected": 0.996,
+   "actual": 0.996,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2023_lo",
+   "expected": 0.9773,
+   "actual": 0.9773,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2023_hi",
+   "expected": 1.015,
+   "actual": 1.015,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2023_p",
+   "expected": 0.67793,
+   "actual": 0.67793,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2023_disp",
+   "expected": 913.691,
+   "actual": 913.691,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2022_irr",
+   "expected": 0.9825,
+   "actual": 0.9825,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2022_lo",
+   "expected": 0.9685,
+   "actual": 0.9685,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2022_hi",
+   "expected": 0.9966,
+   "actual": 0.9966,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2022_p",
+   "expected": 0.01516,
+   "actual": 0.01516,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_total_2013_2022_disp",
+   "expected": 382.374,
+   "actual": 382.374,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2023_irr",
+   "expected": 1.0972,
+   "actual": 1.0972,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2023_lo",
+   "expected": 1.0162,
+   "actual": 1.0162,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2023_hi",
+   "expected": 1.1846,
+   "actual": 1.1846,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2023_p",
+   "expected": 0.01771,
+   "actual": 0.01771,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2023_disp",
+   "expected": 1598.534,
+   "actual": 1598.534,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2022_irr",
+   "expected": 1.0137,
+   "actual": 1.0137,
+   "tolerance": 0.001,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2022_lo",
+   "expected": 0.9914,
+   "actual": 0.9914,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2022_hi",
+   "expected": 1.0365,
+   "actual": 1.0365,
+   "tolerance": 0.002,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2022_p",
+   "expected": 0.23055,
+   "actual": 0.23055,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "assertion": "v_qp_official_m75_2013_2022_disp",
+   "expected": 88.724,
+   "actual": 88.724,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_sens_excl_it_tot",
+   "expected": 28.69,
+   "actual": 28.69,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_sens_excl_it_m75",
+   "expected": 492.79,
+   "actual": 492.79,
+   "tolerance": 0.05,
+   "pass": true
+  },
+  {
+   "assertion": "v_sens_excl_fi_tot",
+   "expected": 1.91,
+   "actual": 1.91,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_sens_excl_fi_m75",
+   "expected": 1.68,
+   "actual": 1.68,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_sens_excl_fis_tot",
+   "expected": -2.36,
+   "actual": -2.36,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_sens_excl_fis_m75",
+   "expected": -3.22,
+   "actual": -3.22,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_alt_cf_total",
+   "expected": 88589,
+   "actual": 88589.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_alt_cf_total_pct",
+   "expected": 6.73,
+   "actual": 6.73,
+   "tolerance": 0.03,
+   "pass": true
+  },
+  {
+   "assertion": "v_drop_2020",
+   "expected": -22562.0,
+   "actual": -22562,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_drop_2020_pct",
+   "expected": -24.1,
+   "actual": -24.1,
+   "tolerance": 0.1,
+   "pass": true
+  },
+  {
+   "assertion": "v_drop_country_ES",
+   "expected": -7451,
+   "actual": -7451.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_drop_country_FR",
+   "expected": -6621,
+   "actual": -6621.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_drop_country_IT",
+   "expected": -6142,
+   "actual": -6142.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_drop_G56",
+   "expected": -6635.0,
+   "actual": -6635,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_drop_M77",
+   "expected": -4732.0,
+   "actual": -4732,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_recovery_2023",
+   "expected": 34035.0,
+   "actual": 34035,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_2013",
+   "expected": 3978.0,
+   "actual": 3978,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_2023",
+   "expected": 3500.0,
+   "actual": 3500,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_cancer_2024_share",
+   "expected": 3.03,
+   "actual": 3.03,
+   "tolerance": 0.01,
+   "pass": true
+  },
+  {
+   "assertion": "v_ext_algo_c34",
+   "expected": [
+    100.0,
+    99.6,
+    92.3,
+    82.0
+   ],
+   "actual": [
+    100.0,
+    99.6,
+    92.3,
+    82.0
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_ext_algo_group",
+   "expected": [
+    100.0,
+    98.4,
+    92.3,
+    87.0
+   ],
+   "actual": [
+    100.0,
+    98.4,
+    92.3,
+    87.0
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_ext_algo_match",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_ext_fr_quote",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_ext_fr_m75",
+   "expected": 15500,
+   "actual": 15500.0,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_ext_pilot_nace",
+   "expected": [
+    60,
+    95
+   ],
+   "actual": [
+    60,
+    95
+   ],
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_ext_esms",
+   "expected": true,
+   "actual": true,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_res_assertions_total",
+   "expected": 524,
+   "actual": 524,
+   "tolerance": null,
+   "pass": true
+  },
+  {
+   "assertion": "v_res_assertions_failed",
+   "expected": 0,
+   "actual": 0,
+   "tolerance": null,
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+﻿sector,label,year,nr,share_of_total_pct,share_excl_unk_pct,m75_nr,m75_share_of_sector_pct
+A,"Agriculture, forestry and fishing",2013,5184,5.6,7.95,1424,27.47
+A,"Agriculture, forestry and fishing",2014,5649,6.17,8.62,1489,26.36
+A,"Agriculture, forestry and fishing",2015,6335,6.85,9.43,1750,27.62
+A,"Agriculture, forestry and fishing",2016,6489,7.11,8.1,1776,27.37
+A,"Agriculture, forestry and fishing",2017,6227,7.1,7.86,1726,27.72
+A,"Agriculture, forestry and fishing",2018,6707,7.44,8.15,1912,28.51
+A,"Agriculture, forestry and fishing",2019,6666,7.12,7.73,1962,29.43
+A,"Agriculture, forestry and fishing",2020,4448,6.25,6.81,1283,28.84
+A,"Agriculture, forestry and fishing",2021,5559,6.84,7.41,1646,29.61
+A,"Agriculture, forestry and fishing",2022,5947,7.16,7.77,1829,30.76
+A,"Agriculture, forestry and fishing",2023,6930,6.59,7.14,2251,32.48
+A,"Agriculture, forestry and fishing",2024,7726,6.55,7.09,2534,32.8
+B,Mining and quarrying,2013,488,0.53,0.75,3,0.61
+B,Mining and quarrying,2014,612,0.67,0.93,6,0.98
+B,Mining and quarrying,2015,627,0.68,0.93,10,1.59
+B,Mining and quarrying,2016,568,0.62,0.71,12,2.11
+B,Mining and quarrying,2017,602,0.69,0.76,21,3.49
+B,Mining and quarrying,2018,554,0.61,0.67,23,4.15
+B,Mining and quarrying,2019,625,0.67,0.72,25,4.0
+B,Mining and quarrying,2020,520,0.73,0.8,20,3.85
+B,Mining and quarrying,2021,491,0.6,0.65,21,4.28
+B,Mining and quarrying,2022,605,0.73,0.79,31,5.12
+B,Mining and quarrying,2023,666,0.63,0.69,38,5.71
+B,Mining and quarrying,2024,589,0.5,0.54,41,6.96
+C,Manufacturing,2013,21172,22.86,32.47,884,4.18
+C,Manufacturing,2014,20944,22.86,31.96,833,3.98
+C,Manufacturing,2015,20649,22.34,30.74,792,3.84
+C,Manufacturing,2016,24345,26.66,30.38,1587,6.52
+C,Manufacturing,2017,24684,28.16,31.14,1724,6.98
+C,Manufacturing,2018,24974,27.69,30.36,1996,7.99
+C,Manufacturing,2019,25908,27.65,30.04,2033,7.85
+C,Manufacturing,2020,19789,27.82,30.29,1629,8.23
+C,Manufacturing,2021,22329,27.45,29.74,1893,8.48
+C,Manufacturing,2022,22126,26.66,28.91,2018,9.12
+C,Manufacturing,2023,26702,25.39,27.5,5789,21.68
+C,Manufacturing,2024,29287,24.82,26.89,6526,22.28
+D,"Electricity, gas, steam and air conditioning supply",2013,232,0.25,0.36,7,3.02
+D,"Electricity, gas, steam and air conditioning supply",2014,214,0.23,0.33,3,1.4
+D,"Electricity, gas, steam and air conditioning supply",2015,197,0.21,0.29,4,2.03
+D,"Electricity, gas, steam and air conditioning supply",2016,236,0.26,0.29,10,4.24
+D,"Electricity, gas, steam and air conditioning supply",2017,276,0.31,0.35,21,7.61
+D,"Electricity, gas, steam and air conditioning supply",2018,348,0.39,0.42,31,8.91
+D,"Electricity, gas, steam and air conditioning supply",2019,307,0.33,0.36,39,12.7
+D,"Electricity, gas, steam and air conditioning supply",2020,158,0.22,0.24,14,8.86
+D,"Electricity, gas, steam and air conditioning supply",2021,176,0.22,0.23,13,7.39
+D,"Electricity, gas, steam and air conditioning supply",2022,166,0.2,0.22,14,8.43
+D,"Electricity, gas, steam and air conditioning supply",2023,166,0.16,0.17,23,13.86
+D,"Electricity, gas, steam and air conditioning supply",2024,291,0.25,0.27,30,10.31
+E,"Water supply; sewerage, waste management and remediation",2013,483,0.52,0.74,25,5.18
+E,"Water supply; sewerage, waste management and remediation",2014,539,0.59,0.82,18,3.34
+E,"Water supply; sewerage, waste management and remediation",2015,567,0.61,0.84,36,6.35
+E,"Water supply; sewerage, waste management and remediation",2016,748,0.82,0.93,48,6.42
+E,"Water supply; sewerage, waste management and remediation",2017,738,0.84,0.93,78,10.57
+E,"Water supply; sewerage, waste management and remediation",2018,840,0.93,1.02,82,9.76
+E,"Water supply; sewerage, waste management and remediation",2019,809,0.86,0.94,74,9.15
+E,"Water supply; sewerage, waste management and remediation",2020,665,0.93,1.02,81,12.18
+E,"Water supply; sewerage, waste management and remediation",2021,719,0.88,0.96,87,12.1
+E,"Water supply; sewerage, waste management and remediation",2022,850,1.02,1.11,136,16.0
+E,"Water supply; sewerage, waste management and remediation",2023,1133,1.08,1.17,284,25.07
+E,"Water supply; sewerage, waste management and remediation",2024,1218,1.03,1.12,331,27.18
+F,Construction,2013,10848,11.71,16.64,818,7.54
+F,Construction,2014,10677,11.65,16.29,826,7.74
+F,Construction,2015,10938,11.83,16.28,867,7.93
+F,Construction,2016,11630,12.73,14.51,1097,9.43
+F,Construction,2017,10794,12.32,13.62,1231,11.4
+F,Construction,2018,11303,12.53,13.74,1313,11.62
+F,Construction,2019,11515,12.29,13.35,1425,12.38
+F,Construction,2020,9163,12.88,14.03,1193,13.02
+F,Construction,2021,11249,13.83,14.98,1534,13.64
+F,Construction,2022,11515,13.87,15.04,1751,15.21
+F,Construction,2023,15162,14.42,15.62,4297,28.34
+F,Construction,2024,17444,14.79,16.01,4946,28.35
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2013,7900,8.53,12.12,337,4.27
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2014,7801,8.51,11.91,311,3.99
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2015,7990,8.64,11.9,332,4.16
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2016,10461,11.45,13.05,588,5.62
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2017,10345,11.8,13.05,643,6.22
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2018,10812,11.99,13.14,710,6.57
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2019,11657,12.44,13.52,843,7.23
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,9033,12.7,13.83,622,6.89
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2021,10369,12.75,13.81,791,7.63
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2022,10091,12.16,13.18,897,8.89
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2023,13515,12.85,13.92,3588,26.55
+G,Wholesale and retail trade; repair of motor vehicles and motorcycles,2024,15112,12.81,13.87,3996,26.44
+H,Transportation and storage,2013,2411,2.6,3.7,109,4.52
+H,Transportation and storage,2014,2474,2.7,3.78,106,4.28
+H,Transportation and storage,2015,2592,2.8,3.86,95,3.67
+H,Transportation and storage,2016,3462,3.79,4.32,174,5.03
+H,Transportation and storage,2017,3403,3.88,4.29,271,7.96
+H,Transportation and storage,2018,3453,3.83,4.2,284,8.22
+H,Transportation and storage,2019,3478,3.71,4.03,289,8.31
+H,Transportation and storage,2020,2930,4.12,4.48,239,8.16
+H,Transportation and storage,2021,3584,4.41,4.77,276,7.7
+H,Transportation and storage,2022,3880,4.67,5.07,312,8.04
+H,Transportation and storage,2023,4618,4.39,4.76,1196,25.9
+H,Transportation and storage,2024,5268,4.47,4.84,1306,24.79
+I,Accommodation and food service activities,2013,2628,2.84,4.03,59,2.25
+I,Accommodation and food service activities,2014,2781,3.04,4.24,58,2.09
+I,Accommodation and food service activities,2015,2997,3.24,4.46,67,2.24
+I,Accommodation and food service activities,2016,3714,4.07,4.63,135,3.63
+I,Accommodation and food service activities,2017,3856,4.4,4.86,164,4.25
+I,Accommodation and food service activities,2018,4204,4.66,5.11,195,4.64
+I,Accommodation and food service activities,2019,4823,5.15,5.59,242,5.02
+I,Accommodation and food service activities,2020,3096,4.35,4.74,162,5.23
+I,Accommodation and food service activities,2021,3084,3.79,4.11,235,7.62
+I,Accommodation and food service activities,2022,3560,4.29,4.65,222,6.24
+I,Accommodation and food service activities,2023,4827,4.59,4.97,933,19.33
+I,Accommodation and food service activities,2024,5599,4.75,5.14,1059,18.91
+J,Information and communication,2013,195,0.21,0.3,2,1.03
+J,Information and communication,2014,177,0.19,0.27,4,2.26
+J,Information and communication,2015,158,0.17,0.24,3,1.9
+J,Information and communication,2016,227,0.25,0.28,7,3.08
+J,Information and communication,2017,199,0.23,0.25,11,5.53
+J,Information and communication,2018,204,0.23,0.25,16,7.84
+J,Information and communication,2019,218,0.23,0.25,9,4.13
+J,Information and communication,2020,144,0.2,0.22,14,9.72
+J,Information and communication,2021,186,0.23,0.25,11,5.91
+J,Information and communication,2022,193,0.23,0.25,19,9.84
+J,Information and communication,2023,226,0.21,0.23,44,19.47
+J,Information and communication,2024,282,0.24,0.26,68,24.11
+K,Financial and insurance activities,2013,271,0.29,0.42,7,2.58
+K,Financial and insurance activities,2014,236,0.26,0.36,1,0.42
+K,Financial and insurance activities,2015,205,0.22,0.31,3,1.46
+K,Financial and insurance activities,2016,258,0.28,0.32,11,4.26
+K,Financial and insurance activities,2017,218,0.25,0.28,7,3.21
+K,Financial and insurance activities,2018,203,0.23,0.25,13,6.4
+K,Financial and insurance activities,2019,207,0.22,0.24,9,4.35
+K,Financial and insurance activities,2020,169,0.24,0.26,13,7.69
+K,Financial and insurance activities,2021,182,0.22,0.24,9,4.95
+K,Financial and insurance activities,2022,183,0.22,0.24,9,4.92
+K,Financial and insurance activities,2023,191,0.18,0.2,31,16.23
+K,Financial and insurance activities,2024,274,0.23,0.25,59,21.53
+L,Real estate activities,2013,296,0.32,0.45,13,4.39
+L,Real estate activities,2014,333,0.36,0.51,16,4.8
+L,Real estate activities,2015,294,0.32,0.44,16,5.44
+L,Real estate activities,2016,334,0.37,0.42,17,5.09
+L,Real estate activities,2017,340,0.39,0.43,23,6.76
+L,Real estate activities,2018,349,0.39,0.42,21,6.02
+L,Real estate activities,2019,400,0.43,0.46,41,10.25
+L,Real estate activities,2020,287,0.4,0.44,21,7.32
+L,Real estate activities,2021,342,0.42,0.46,27,7.89
+L,Real estate activities,2022,339,0.41,0.44,23,6.78
+L,Real estate activities,2023,501,0.48,0.52,167,33.33
+L,Real estate activities,2024,606,0.51,0.56,170,28.05
+M,"Professional, scientific and technical activities",2013,633,0.68,0.97,19,3.0
+M,"Professional, scientific and technical activities",2014,633,0.69,0.97,14,2.21
+M,"Professional, scientific and technical activities",2015,616,0.67,0.92,37,6.01
+M,"Professional, scientific and technical activities",2016,834,0.91,1.04,52,6.24
+M,"Professional, scientific and technical activities",2017,851,0.97,1.07,52,6.11
+M,"Professional, scientific and technical activities",2018,797,0.88,0.97,46,5.77
+M,"Professional, scientific and technical activities",2019,898,0.96,1.04,60,6.68
+M,"Professional, scientific and technical activities",2020,725,1.02,1.11,55,7.59
+M,"Professional, scientific and technical activities",2021,788,0.97,1.05,46,5.84
+M,"Professional, scientific and technical activities",2022,679,0.82,0.89,31,4.57
+M,"Professional, scientific and technical activities",2023,919,0.87,0.95,218,23.72
+M,"Professional, scientific and technical activities",2024,1049,0.89,0.96,235,22.4
+N,Administrative and support service activities,2013,3516,3.8,5.39,58,1.65
+N,Administrative and support service activities,2014,3387,3.7,5.17,74,2.18
+N,Administrative and support service activities,2015,3592,3.89,5.35,62,1.73
+N,Administrative and support service activities,2016,4758,5.21,5.94,223,4.69
+N,Administrative and support service activities,2017,4969,5.67,6.27,207,4.17
+N,Administrative and support service activities,2018,5560,6.16,6.76,249,4.48
+N,Administrative and support service activities,2019,6077,6.49,7.05,338,5.56
+N,Administrative and support service activities,2020,4439,6.24,6.79,216,4.87
+N,Administrative and support service activities,2021,4911,6.04,6.54,274,5.58
+N,Administrative and support service activities,2022,4757,5.73,6.21,326,6.85
+N,Administrative and support service activities,2023,6469,6.15,6.66,1639,25.34
+N,Administrative and support service activities,2024,7044,5.97,6.47,1752,24.87
+O,Public administration and defence; compulsory social security,2013,1812,1.96,2.78,61,3.37
+O,Public administration and defence; compulsory social security,2014,1832,2.0,2.8,66,3.6
+O,Public administration and defence; compulsory social security,2015,1939,2.1,2.89,69,3.56
+O,Public administration and defence; compulsory social security,2016,2356,2.58,2.94,111,4.71
+O,Public administration and defence; compulsory social security,2017,2320,2.65,2.93,123,5.3
+O,Public administration and defence; compulsory social security,2018,2314,2.57,2.81,173,7.48
+O,Public administration and defence; compulsory social security,2019,2270,2.42,2.63,206,9.07
+O,Public administration and defence; compulsory social security,2020,1550,2.18,2.37,128,8.26
+O,Public administration and defence; compulsory social security,2021,1642,2.02,2.19,141,8.59
+O,Public administration and defence; compulsory social security,2022,2057,2.48,2.69,136,6.61
+O,Public administration and defence; compulsory social security,2023,2189,2.08,2.25,388,17.72
+O,Public administration and defence; compulsory social security,2024,2594,2.2,2.38,408,15.73
+P,Education,2013,416,0.45,0.64,10,2.4
+P,Education,2014,390,0.43,0.6,8,2.05
+P,Education,2015,420,0.45,0.63,10,2.38
+P,Education,2016,560,0.61,0.7,33,5.89
+P,Education,2017,460,0.52,0.58,22,4.78
+P,Education,2018,545,0.6,0.66,36,6.61
+P,Education,2019,523,0.56,0.61,38,7.27
+P,Education,2020,520,0.73,0.8,44,8.46
+P,Education,2021,577,0.71,0.77,50,8.67
+P,Education,2022,570,0.69,0.74,63,11.05
+P,Education,2023,700,0.67,0.72,136,19.43
+P,Education,2024,1029,0.87,0.94,213,20.7
+Q,Human health and social work activities,2013,4651,5.02,7.13,139,2.99
+Q,Human health and social work activities,2014,4776,5.21,7.29,142,2.97
+Q,Human health and social work activities,2015,4799,5.19,7.14,126,2.63
+Q,Human health and social work activities,2016,6406,7.01,7.99,258,4.03
+Q,Human health and social work activities,2017,6315,7.21,7.97,311,4.92
+Q,Human health and social work activities,2018,6187,6.86,7.52,317,5.12
+Q,Human health and social work activities,2019,6672,7.12,7.74,353,5.29
+Q,Human health and social work activities,2020,5318,7.48,8.14,302,5.68
+Q,Human health and social work activities,2021,6273,7.71,8.36,291,4.64
+Q,Human health and social work activities,2022,6115,7.37,7.99,409,6.69
+Q,Human health and social work activities,2023,8703,8.28,8.96,2549,29.29
+Q,Human health and social work activities,2024,9450,8.01,8.68,2809,29.72
+R,"Arts, entertainment and recreation",2013,220,0.24,0.34,11,5.0
+R,"Arts, entertainment and recreation",2014,244,0.27,0.37,8,3.28
+R,"Arts, entertainment and recreation",2015,256,0.28,0.38,5,1.95
+R,"Arts, entertainment and recreation",2016,376,0.41,0.47,28,7.45
+R,"Arts, entertainment and recreation",2017,344,0.39,0.43,27,7.85
+R,"Arts, entertainment and recreation",2018,401,0.44,0.49,35,8.73
+R,"Arts, entertainment and recreation",2019,412,0.44,0.48,49,11.89
+R,"Arts, entertainment and recreation",2020,290,0.41,0.44,30,10.34
+R,"Arts, entertainment and recreation",2021,317,0.39,0.42,40,12.62
+R,"Arts, entertainment and recreation",2022,310,0.37,0.4,28,9.03
+R,"Arts, entertainment and recreation",2023,385,0.37,0.4,79,20.52
+R,"Arts, entertainment and recreation",2024,498,0.42,0.46,96,19.28
+S,Other service activities,2013,1691,1.83,2.59,191,11.3
+S,Other service activities,2014,1653,1.8,2.52,183,11.07
+S,Other service activities,2015,1778,1.92,2.65,183,10.29
+S,Other service activities,2016,2305,2.52,2.88,269,11.67
+S,Other service activities,2017,2258,2.58,2.85,264,11.69
+S,Other service activities,2018,2420,2.68,2.94,318,13.14
+S,Other service activities,2019,2697,2.88,3.13,351,13.01
+S,Other service activities,2020,2015,2.83,3.08,274,13.6
+S,Other service activities,2021,2238,2.75,2.98,362,16.18
+S,Other service activities,2022,2537,3.06,3.31,418,16.48
+S,Other service activities,2023,3021,2.87,3.11,881,29.16
+S,Other service activities,2024,3486,2.95,3.2,960,27.54
+T,Activities of households as employers,2013,33,0.04,0.05,1,3.03
+T,Activities of households as employers,2014,28,0.03,0.04,,
+T,Activities of households as employers,2015,42,0.05,0.06,1,2.38
+T,Activities of households as employers,2016,58,0.06,0.07,8,13.79
+T,Activities of households as employers,2017,59,0.07,0.07,7,11.86
+T,Activities of households as employers,2018,78,0.09,0.09,3,3.85
+T,Activities of households as employers,2019,80,0.09,0.09,7,8.75
+T,Activities of households as employers,2020,61,0.09,0.09,5,8.2
+T,Activities of households as employers,2021,49,0.06,0.07,6,12.24
+T,Activities of households as employers,2022,58,0.07,0.08,5,8.62
+T,Activities of households as employers,2023,69,0.07,0.07,9,13.04
+T,Activities of households as employers,2024,64,0.05,0.06,6,9.38
+U,Activities of extraterritorial organisations and bodies,2013,124,0.13,0.19,2,1.61
+U,Activities of extraterritorial organisations and bodies,2014,146,0.16,0.22,2,1.37
+U,Activities of extraterritorial organisations and bodies,2015,180,0.19,0.27,3,1.67
+U,Activities of extraterritorial organisations and bodies,2016,8,0.01,0.01,,
+U,Activities of extraterritorial organisations and bodies,2017,11,0.01,0.01,,
+U,Activities of extraterritorial organisations and bodies,2018,9,0.01,0.01,,
+U,Activities of extraterritorial organisations and bodies,2019,9,0.01,0.01,1,11.11
+U,Activities of extraterritorial organisations and bodies,2020,12,0.02,0.02,,
+U,Activities of extraterritorial organisations and bodies,2021,5,0.01,0.01,1,20.0
+U,Activities of extraterritorial organisations and bodies,2022,9,0.01,0.01,1,11.11
+U,Activities of extraterritorial organisations and bodies,2023,5,0.0,0.01,,
+U,Activities of extraterritorial organisations and bodies,2024,13,0.01,0.01,3,23.08
+UNK,Not known / not reported,2013,27397,29.59,,4727,17.25
+UNK,Not known / not reported,2014,26090,28.48,,3591,13.76
+UNK,Not known / not reported,2015,25255,27.32,,3152,12.48
+UNK,Not known / not reported,2016,11193,12.26,,1066,9.52
+UNK,Not known / not reported,2017,8375,9.56,,839,10.02
+UNK,Not known / not reported,2018,7930,8.79,,1103,13.91
+UNK,Not known / not reported,2019,7435,7.94,,1028,13.83
+UNK,Not known / not reported,2020,5792,8.14,,846,14.61
+UNK,Not known / not reported,2021,6260,7.7,,931,14.87
+UNK,Not known / not reported,2022,6459,7.78,,1072,16.6
+UNK,Not known / not reported,2023,8062,7.67,,2000,24.81
+UNK,Not known / not reported,2024,9056,7.68,,2250,24.85

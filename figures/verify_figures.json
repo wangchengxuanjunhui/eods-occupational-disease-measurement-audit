@@ -1,0 +1,931 @@
+{
+  "checked_at": "2026-12-27 08:04:06",
+  "checks_total": 179,
+  "checks_passed": 179,
+  "checks_failed": 0,
+  "fails": [],
+  "checks": [
+    {
+      "id": "F1_png_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_png_dpi600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_png_mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_png_size",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_tif_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_tif_dpi600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_tif_mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_tif_size",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_tif_lzw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_source_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_png_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_png_dpi600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_png_mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_png_size",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_tif_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_tif_dpi600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_tif_mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_tif_size",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_tif_lzw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_source_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_png_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_png_dpi600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_png_mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_png_size",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_tif_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_tif_dpi600",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_tif_mode",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_tif_size",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_tif_lzw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_source_exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_caption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_caption_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_source_ref_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_caption_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_source_ref_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_caption_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_source_ref_in_ms",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_rows12",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_total_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_m75_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_ci_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_eui_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_mci_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_meui_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_cf_total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_cf_m75",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_rows26",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_FR_tot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_FR_m75",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_IT_tot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_IT_m75",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_ES_tot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_ES_m75",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_rest_tot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_rest_m75",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_C",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_G",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_F",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_Q",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_N",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_UNK",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_H",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_I",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_S",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_A",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_O",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_M",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_E",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_P",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_R",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_J",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_K",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_D",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_B",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_T",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_sec_U",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_rows28",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_unk_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_isco_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hash_Figure1.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hash_Figure1.tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hash_Figure2.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hash_Figure2.tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hash_Figure3.png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hash_Figure3.tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "px_Figure1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "px_Figure2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "px_Figure3",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "figure_files": {
+    "Figure1.png": {
+      "bytes": 579097,
+      "sha256": "1832c108e014d5227720281fa6fbd96dc07ea66987619e1b748858b7fd8b3871"
+    },
+    "Figure1.tif": {
+      "bytes": 1509780,
+      "sha256": "35edb8e113f01f6ab362c736132da5c2ddf12d0d150a4d6259604211f292a0a9"
+    },
+    "Figure2.png": {
+      "bytes": 307325,
+      "sha256": "ab504eb234ea8847637edb7d2333d05116d074832fab4930381793e5ab74025c"
+    },
+    "Figure2.tif": {
+      "bytes": 733176,
+      "sha256": "0239d9a672e5880d47e5973a6b79aeeeb91f098c6f57d32d80079976c34fb1dd"
+    },
+    "Figure3.png": {
+      "bytes": 289497,
+      "sha256": "a2139c85b52e0a18f4440b23d3553d5431e55372c663c474b9d3ad238a27e2e1"
+    },
+    "Figure3.tif": {
+      "bytes": 793406,
+      "sha256": "7c6000644c8d4ff58e966bd31c93d9f3c643ea574b8f7fabfe605b161dbdf130"
+    }
+  },
+  "captions_sha256": "c98681fafe4d1bf3e751b8612eb74606e1f4abcd4dfb5adda0b299349ca7b4a8"
+}

@@ -1,0 +1,908 @@
+{
+ "generated": "2026-12-27T07:41:52",
+ "stage": "阶段2-B-职业病登记测量审计",
+ "task": "B-14",
+ "window_main": [
+  2013,
+  2023
+ ],
+ "year_2024_status": "provisional aggregate only (API updated 2026-12-14; ESMS metadata 2026-11-09 says 2024 in progress; no country CSV beyond 2023)",
+ "datasets": {
+  "hsw_occ_n2": {
+   "label": "Recognised occupational diseases belonging to the short list, by economic sector (NACE Rev 2. activity)",
+   "updated": "2026-12-14T11:00:00+0100",
+   "ids": [
+    "freq",
+    "nace_r2",
+    "icd10",
+    "unit",
+    "geo",
+    "time"
+   ],
+   "sizes": [
+    1,
+    23,
+    17,
+    2,
+    1,
+    12
+   ],
+   "nonnull_cells": 8512
+  },
+  "hsw_occ_isco": {
+   "label": "Recognised occupational diseases belonging to the short list, by occupation (ISCO)",
+   "updated": "2026-12-14T11:00:00+0100",
+   "ids": [
+    "freq",
+    "isco08",
+    "icd10",
+    "unit",
+    "geo",
+    "time"
+   ],
+   "sizes": [
+    1,
+    14,
+    17,
+    2,
+    1,
+    12
+   ],
+   "nonnull_cells": 5420
+  },
+  "hsw_occ_ina": {
+   "label": "EU index of occupational diseases (2013=100)",
+   "updated": "2026-12-14T11:00:00+0100",
+   "ids": [
+    "freq",
+    "icd10",
+    "unit",
+    "geo",
+    "time"
+   ],
+   "sizes": [
+    1,
+    21,
+    1,
+    1,
+    12
+   ],
+   "nonnull_cells": 252
+  },
+  "hsw_occ_cnr": {
+   "label": "Recognised cases of occupational cancers",
+   "updated": "2026-12-14T11:00:00+0100",
+   "ids": [
+    "freq",
+    "icd10",
+    "unit",
+    "geo",
+    "time"
+   ],
+   "sizes": [
+    1,
+    13,
+    2,
+    1,
+    12
+   ],
+   "nonnull_cells": 312
+  }
+ },
+ "input_fingerprints": {
+  "api_json": {
+   "hsw_occ_n2.json": {
+    "bytes": 97204,
+    "sha256": "40ea6e4b1ab79461ee02f69da8162e9a396e8ff4f2cd9f9244526be6f03d8341"
+   },
+   "hsw_occ_isco.json": {
+    "bytes": 64513,
+    "sha256": "29628c285445efd6756f61b0259cc916b88e5ffd4015fe879bc02fbfec2ab9e4"
+   },
+   "hsw_occ_ina.json": {
+    "bytes": 7750,
+    "sha256": "a39bd337342d41bd0b0a55454f7551c0c936024fcbd99eef05b4d04897fee219"
+   },
+   "hsw_occ_cnr.json": {
+    "bytes": 7073,
+    "sha256": "7e526bdbbd98824fa8152e0958b65fbe5aa6c2e6159152c6682835c06f483487"
+   }
+  },
+  "country_csv": {
+   "AT-data.csv": {
+    "bytes": 2263,
+    "sha256": "5a5831a0aa417be34b0cef03fb1f1486efe98f58676acf9d3b72f420a27ea183"
+   },
+   "BE-data.csv": {
+    "bytes": 2944,
+    "sha256": "4f33bf65c339efd797f9230ab45e3fea6d9e101601cd6be52057c2246482959d"
+   },
+   "BG-data.csv": {
+    "bytes": 949,
+    "sha256": "ce53dbc3667c52200a6b90f63171b3a23b8a93783777bab72e24edf2e2a07e2b"
+   },
+   "CH-data.csv": {
+    "bytes": 2851,
+    "sha256": "3d8de6f39acbdd8e8eb4e430ba3fe76cc2ba10575cc6edbeb636749dfe9e4760"
+   },
+   "CZ-data.csv": {
+    "bytes": 2629,
+    "sha256": "a23d1221ef6e028b07bb4c0243df434e6dd08ca8ed4d7d04f0b9ef17262d5bd6"
+   },
+   "DK-data.csv": {
+    "bytes": 2918,
+    "sha256": "3e738f1cfde6975aab559d82060085f08c6419f1e6004c8c9a60e641bab02d51"
+   },
+   "ES-data.csv": {
+    "bytes": 1746,
+    "sha256": "c5c94afb6616f83d08b1a7baed6ad7f13cb11a3c76f96a5fc7d2cef35eb22296"
+   },
+   "FI-data.csv": {
+    "bytes": 2729,
+    "sha256": "52e5176d9e2a12bc4e650f1e5c81d3032a94031aa16649ece69e4a166965d68e"
+   },
+   "FR-data.csv": {
+    "bytes": 3188,
+    "sha256": "8244ac9a90a7054fea5f956a2093605ef40a0056d7454f95d91fb3d93e73a8ed"
+   },
+   "HR-data.csv": {
+    "bytes": 2226,
+    "sha256": "68e3110e3390af58e4a6c731f61ad2f2955d6bffcdd6aee0864eaa2367dead8f"
+   },
+   "HU-data.csv": {
+    "bytes": 1893,
+    "sha256": "f98c5ae11c50b5073480207d7e1c6bc020c62ef803fbeebf356b11954bc8824c"
+   },
+   "IT-data.csv": {
+    "bytes": 3139,
+    "sha256": "6f005a8596178ba3971bdc85cfd71394a11db97fcdbc04348b9c469c7f9871d4"
+   },
+   "LT-data.csv": {
+    "bytes": 1773,
+    "sha256": "66d3fec37110074ab7f11a7a666f252edd3f5b2a53985cce20bf18695e0b239a"
+   },
+   "LU-data.csv": {
+    "bytes": 1599,
+    "sha256": "48fc29c6052996d01a91abe5ca705451be0615810112b44635ac2e22204f082e"
+   },
+   "LV-data.csv": {
+    "bytes": 1325,
+    "sha256": "aa63fb122cdb5c884a8e6717d93fb1e911ac04d77184ef57551d74a9c08a4f48"
+   },
+   "MT-data.csv": {
+    "bytes": 286,
+    "sha256": "21a985b2a1590a3f87f9b91de51e17ede7f379fc08da65cb928824e2a4393918"
+   },
+   "NL-data.csv": {
+    "bytes": 2208,
+    "sha256": "a99886bddb850e69b445f6aaf29d18102c734d44d24be69ce13c0e2327a5958e"
+   },
+   "PL-data.csv": {
+    "bytes": 2311,
+    "sha256": "bf45568c2617b7d81fe26a83b4f61d55a8a87165d3d2ddf5cf28393a25801532"
+   },
+   "RO-data.csv": {
+    "bytes": 2211,
+    "sha256": "ba1cae9959795fc0df885346bdd64defe17e460aafde8fdbb57c9aaa8cf2971a"
+   },
+   "SE-data.csv": {
+    "bytes": 2103,
+    "sha256": "71cd018d93968fb8bf686d67729b8c9b90415fa2c837eb5707a970f4c242fde9"
+   },
+   "SK-data.csv": {
+    "bytes": 2171,
+    "sha256": "d963fce6b212284f017a8974075a78171faf4625c4181b4e7e8a8075ce519a00"
+   }
+  },
+  "documents": {
+   "EU_INDEX_note.pdf": {
+    "bytes": 394120,
+    "sha256": "2ef221b04b2937c76ad4c5ecf0135792fb9283f00ca581d5ed26896bceca54c5"
+   },
+   "EODS_manual.pdf": {
+    "bytes": 650376,
+    "sha256": "bcc74ec5db04999314e778c70988c18e63b346ea002af2a55c9ceb3fac15138f"
+   },
+   "KS-01-26-014_pilot_report.pdf": {
+    "bytes": 1505450,
+    "sha256": "18faf0a5b499782f7c68db5ea666f087f0e68a9f818aa927643bc2a1765637f8"
+   },
+   "hsw_occ_esms.html": {
+    "bytes": 205614,
+    "sha256": "975b68649b5014047fb30dec6f027ec97cebf2e72112e19de529ec32412001a4"
+   },
+   "FR-metadata.xlsx": {
+    "bytes": 86848,
+    "sha256": "8d18c9df1c6e30abde37d097f3fcde81935ace8db329e55aebbe64f634138eb4"
+   }
+  }
+ },
+ "panels": {
+  "annual_year_panel.csv": {
+   "file": "annual_year_panel.csv",
+   "rows": 12,
+   "sha256": "e97451c64628345cb3c2f5e6684f86ddad122ec359698c9e4e107a436a6963a6",
+   "bytes": 2016
+  },
+  "disease_year_panel.csv": {
+   "file": "disease_year_panel.csv",
+   "rows": 192,
+   "sha256": "e1f72cc8adc795fc428159603c48c3b275836f2effc499382ba073d5ce053a6d",
+   "bytes": 16591
+  },
+  "industry_year_panel.csv": {
+   "file": "industry_year_panel.csv",
+   "rows": 264,
+   "sha256": "c884bae096548b5cf3380575f1a127c050db6a95587bc18b8610d478b7fa6da9",
+   "bytes": 18110
+  },
+  "occupation_year_panel.csv": {
+   "file": "occupation_year_panel.csv",
+   "rows": 168,
+   "sha256": "576600e15d819f19d27ae8772c71912d98ab8473322870c3dbece6258076c71b",
+   "bytes": 11000
+  },
+  "country_year_panel.csv": {
+   "file": "country_year_panel.csv",
+   "rows": 231,
+   "sha256": "db81166a8ab0abe6e4891acf707661b7d599141574012caa8e6cae8580517e48",
+   "bytes": 10243
+  },
+  "country_disease_year_panel.csv": {
+   "file": "country_disease_year_panel.csv",
+   "rows": 3696,
+   "sha256": "d5ed534a47ce6ef590b026e0d203fe47ee0fc021051a383ef9e72c795a7bbc1f",
+   "bytes": 78160
+  },
+  "country_concentration_panel.csv": {
+   "file": "country_concentration_panel.csv",
+   "rows": 202,
+   "sha256": "2efb0f44e5c292b18dbb40d420bae203dd867e62ac23fcf34a9c9f00a91432d1",
+   "bytes": 4673
+  }
+ },
+ "annual_totals_nr": {
+  "2013": 92601,
+  "2014": 91616,
+  "2015": 92426,
+  "2016": 91326,
+  "2017": 87644,
+  "2018": 90192,
+  "2019": 93686,
+  "2020": 71124,
+  "2021": 81330,
+  "2022": 83006,
+  "2023": 105159,
+  "2024": 117979
+ },
+ "annual_m75_nr": {
+  "2013": 8907,
+  "2014": 7759,
+  "2015": 7623,
+  "2016": 7510,
+  "2017": 7772,
+  "2018": 8876,
+  "2019": 9422,
+  "2020": 7191,
+  "2021": 8685,
+  "2022": 9750,
+  "2023": 26540,
+  "2024": 29798
+ },
+ "m75_counterfactual_2023": {
+  "cf_total_nr": 89766.0,
+  "cf_m75_nr": 11147.0,
+  "france_m75_delta": 15393.0
+ },
+ "country_coverage": {
+  "AT": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 13,
+   "missing_icd_from_16": [
+    "M51",
+    "M65",
+    "M75"
+   ],
+   "m75_reported": false
+  },
+  "BE": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "BG": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 10,
+   "missing_icd_from_16": [
+    "C45",
+    "I73",
+    "J92",
+    "L24",
+    "M65",
+    "M70"
+   ],
+   "m75_reported": true
+  },
+  "CH": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "CZ": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 15,
+   "missing_icd_from_16": [
+    "M51"
+   ],
+   "m75_reported": true
+  },
+  "DK": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 10,
+   "missing_years_2013_2023": [
+    2021
+   ],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "ES": {
+   "years_present": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2018,
+    2023
+   ],
+   "n_years": 6,
+   "missing_years_2013_2023": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "FI": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 15,
+   "missing_icd_from_16": [
+    "M51"
+   ],
+   "m75_reported": true
+  },
+  "FR": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "HR": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "HU": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 14,
+   "missing_icd_from_16": [
+    "H83",
+    "J92"
+   ],
+   "m75_reported": true
+  },
+  "IT": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "LT": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 11,
+   "missing_icd_from_16": [
+    "C34",
+    "C45",
+    "J61",
+    "J92",
+    "L24"
+   ],
+   "m75_reported": true
+  },
+  "LU": {
+   "years_present": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2017,
+    2023
+   ],
+   "n_years": 7,
+   "missing_years_2013_2023": [
+    2013,
+    2014,
+    2015,
+    2016
+   ],
+   "n_icd_codes": 13,
+   "missing_icd_from_16": [
+    "H83",
+    "I73",
+    "L24"
+   ],
+   "m75_reported": true
+  },
+  "LV": {
+   "years_present": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2016,
+    2023
+   ],
+   "n_years": 8,
+   "missing_years_2013_2023": [
+    2013,
+    2014,
+    2015
+   ],
+   "n_icd_codes": 11,
+   "missing_icd_from_16": [
+    "C45",
+    "J61",
+    "J62",
+    "J92",
+    "L24"
+   ],
+   "m75_reported": true
+  },
+  "MT": {
+   "years_present": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2020
+   ],
+   "year_span": [
+    2014,
+    2020
+   ],
+   "n_years": 6,
+   "missing_years_2013_2023": [
+    2013,
+    2019,
+    2021,
+    2022,
+    2023
+   ],
+   "n_icd_codes": 6,
+   "missing_icd_from_16": [
+    "C34",
+    "H83",
+    "I73",
+    "J62",
+    "L23",
+    "L24",
+    "M51",
+    "M65",
+    "M75",
+    "M77"
+   ],
+   "m75_reported": false
+  },
+  "NL": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 13,
+   "missing_icd_from_16": [
+    "J61",
+    "J62",
+    "J92"
+   ],
+   "m75_reported": true
+  },
+  "PL": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 13,
+   "missing_icd_from_16": [
+    "I73",
+    "M51",
+    "M65"
+   ],
+   "m75_reported": true
+  },
+  "RO": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 16,
+   "missing_icd_from_16": [],
+   "m75_reported": true
+  },
+  "SE": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 15,
+   "missing_icd_from_16": [
+    "J61"
+   ],
+   "m75_reported": true
+  },
+  "SK": {
+   "years_present": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   "year_span": [
+    2013,
+    2023
+   ],
+   "n_years": 11,
+   "missing_years_2013_2023": [],
+   "n_icd_codes": 15,
+   "missing_icd_from_16": [
+    "J92"
+   ],
+   "m75_reported": true
+  }
+ },
+ "country_csv_available": [
+  "AT",
+  "BE",
+  "BG",
+  "CH",
+  "CZ",
+  "DK",
+  "ES",
+  "FI",
+  "FR",
+  "HR",
+  "HU",
+  "IT",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "PL",
+  "RO",
+  "SE",
+  "SK"
+ ],
+ "eu27_missing_csv": [
+  "EE",
+  "IE",
+  "CY",
+  "SI"
+ ],
+ "non_participating_ms": [
+  "DE",
+  "EL",
+  "PT"
+ ],
+ "key_facts": {
+  "fr_metadata_quote": "The CNAM nomenclature of occupational diseases uses ICD, but with certain adaptations. Statistical processing enables the ICD nomenclature to be retrieved. An error in this processing was identified and corrected this year. This correction has been implemented for the year 2023, which reaffects cases from outisde the short list to the ICD code M759, provoking a break in time series.",
+  "eu_index_note": "EU INDEX is a median of country indexes (base 2013=100); Switzerland (CH) and Iceland (IS) are not included (p.2); variations of absolute numbers do not have a direct impact on the median values and implicitly of EU INDEX (p.6).",
+  "pilot_report_nace_completeness": "NACE completeness 60% in 2013 to 95% by 2021 and 2022 (p.31).",
+  "pilot_report_u07": "U07 (COVID-19) absorbed over 27% of the total number of recognised occupational disease cases in 2021 and 2022 (p.49).",
+  "pilot_report_participation": "24 EU Member States and Switzerland; Germany, Greece and Portugal currently not participating (p.28).",
+  "pilot_report_lv_lu": "Latvia (joined 2016) and Luxembourg (joined 2017) are included in the EU INDEX with Eurostat estimates for missing years (p.24).",
+  "pilot_report_covid_recognition": "Recognition of COVID-19 as occupational disease varied across countries (p.40); Spain and Italy recognise it only as an accident at work."
+ }
+}

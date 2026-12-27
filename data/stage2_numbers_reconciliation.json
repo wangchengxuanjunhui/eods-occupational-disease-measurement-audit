@@ -1,0 +1,1082 @@
+{
+ "meta": {
+  "generated": "2026-12-27",
+  "script": "_src/round019_eods/stage2/verify_stage2_doc_numbers_eods.py",
+  "purpose": "check key numbers cited in 结果.md are present and equal to results_stage2.json"
+ },
+ "summary": {
+  "total": 178,
+  "passed": 178,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "name": "total_2013",
+   "token": "92,601",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "total_2023",
+   "token": "105,159",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "total_2024",
+   "token": "117,979",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "m75_2023",
+   "token": "26,540",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "m75_2024",
+   "token": "29,798",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "delta_2023",
+   "token": "22,153",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "yoy_2023",
+   "token": "+26.69%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "m75_yoy_2023",
+   "token": "+172.21%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "count_index_2023",
+   "token": "113.6",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "eu_index_2023",
+   "token": "98.1",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_2023",
+   "token": "15.5",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_2024",
+   "token": "40.3",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_2019",
+   "token": "7.9",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "m75_ci_2023",
+   "token": "298.0",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "m75_eu_2023",
+   "token": "138.2",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "m75_gap_2023",
+   "token": "159.8",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "m75_gap_2024",
+   "token": "201.2",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_official_total_13_23",
+   "token": "−0.522%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_official_total_13_22",
+   "token": "−1.815%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_cf_total_13_23",
+   "token": "−1.235%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_official_m75_13_23",
+   "token": "+6.444%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_official_m75_13_22",
+   "token": "+1.296%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_cf_m75_13_23",
+   "token": "+2.329%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "apc_alt_cf",
+   "token": "−1.295%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "p_official_total_13_23",
+   "token": "0.640",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "p_official_total_13_22",
+   "token": "0.004",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "p_cf_total",
+   "token": "0.037",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "p_official_m75",
+   "token": "0.139",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "p_official_m75_22",
+   "token": "0.289",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "p_cf_m75",
+   "token": "0.061",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "disp_total",
+   "token": "913.691",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "disp_m75",
+   "token": "1598.534",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "qp_total_13_22",
+   "token": "0.9825",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "qp_cf_total",
+   "token": "0.988",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "qp_m75",
+   "token": "1.0972",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "qp_m75_22",
+   "token": "1.0137",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "qp_cf_m75",
+   "token": "1.025",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_total",
+   "token": "89,766",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_m75",
+   "token": "11,147",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_total_idx",
+   "token": "96.9",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_m75_idx",
+   "token": "125.1",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_gap_total",
+   "token": "−1.2",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_gap_m75",
+   "token": "−13.1",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "change_total_13_23",
+   "token": "+13.56%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "change_total_13_22",
+   "token": "−10.36%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_2023_pct",
+   "token": "+8.14%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "alt_2023_pct",
+   "token": "+6.73%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_m75_2023_pct",
+   "token": "+14.33%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cf_m75_2013_2023",
+   "token": "+25.15%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_m75_2013",
+   "token": "2,422",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_m75_2019",
+   "token": "188",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_m75_2022",
+   "token": "107",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_m75_2023",
+   "token": "15,500",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_m75_delta",
+   "token": "15,393",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_index_2023",
+   "token": "640.0",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_share_m75",
+   "token": "91.7%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_share_m75_2023",
+   "token": "58.4%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_total_delta",
+   "token": "16,570",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_share_total",
+   "token": "74.8%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_total_share_2023",
+   "token": "41.3%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_m75_share_of_fr_delta",
+   "token": "92.9%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_M77_delta",
+   "token": "+843",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "fr_M77_share",
+   "token": "5.09%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "it_total_delta",
+   "token": "4,952",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "it_total_growth",
+   "token": "+21.5%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "it_share_total",
+   "token": "22.4%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "it_m75_delta",
+   "token": "1,346",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "it_share_m75",
+   "token": "8.0%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "it_M51_delta",
+   "token": "1,613",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "es_total_delta",
+   "token": "938",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "rest_total",
+   "token": "−307",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "rest_m75",
+   "token": "+51",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "rest_csv_m75",
+   "token": "−33",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "excl_fr_total_pct",
+   "token": "+9.95%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "excl_fr_m75_pct",
+   "token": "+14.49%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "excl_it_total_pct",
+   "token": "+28.69%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "excl_fr_it_total",
+   "token": "+1.91%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "excl_fis_total",
+   "token": "−2.36%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "excl_fis_m75",
+   "token": "−3.22%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_C_delta",
+   "token": "+3,771",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_C_share",
+   "token": "22.46%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_G_delta",
+   "token": "+2,691",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_F_delta",
+   "token": "+2,546",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_Q_delta",
+   "token": "+2,140",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_spearman_level",
+   "token": "0.905",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_spearman_total",
+   "token": "0.957",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occ_manual_delta",
+   "token": "11,906",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occ_manual_share",
+   "token": "70.91%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occ_nonmanual_delta",
+   "token": "4,650",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occ_nonmanual_share",
+   "token": "27.7%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "occ_manual_plus_nonmanual",
+   "token": "98.6%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_top3",
+   "token": "88.03%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_FR",
+   "token": "41.39%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_IT",
+   "token": "26.66%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_ES",
+   "token": "19.97%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_hhi",
+   "token": "2846.5",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_2018_top3",
+   "token": "83.5%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_2018_hhi",
+   "token": "2459.1",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "conc_2013_top1",
+   "token": "51.93%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_C34",
+   "token": "+17.3",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_M51",
+   "token": "+52.6",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_G56",
+   "token": "−8.9",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_J92",
+   "token": "−25.3",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "gap_MSK",
+   "token": "+17.1",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "median_M75_2023_incl",
+   "token": "120.6",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "median_M75_2023_excl",
+   "token": "77.3",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "median_TOTAL_2023_excl",
+   "token": "68.8",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "median_TOTAL_2014",
+   "token": "102.2",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "exact_M75",
+   "token": "2016、2017、2019、2021、2022",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "exact_C34",
+   "token": "2018、2019、2022、2023",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "country_idx_total_median",
+   "token": "74.8",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "country_idx_m75_median",
+   "token": "74.8",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_2013",
+   "token": "27,397",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_share_2013",
+   "token": "29.59%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_2016",
+   "token": "11,193",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_share_2016",
+   "token": "12.26%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_2023",
+   "token": "8,062",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_share_2023",
+   "token": "7.67%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_2016_change",
+   "token": "−14,062",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "known_2016_change",
+   "token": "+12,962",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "total_2016_change",
+   "token": "−1,100",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sectors_pos_2016",
+   "token": "19 个",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "isco_unk_2023",
+   "token": "2.62%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "isco_manual_2023",
+   "token": "67.79%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "isco_manual_excl_2013",
+   "token": "71.41%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "isco_manual_excl_2023",
+   "token": "69.62%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_C_share_2023",
+   "token": "25.39%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_C_share_2013_incl",
+   "token": "22.86%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_C_share_2013_excl",
+   "token": "32.47%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_C_share_2023_excl",
+   "token": "27.50%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_change_C_excl",
+   "token": "−4.97",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_change_C_incl",
+   "token": "+2.53",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_change_G_incl",
+   "token": "+4.32",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sector_change_G_excl",
+   "token": "+1.80",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "known_trend",
+   "token": "+2.413%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "unk_trend",
+   "token": "−14.57%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "pilot_gap_2013",
+   "token": "+10.41",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "pilot_gap_2022",
+   "token": "−2.78",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "drop_2020",
+   "token": "减少 22,562",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "drop_2020_pct",
+   "token": "−24.1%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "drop_ES",
+   "token": "−7,451",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "drop_FR",
+   "token": "−6,621",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "drop_IT",
+   "token": "−6,142",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "drop_share",
+   "token": "89.6%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "drop_G56",
+   "token": "−6,635",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "recovery_2023",
+   "token": "34,035",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "recovery_2023_pct",
+   "token": "+47.9%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "recovery_2024_pct",
+   "token": "+65.9%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "trend_2020_2024",
+   "token": "+13.532%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "ratio_2023",
+   "token": "112.2%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_2013",
+   "token": "3,978",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_2023",
+   "token": "3,500",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_2024",
+   "token": "3,572",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_share_2013",
+   "token": "4.30%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_share_2023",
+   "token": "3.33%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_trend_2023",
+   "token": "−2.077%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_C34_2023",
+   "token": "1,226",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_C45_2023",
+   "token": "1,553",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "cancer_C45_share",
+   "token": "44.4%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_fr_m75_13_23",
+   "token": "+4.605%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_fr_m75_13_22",
+   "token": "+3.895%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_fi_m75_13_23",
+   "token": "+3.922%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_fi_m75_13_22",
+   "token": "+4.095%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_it_m75_13_22",
+   "token": "−2.23%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_fr_total_13_23",
+   "token": "+0.161%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_excl_fi_total_13_23",
+   "token": "−0.981%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_2020_21_total_13_22",
+   "token": "−0.923%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_2020_21_m75_13_22",
+   "token": "+2.282%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_2024_total",
+   "token": "+0.696%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "sens_2024_m75",
+   "token": "+9.758%",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "ext_sum21",
+   "token": "107,062",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "ext_sum20",
+   "token": "105,040",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "ext_gap_total",
+   "token": "119",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "ext_m75_sum21",
+   "token": "26,522",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "ext_m75_gap",
+   "token": "18",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "ext_algo",
+   "token": "6 个国家年抽样值",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "assertions_main",
+   "token": "524 项断言",
+   "present_in_doc": true,
+   "pass": true
+  },
+  {
+   "name": "assertions_verify",
+   "token": "1,315 项断言",
+   "present_in_doc": true,
+   "pass": true
+  }
+ ]
+}

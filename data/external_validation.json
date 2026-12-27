@@ -1,0 +1,245 @@
+{
+ "generated": "2026-12-27T07:41:52",
+ "stage": "阶段2-B-职业病登记测量审计",
+ "eu_index_note_algorithm_check": {
+  "source": "EU INDEX methodological note (March 2024), Tables 1-5, pp.3-6",
+  "c34_median_calculated": [
+   100.0,
+   99.6,
+   92.3,
+   82.0
+  ],
+  "c34_median_published": [
+   100.0,
+   99.6,
+   92.3,
+   82.0
+  ],
+  "c34_median_match": true,
+  "group_c34_c45_median_calculated": [
+   100.0,
+   98.4,
+   92.3,
+   87.0
+  ],
+  "group_c34_c45_median_published": [
+   100.0,
+   98.4,
+   92.3,
+   87.0
+  ],
+  "group_median_match": true,
+  "table2_examples": {
+   "Country 1 2016 == 87.0": true,
+   "Country 3 2014 == 0.0": true,
+   "Country 3 2015 == 20.0": true,
+   "Country 10 2014 == 96.0": true,
+   "Country 12 2014 == 187.5": true,
+   "Country 14 2016 == 77.1": true
+  },
+  "n_countries_with_baseline_c34": 10
+ },
+ "country_csv_vs_eu_aggregate": {
+  "2013": {
+   "EU_aggregate_total": 92601,
+   "sum_21_csv_total": 76953.0,
+   "sum_20_eu_csv_total": 74866.0,
+   "eu_minus_sum20_total": 17735.0,
+   "eu_minus_sum21_total": 15648.0,
+   "EU_aggregate_m75": 8907,
+   "sum_21_csv_m75": 7444.0,
+   "sum_20_eu_csv_m75": 7440.0,
+   "eu_minus_sum21_m75": 1463.0
+  },
+  "2014": {
+   "EU_aggregate_total": 91616,
+   "sum_21_csv_total": 75136.0,
+   "sum_20_eu_csv_total": 73289.0,
+   "eu_minus_sum20_total": 18327.0,
+   "eu_minus_sum21_total": 16480.0,
+   "EU_aggregate_m75": 7759,
+   "sum_21_csv_m75": 6165.0,
+   "sum_20_eu_csv_m75": 6163.0,
+   "eu_minus_sum21_m75": 1594.0
+  },
+  "2015": {
+   "EU_aggregate_total": 92426,
+   "sum_21_csv_total": 74455.0,
+   "sum_20_eu_csv_total": 72728.0,
+   "eu_minus_sum20_total": 19698.0,
+   "eu_minus_sum21_total": 17971.0,
+   "EU_aggregate_m75": 7623,
+   "sum_21_csv_m75": 6020.0,
+   "sum_20_eu_csv_m75": 6018.0,
+   "eu_minus_sum21_m75": 1603.0
+  },
+  "2016": {
+   "EU_aggregate_total": 91326,
+   "sum_21_csv_total": 72029.0,
+   "sum_20_eu_csv_total": 70001.0,
+   "eu_minus_sum20_total": 21325.0,
+   "eu_minus_sum21_total": 19297.0,
+   "EU_aggregate_m75": 7510,
+   "sum_21_csv_m75": 6277.0,
+   "sum_20_eu_csv_m75": 6272.0,
+   "eu_minus_sum21_m75": 1233.0
+  },
+  "2017": {
+   "EU_aggregate_total": 87644,
+   "sum_21_csv_total": 71073.0,
+   "sum_20_eu_csv_total": 68906.0,
+   "eu_minus_sum20_total": 18738.0,
+   "eu_minus_sum21_total": 16571.0,
+   "EU_aggregate_m75": 7772,
+   "sum_21_csv_m75": 6508.0,
+   "sum_20_eu_csv_m75": 6497.0,
+   "eu_minus_sum21_m75": 1264.0
+  },
+  "2018": {
+   "EU_aggregate_total": 90192,
+   "sum_21_csv_total": 91862.0,
+   "sum_20_eu_csv_total": 89829.0,
+   "eu_minus_sum20_total": 363.0,
+   "eu_minus_sum21_total": -1670.0,
+   "EU_aggregate_m75": 8876,
+   "sum_21_csv_m75": 8871.0,
+   "sum_20_eu_csv_m75": 8856.0,
+   "eu_minus_sum21_m75": 5.0
+  },
+  "2019": {
+   "EU_aggregate_total": 93686,
+   "sum_21_csv_total": 95450.0,
+   "sum_20_eu_csv_total": 93330.0,
+   "eu_minus_sum20_total": 356.0,
+   "eu_minus_sum21_total": -1764.0,
+   "EU_aggregate_m75": 9422,
+   "sum_21_csv_m75": 9369.0,
+   "sum_20_eu_csv_m75": 9358.0,
+   "eu_minus_sum21_m75": 53.0
+  },
+  "2020": {
+   "EU_aggregate_total": 71124,
+   "sum_21_csv_total": 73480.0,
+   "sum_20_eu_csv_total": 71365.0,
+   "eu_minus_sum20_total": -241.0,
+   "eu_minus_sum21_total": -2356.0,
+   "EU_aggregate_m75": 7191,
+   "sum_21_csv_m75": 7148.0,
+   "sum_20_eu_csv_m75": 7141.0,
+   "eu_minus_sum21_m75": 43.0
+  },
+  "2021": {
+   "EU_aggregate_total": 81330,
+   "sum_21_csv_total": 81013.0,
+   "sum_20_eu_csv_total": 78872.0,
+   "eu_minus_sum20_total": 2458.0,
+   "eu_minus_sum21_total": 317.0,
+   "EU_aggregate_m75": 8685,
+   "sum_21_csv_m75": 8551.0,
+   "sum_20_eu_csv_m75": 8532.0,
+   "eu_minus_sum21_m75": 134.0
+  },
+  "2022": {
+   "EU_aggregate_total": 83006,
+   "sum_21_csv_total": 84847.0,
+   "sum_20_eu_csv_total": 82834.0,
+   "eu_minus_sum20_total": 172.0,
+   "eu_minus_sum21_total": -1841.0,
+   "EU_aggregate_m75": 9750,
+   "sum_21_csv_m75": 9726.0,
+   "sum_20_eu_csv_m75": 9710.0,
+   "eu_minus_sum21_m75": 24.0
+  },
+  "2023": {
+   "EU_aggregate_total": 105159,
+   "sum_21_csv_total": 107062.0,
+   "sum_20_eu_csv_total": 105040.0,
+   "eu_minus_sum20_total": 119.0,
+   "eu_minus_sum21_total": -1903.0,
+   "EU_aggregate_m75": 26540,
+   "sum_21_csv_m75": 26522.0,
+   "sum_20_eu_csv_m75": 26506.0,
+   "eu_minus_sum21_m75": 18.0
+  }
+ },
+ "france_metadata": {
+  "source_file": "FR-metadata.xlsx (Variables sheet Comments row, reference year 2023)",
+  "quote": "The CNAM nomenclature of occupational diseases uses ICD, but with certain adaptations. Statistical processing enables the ICD nomenclature to be retrieved. An error in this processing was identified and corrected this year. This correction has been implemented for the year 2023, which reaffects cases from outisde the short list to the ICD code M759, provoking a break in time series.",
+  "fr_m75_2013": 2422.0,
+  "fr_m75_2019": 188.0,
+  "fr_m75_2022": 107.0,
+  "fr_m75_2023": 15500.0,
+  "fr_m75_delta": 15393.0,
+  "fr_total_2022": 26910.0,
+  "fr_total_2023": 43480.0,
+  "fr_total_delta": 16570.0
+ },
+ "pilot_report_anchors": {
+  "NACE_completeness_2013_pct": 60,
+  "NACE_completeness_2021_2022_pct": 95,
+  "page": 31,
+  "our_NACE_known_share": {
+   "2013": {
+    "unk_share_pct": 29.59,
+    "known_share_pct": 70.41
+   },
+   "2019": {
+    "unk_share_pct": 7.94,
+    "known_share_pct": 92.06
+   },
+   "2021": {
+    "unk_share_pct": 7.7,
+    "known_share_pct": 92.3
+   },
+   "2022": {
+    "unk_share_pct": 7.78,
+    "known_share_pct": 92.22
+   },
+   "2023": {
+    "unk_share_pct": 7.67,
+    "known_share_pct": 92.33
+   }
+  },
+  "difference_2013_pp": 10.41,
+  "difference_2022_pp": -2.78,
+  "U07_share_2021_2022": "over 27% of total recognised occupational disease cases in the full microdata (p.49); shortlist tables exclude U07",
+  "COVID_recognition": "16 countries recognise COVID-19 as occupational disease, 6 as accident at work or occupational disease, Spain and Italy only as accident at work (p.40, as read in stage 1)",
+  "participation": "24 EU Member States + Switzerland; Germany, Greece, Portugal do not participate (p.28)",
+  "LV_LU_estimates": "Latvia (2016) and Luxembourg (2017) included in EU INDEX with Eurostat estimates for missing years (p.24)"
+ },
+ "esms_anchors": {
+  "coverage_time": "2013-2023 (2024 in progress)",
+  "metadata_last_update": "2026-11-09",
+  "reference_area": "24 EU Member States + Switzerland",
+  "voluntary": true,
+  "geographical_comparability": "limited",
+  "revision_effect": "revisions affected the total counts and percentages"
+ },
+ "eu_index_note_anchors": {
+  "page_2": "EU INDEX is calculated as median of indexes; base year 2013=100; Switzerland (CH) and Iceland (IS) are not included.",
+  "page_6": "EU INDEX is calculated for the diseases in the EODS short list and their selected groups, by year. EU INDEX is a median of country indexes. The variations of the absolute numbers do not have a direct impact on the median values and implicitly of EU INDEX."
+ },
+ "malta_metadata_note": "MT-metadata.xlsx states: no recognised occupational disease cases were reported in Malta in 2023.",
+ "document_fingerprints": {
+  "EU_INDEX_note.pdf": {
+   "bytes": 394120,
+   "sha256": "2ef221b04b2937c76ad4c5ecf0135792fb9283f00ca581d5ed26896bceca54c5"
+  },
+  "EODS_manual.pdf": {
+   "bytes": 650376,
+   "sha256": "bcc74ec5db04999314e778c70988c18e63b346ea002af2a55c9ceb3fac15138f"
+  },
+  "KS-01-26-014_pilot_report.pdf": {
+   "bytes": 1505450,
+   "sha256": "18faf0a5b499782f7c68db5ea666f087f0e68a9f818aa927643bc2a1765637f8"
+  },
+  "hsw_occ_esms.html": {
+   "bytes": 205614,
+   "sha256": "975b68649b5014047fb30dec6f027ec97cebf2e72112e19de529ec32412001a4"
+  },
+  "FR-metadata.xlsx": {
+   "bytes": 86848,
+   "sha256": "8d18c9df1c6e30abde37d097f3fcde81935ace8db329e55aebbe64f634138eb4"
+  }
+ }
+}
