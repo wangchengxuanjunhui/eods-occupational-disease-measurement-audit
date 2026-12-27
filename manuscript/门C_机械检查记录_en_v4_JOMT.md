@@ -24,13 +24,14 @@
 
 ## STROBE_checklist_en_v4.md
 
-- 字节数：14771 ｜ SHA-256：`f11f7b7adba371ec2c18f07b569f9f31b8ce1e3f707d57b23d6360faa7530429`
+- 字节数：14771 ｜ SHA-256：`20de143523efc6e7a7cc5514678ac8bea8004626679f5193df848cf35013772d`
 - 退出码：0
 ```
 == 机械检查：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业病登记测量审计\STROBE_checklist_en_v4.md（14595 字）==
 
 结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）
 ```
+- 投出前修订（2026-12-27 09:09）：第 3 行头部元数据由 7,000 main-text words 与 Appendix_en_v1_JOMT.md（159 lines）改为 6,999 与 Appendix_en_v2_JOMT.md（157 lines），与主稿第 9 行及现行 Appendix v2 一致，其余逐字未改，SHA-256 由 f11f7b7adba371ec2c18f07b569f9f31b8ce1e3f707d57b23d6360faa7530429 变为 20de143523efc6e7a7cc5514678ac8bea8004626679f5193df848cf35013772d，gate_text 重跑 FAIL 0 / WARN 0，writing-gate 重跑 PASS（AI 率 58.5 low）。
 
 ## Numbers_traceability.md
 
