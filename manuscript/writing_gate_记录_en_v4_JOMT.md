@@ -18,5 +18,5 @@
 
 ## 结论
 
-- 主稿 writing-gate PASS_WITH_WARN，AI 率 32.9 ≤ 40，无防御性写作命中；Appendix 与 STROBE 均 PASS，AI 率分别为 56.5 与 58.5。
+- 主稿 writing-gate PASS_WITH_WARN，AI 率 32.9 ≤ 40，无防御性写作命中，Appendix 与 STROBE 均 PASS，AI 率分别为 56.5 与 58.5。
 - 记录的 gate_text 检查见 `门C_机械检查记录_en_v4_JOMT.md`。

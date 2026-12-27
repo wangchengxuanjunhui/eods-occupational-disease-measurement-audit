@@ -4,13 +4,13 @@
 > 最终稿：`Manuscript_en_v4_JOMT.md`（6,999 词主文，摘要 349 词，SHA-256 `5c88f3f17c626a4dc8e463dbe530544881748dafcc0d261b41b2428f820069b2`）与 `Appendix_en_v2_JOMT.md`（5 页，Tables A1–A6，SHA-256 `6de74110cdaa9baa1a4abbe7fbb411f5287763301e437982397520ada26e1f4d`）。
 > 渲染件：`GateA_proof_Manuscript_en_v4_JOMT.pdf`（18 页，SHA-256 `73bc249aedaa1dd6b55ed70c9028c5378fda448071f544d5b1171b345c3f7a17`）与 `GateA_proof_Appendix_en_v2_JOMT.pdf`（5 页，SHA-256 `25aa3f84c6668a3b1c88a1dc13356c52d804d41e9bd834a81405177070bd8aaf`）。Word 校样同目录。
 > 方法：Word COM 将 Markdown 渲染为 A4 校样并导出 PDF，PyMuPDF 以 110 dpi 逐页转 PNG，用 `read_image` 逐页目检。主稿 18 页与 Appendix 5 页全部看过。
-> 版本关系：v1 首轮门 A 曾发现 Appendix 引用符残留、Table A5 表头断词与孤页，已修正；v2–v4 经门 B 修订后重渲染并按最终版逐页复看，本记录为最终版。
+> 版本关系：v1 首轮门 A 曾发现 Appendix 引用符残留、Table A5 表头断词与孤页，已修正，v2–v4 经门 B 修订后重渲染并按最终版逐页复看，本记录为最终版。
 
 ## 一、文本层核对
 
-- 主稿 PDF 文本检查 40/40 通过；Appendix 12/12 通过。
+- 主稿 PDF 文本检查 40/40 通过，Appendix 12/12 通过。
 - 禁用词与残留占位符（WORDCOUNT、TODO、TBD、PLACEHOLDER、反引号、u2014、NaN）：主稿与 Appendix 均 0 命中。
-- 主稿 26 条参考文献、2 个主表、3 个图注、Declarations 与 Data availability 链接齐全；Appendix Tables A1–A6 与 Appendix notes 齐全。
+- 主稿 26 条参考文献、2 个主表、3 个图注、Declarations 与 Data availability 链接齐全，Appendix Tables A1–A6 与 Appendix notes 齐全。
 
 ## 二、主稿逐页目检（18 页）
 
